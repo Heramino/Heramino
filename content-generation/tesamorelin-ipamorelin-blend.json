@@ -1,0 +1,230 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Multi-component product. Both component identities are individually verified, but the per-component ratio implied by the 6.3mg and 13mg designations is supplier-specified and NOT VERIFIED.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "tesamorelin-ipamorelin-blend",
+    "qc": {
+      "main_content_words": 2318,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "MIXED - tesamorelin is an APPROVED human drug (FDA 2010, HIV-associated lipodystrophy, Egrifta); ipamorelin is not approved anywhere. The combination has never been approved or evaluated. Compliance section written specifically.",
+    "blend": true,
+    "variants_from_csv": [
+      {
+        "variant": "6.3mg",
+        "price_usd": "98.99"
+      },
+      {
+        "variant": "13mg",
+        "price_usd": "142.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "6.3mg",
+        "source_file": "Tesamorelin - Ipamorelin Blend 6.3mg.png",
+        "upload_as": "amino-tesamorelin-ipamorelin-blend-6-3mg.png"
+      },
+      {
+        "variant": "13mg",
+        "source_file": "Tesamorelin - Ipamorelin Blend 13mg.png",
+        "upload_as": "amino-tesamorelin-ipamorelin-blend-13mg.png"
+      }
+    ],
+    "component_identities": {
+      "tesamorelin": "VERIFIED - PubChem CID 16137828: C221H366N72O67S, MW 5136, CAS 218949-48-5. FDA approved Nov 2010 for HIV-associated lipodystrophy.",
+      "ipamorelin": "VERIFIED - PubChem CID 9831659: C38H49N9O5, MW 711.9, CAS 170851-70-4"
+    },
+    "references": [
+      "PMID 19243281 doi:10.1517/13543780802707658 - Expert Opin Investig Drugs - GRF analogue development rationale vs recombinant hGH",
+      "PMID 22298602 doi:10.1345/aph.1Q629 - Ann Pharmacother - tesamorelin phase 3 evidence; the approved GRF analogue",
+      "PMID 18056963 doi:10.1196/annals.1404.023 - Ann N Y Acad Sci - GHS-R1a agonists and restoration of episodic GH release amplitude",
+      "PMID 33333485 doi:10.1016/j.npep.2020.102112 - Neuropeptides - breadth of the ghrelin/GHS-R1a system",
+      "PMID 28873385 doi:10.1159/000475732 - Endocr Dev - ghrelin and growth"
+    ],
+    "unverified": [
+      "Per-component ratio - the 6.3mg and 13mg totals do not state how mass divides between tesamorelin and ipamorelin. NOT VERIFIED and NOT inferred.",
+      "Whether the stated figure is a combined total or refers to one component",
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what is in the blend, the ratio, and whether tesamorelin being approved means anything for the combination.",
+    "primary_keyword": "tesamorelin ipamorelin",
+    "secondary_keywords": [
+      "tesamorelin ipamorelin blend",
+      "GHRH secretagogue combination",
+      "tesamorelin ipamorelin ratio",
+      "peptide blend growth hormone",
+      "tesamorelin blend"
+    ],
+    "long_tail_keywords": [
+      "what is tesamorelin ipamorelin blend",
+      "tesamorelin ipamorelin 6.3mg ratio",
+      "is tesamorelin ipamorelin approved",
+      "tesamorelin ipamorelin vs CJC-1295 ipamorelin",
+      "why combine tesamorelin and ipamorelin",
+      "tesamorelin ipamorelin certificate of analysis",
+      "does approved tesamorelin make the blend approved",
+      "tesamorelin ipamorelin duration of action",
+      "tesamorelin molecular weight 5136",
+      "blend per component quantitation"
+    ],
+    "semantic_terms": [
+      "GHRH receptor",
+      "GHS-R1a",
+      "somatotroph",
+      "combination pharmacology",
+      "intact mass",
+      "per-component quantitation",
+      "duration of action",
+      "visceral adipose tissue",
+      "pulsatile secretion",
+      "peak assignment"
+    ],
+    "name_variations": [
+      "Tesamorelin + Ipamorelin Blend",
+      "Tesamorelin / Ipamorelin",
+      "Tesa/Ipa blend"
+    ],
+    "informational_queries": [
+      "what is tesamorelin ipamorelin blend",
+      "tesamorelin ipamorelin ratio",
+      "is tesamorelin ipamorelin fda approved",
+      "tesamorelin vs CJC-1295 blend",
+      "tesamorelin ipamorelin evidence"
+    ],
+    "commercial_queries": [
+      "buy tesamorelin ipamorelin blend",
+      "tesamorelin ipamorelin 6.3mg 13mg",
+      "tesamorelin ipamorelin COA"
+    ],
+    "cannibalisation_check": "Owns the tesamorelin-plus-ipamorelin combination intent. /product/tesamorelin and /product/ipamorelin own their molecules; /product/cjc-1295-ipamorelin owns the other blend. Cross-links rather than restating component identity content.",
+    "h1": "Driven by CMS name field; renders as \"Tesamorelin + Ipamorelin Blend\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/tesamorelin",
+        "anchor": "Tesamorelin",
+        "rationale": "Verified component with its own clinical evidence; needed as an experimental control.",
+        "verified": true
+      },
+      {
+        "route": "/product/ipamorelin",
+        "anchor": "Ipamorelin",
+        "rationale": "Verified component; needed as an experimental control.",
+        "verified": true
+      },
+      {
+        "route": "/product/cjc-1295-ipamorelin",
+        "anchor": "CJC-1295 / Ipamorelin",
+        "rationale": "The other GHRH-plus-secretagogue preparation; direct comparison.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Tesamorelin + Ipamorelin Blend | Mixed Regulatory Status | Heramino",
+    "seoDescription": "A blend of an approved drug and an unapproved compound. Per-component ratio is not verified, and the combination has never been approved or evaluated.",
+    "description": "This is a two-component blend pairing tesamorelin with ipamorelin in a single vial. Tesamorelin is an approved human drug, FDA-approved in November 2010 for HIV-associated lipodystrophy; ipamorelin is not approved anywhere. The combination has never been approved or evaluated. Per-component ratio is not verified and is not inferred. Supplied for laboratory research use only.",
+    "productDetailsTitle": "One Approved Drug, One Unapproved Compound, in One Vial",
+    "productDetailsDescription": "This product combines two compounds acting on growth hormone release through different receptors, and it is unusual in this catalogue because its two components have opposite regulatory standing.\n\nTesamorelin is a growth hormone releasing factor analogue acting at the GHRH receptor, PubChem CID 16137828, formula C221H366N72O67S, molecular weight 5136, CAS 218949-48-5. It is an approved human drug, FDA-approved in November 2010 for HIV-associated lipodystrophy. Ipamorelin is a pentapeptide agonist at the ghrelin receptor GHS-R1a, PubChem CID 9831659, formula C38H49N9O5, molecular weight 711.9, CAS 170851-70-4, and it is not approved anywhere.\n\nThat combination of an approved medicine with an unapproved compound in a single research vial is worth pausing on. It means no inference about this product can be drawn from tesamorelin's approval. The approval attaches to a specific manufactured product, at a specified dose, for a specified indication, with its own labelling; it does not attach to the molecule wherever the molecule appears, and certainly not to a mixture of that molecule with an unapproved one. No regulator has assessed the pairing at all, much less authorised it.\n\nThe quantitative gaps are substantial and specific. The per-component ratio is not verified and is not inferred: the stated totals do not state how mass divides between the two components. It is also unverified whether the stated figure is a combined total or refers to one component. Those two readings differ materially in how much of each compound is present.\n\nThe disparity in molecular weight makes this worse than it would be for a more evenly matched pair. Tesamorelin is 5136 daltons and ipamorelin is 711.9: a ratio of roughly 7.2 to 1. Equal masses of the two therefore contain about 7.2 times more molar ipamorelin than tesamorelin. So even a stated mass ratio would not tell a researcher the molar ratio without calculation, and with the mass split itself unverified the molar composition is unknown by a wide margin.\n\nSalt form, counter-ion content and peptide content against fill mass are unverified, and no product-specific stability study exists, so no shelf life or solution stability is claimed. For a mixture, stability also concerns whether either component affects the other, which nothing here addresses. The solid is hygroscopic, so a sealed vial should reach room temperature before opening.",
+    "researchFocusTitle": "Two Receptors, No Combination Data, and an Attribution Problem",
+    "researchFocusDescription": "No study of this combination appears among the references compiled for this page. What exists is literature on each pathway separately.\n\nOn the releasing-factor side, a review in Expert Opinion on Investigational Drugs (PMID 19243281) sets out the rationale for GRF analogues against recombinant human growth hormone: endogenous release is pulsatile and feedback-regulated where administered hormone is not. A review in Annals of Pharmacotherapy (PMID 22298602) covers tesamorelin's phase 3 evidence, two 26-week trials with 26-week extensions reporting reduced waist circumference and visceral adipose tissue in HIV-associated lipodystrophy.\n\nOn the secretagogue side, work in the Annals of the New York Academy of Sciences (PMID 18056963) reports that MK-0677, a different GHS-R1a agonist, restored episodic growth hormone release amplitude in elderly subjects. A review in Endocrine Development (PMID 28873385) addresses ghrelin and growth, and work in Neuropeptides (PMID 33333485) surveys the breadth of the ghrelin and GHS-R1a system including endoplasmic reticulum stress, oxidative stress and autophagy.\n\nNone of that is evidence about this product, for three reasons that are worth keeping separate.\n\nFirst, the tesamorelin evidence is indication-specific. It concerns HIV-associated lipodystrophy, a defined condition in a defined population, measured by waist circumference and visceral adipose tissue. It is not evidence about body composition in other populations, and it says nothing about what happens when the compound is combined with another.\n\nSecond, the ipamorelin side has no compound-specific human evidence at all here. The strongest result, restoration of episodic amplitude in elderly subjects, belongs to MK-0677, a different and non-peptide agonist. Sharing a receptor supports a hypothesis; it does not transfer a result, since agonists at one receptor differ in potency, efficacy, signalling bias and duration.\n\nThird, combination pharmacology is its own question. Two compounds engaging different receptors on the same output may be additive, more or less than additive, or interacting in ways none of those words captures, and that is answered by studying the combination rather than assumed.\n\nThe practical consequence is the familiar one for blends, sharpened by the molar disparity here. An experiment using a fixed blend cannot attribute an effect to either component, and establishing attribution requires single-agent arms at known quantities. Both components are available individually in this catalogue, with identities that are properly established.\n\nHeramino has not conducted research on this product or on the combination.",
+    "qualityPurityTitle": "Verification Status for This Blend",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. The per-component ratio: the stated totals do not state how mass divides between tesamorelin and ipamorelin, and this is not verified and not inferred. Whether the stated figure is a combined total or refers to one component. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability. And purity.\n\nThe molar consequence of the first two is larger here than on a more evenly matched blend. With tesamorelin at 5136 daltons and ipamorelin at 711.9, a ratio of about 7.2 to 1, equal masses contain roughly 7.2 times more molar ipamorelin. So the molar composition cannot be derived even from a stated mass split, let alone from an unstated one.\n\nA purity figure also means less for a blend than for a single compound. The main chromatographic peak is only one intended component, so a percentage quoted without identifying which peak it describes cannot be interpreted. What this product needs is per-component identification and quantification: mass spectrometry to confirm both species at 5136 and 711.9, and quantitative HPLC against reference standards for each to establish the actual amounts.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this product beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Mixed Status: One Approved Component, Combination Unapproved",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThe regulatory position of this product is mixed, and the distinction carries real weight. Tesamorelin is an approved human drug, FDA-approved in November 2010 for HIV-associated lipodystrophy and marketed as Egrifta. Ipamorelin is not approved anywhere, for any indication. No regulator has ever evaluated the pairing, let alone approved it.\n\nNo inference about this product follows from tesamorelin's approval. That approval attaches to a specific manufactured product, at a specified dose, for a specified indication, with its own regulator-reviewed labelling. It does not attach to the molecule wherever it appears, and it does not extend to a mixture of that molecule with an unapproved compound at an unverified ratio. Treating a blend as part-approved misreads how approvals work.\n\nThe approved indication is also narrow. HIV-associated lipodystrophy is a specific condition involving abnormal fat distribution in a specific population. Tesamorelin is not approved for general fat reduction, for body composition change in healthy people, or for growth hormone deficiency, and no growth hormone secretagogue is approved for adult-onset or childhood-onset growth hormone deficiency.\n\nThis material is not a medicinal product: not manufactured under pharmaceutical quality systems, not released against the approved drug substance specification, not tested for sterility or endotoxin, and carrying no approved labelling. Its per-component ratio is unverified, so the quantity of the approved compound present is itself unknown.\n\nGrowth hormone secretagogues and releasing factors are restricted in sport. Athletes subject to anti-doping rules face sanctions under the applicable code independently of any other legal position, and a blend changes nothing for either substance in it.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is in this blend?",
+        "answer": "Tesamorelin, a growth hormone releasing factor analogue acting at the GHRH receptor, PubChem CID 16137828, molecular weight 5136, CAS 218949-48-5; and ipamorelin, a pentapeptide agonist at the ghrelin receptor GHS-R1a, CID 9831659, molecular weight 711.9, CAS 170851-70-4."
+      },
+      {
+        "question": "Is this product approved?",
+        "answer": "No. Tesamorelin is an approved human drug, FDA-approved in November 2010 for HIV-associated lipodystrophy; ipamorelin is not approved anywhere; and the combination has never been approved or evaluated by any regulator. The components have opposite regulatory standing, which is unusual for a blend."
+      },
+      {
+        "question": "Does tesamorelin's approval apply to this blend?",
+        "answer": "No, and treating a blend as part-approved misreads how approvals work. An approval attaches to a specific manufactured product at a specified dose for a specified indication with its own labelling. It does not attach to the molecule wherever it appears, and it does not extend to a mixture with an unapproved compound at an unverified ratio."
+      },
+      {
+        "question": "How much of each component is present?",
+        "answer": "Not verified, and deliberately not inferred. The stated totals do not state how mass divides between the two components, and it is also unverified whether the stated figure is a combined total or refers to one component. Those two readings differ materially in how much of each compound is present."
+      },
+      {
+        "question": "Why does the molecular weight disparity matter?",
+        "answer": "Because it decouples mass from moles. Tesamorelin is 5136 daltons and ipamorelin 711.9, a ratio of about 7.2 to 1, so equal masses contain roughly 7.2 times more molar ipamorelin. Even a stated mass ratio would not give the molar ratio without calculation, and the mass split itself is unstated."
+      },
+      {
+        "question": "Is there research on the combination?",
+        "answer": "No study of this combination appears among the references compiled for this page. What exists is literature on each pathway separately: the GRF analogue rationale and tesamorelin's phase 3 evidence on one side, and the ghrelin and GHS-R1a system on the other."
+      },
+      {
+        "question": "Is the tesamorelin evidence relevant here?",
+        "answer": "Only indirectly. It concerns HIV-associated lipodystrophy, a defined condition in a defined population, measured by waist circumference and visceral adipose tissue in two 26-week trials with extensions (PMID 22298602). That is not evidence about body composition in other populations, nor about what happens in combination."
+      },
+      {
+        "question": "Is there human evidence for ipamorelin?",
+        "answer": "Not compound-specific. The strongest human result in this area, restoration of episodic growth hormone release amplitude in elderly subjects (PMID 18056963), belongs to MK-0677, a different non-peptide agonist. Sharing a receptor supports a hypothesis but does not transfer a result, since agonists differ in potency, efficacy, bias and duration."
+      },
+      {
+        "question": "Why would separate compounds serve research better?",
+        "answer": "Because a fixed blend cannot attribute an effect to either component. Establishing attribution requires single-agent arms at known quantities alongside the combination, which a fixed ratio forecloses. Both components are available individually in this catalogue, with properly established identities and stated quantities."
+      },
+      {
+        "question": "What would proper analysis of this product involve?",
+        "answer": "Per-component identification and quantification rather than a single purity figure. Mass spectrometry to confirm both species at 5136 and 711.9, and quantitative HPLC against reference standards for each compound to establish the actual amounts present. A purity percentage on a deliberate mixture cannot be interpreted without knowing which peak it describes."
+      }
+    ]
+  }
+}

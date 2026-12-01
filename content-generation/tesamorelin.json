@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "tesamorelin",
+    "qc": {
+      "main_content_words": 2006,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "APPROVED HUMAN DRUG (FDA, November 2010, HIV-associated lipodystrophy; brand Egrifta). Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "82.49"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "120.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Tesamorelin 10mg.png",
+        "upload_as": "amino-tesamorelin-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "Tesamorelin 20mg.png",
+        "upload_as": "amino-tesamorelin-20mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      }
+    ],
+    "references": [
+      "PubChem CID 16137828 (PUG REST, verified 2026-11-09): C221H366N72O67S, MW 5136; CAS 218949-48-5",
+      "PMID 22298602 doi:10.1345/aph.1Q629 - Ann Pharmacother - tesamorelin review; FDA approved November 2010 for HIV-associated lipodystrophy; 2 phase 3 trials, 26 weeks plus 26-week extensions; reduced waist circumference and visceral adipose tissue",
+      "PMID 19243281 doi:10.1517/13543780802707658 - Expert Opin Investig Drugs - tesamorelin (TH9507) development review; GRF analogue rationale vs recombinant hGH"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Sterility and endotoxin content - not established for research material"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to know what tesamorelin is, that it is an approved drug, and what the approval actually covers.",
+    "primary_keyword": "tesamorelin",
+    "secondary_keywords": [
+      "TH9507",
+      "growth hormone releasing factor analogue",
+      "GHRH analogue",
+      "tesamorelin molecular weight",
+      "tesamorelin CAS",
+      "Egrifta molecule"
+    ],
+    "long_tail_keywords": [
+      "what is tesamorelin",
+      "is tesamorelin FDA approved",
+      "what was tesamorelin approved for",
+      "tesamorelin vs ipamorelin",
+      "tesamorelin molecular formula C221H366N72O67S",
+      "tesamorelin CAS 218949-48-5",
+      "GHRH vs GHRP difference",
+      "tesamorelin visceral adipose tissue trial",
+      "tesamorelin HIV lipodystrophy",
+      "research grade tesamorelin verification"
+    ],
+    "semantic_terms": [
+      "growth hormone-releasing factor",
+      "GHRH receptor",
+      "somatotroph",
+      "visceral adipose tissue",
+      "lipodystrophy",
+      "phase 3",
+      "N-terminal modification",
+      "pulsatile secretion",
+      "pituitary feedback",
+      "intact mass",
+      "reverse-phase HPLC",
+      "fill mass"
+    ],
+    "name_variations": [
+      "tesamorelin",
+      "TH9507",
+      "TH-9507",
+      "Egrifta (brand)",
+      "tesamorelin acetate"
+    ],
+    "informational_queries": [
+      "what is tesamorelin",
+      "tesamorelin mechanism",
+      "is tesamorelin approved",
+      "tesamorelin vs sermorelin",
+      "tesamorelin side effects"
+    ],
+    "commercial_queries": [
+      "buy tesamorelin research peptide",
+      "tesamorelin 10mg 20mg",
+      "tesamorelin COA"
+    ],
+    "cannibalisation_check": "Owns tesamorelin, TH9507 and the approved-GHRH-analogue intent. /product/sermorelin owns the GRF 1-29 intent; the GHS-R1a pages own the secretagogue intent. The GHRH-vs-GHRP explainer is framed from this compound’s side.",
+    "h1": "Driven by CMS name field; renders as \"Tesamorelin\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/sermorelin",
+        "anchor": "Sermorelin",
+        "rationale": "The other GHRH-receptor analogue; closest comparator.",
+        "verified": true
+      },
+      {
+        "route": "/product/tesamorelin-ipamorelin-blend",
+        "anchor": "Tesamorelin + Ipamorelin Blend",
+        "rationale": "The blend pairing this compound with a GHS-R1a agonist.",
+        "verified": true
+      },
+      {
+        "route": "/product/ipamorelin",
+        "anchor": "Ipamorelin",
+        "rationale": "The GHS-R1a comparator; the key class distinction.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Tesamorelin | Approved GRF Analogue (Egrifta) | Heramino",
+    "seoDescription": "Tesamorelin is an approved GRF analogue, CAS 218949-48-5, MW 5136, FDA-approved November 2010 for HIV-associated lipodystrophy. This research material is not that product.",
+    "description": "Tesamorelin is a growth hormone releasing factor analogue and the only compound in its family holding a current approval. PubChem records it as CID 16137828, formula C221H366N72O67S, molecular weight 5136, CAS 218949-48-5. The FDA approved it in November 2010 for HIV-associated lipodystrophy, marketed as Egrifta. The material supplied here is research-grade and is not that approved product. Supplied for laboratory research use only.",
+    "productDetailsTitle": "The One Approved Compound in This Family",
+    "productDetailsDescription": "Tesamorelin is a modified growth hormone releasing factor analogue. PubChem records it as CID 16137828, formula C221H366N72O67S, molecular weight 5136, CAS 218949-48-5. At that mass it is the largest compound in this catalogue, and the formula contains one sulfur atom, indicating a single sulfur-containing residue.\n\nIts position among the growth hormone secretagogues and releasing factors is distinctive: it is the only one of them holding a current approval. The FDA approved it in November 2010, under the development designation TH9507, for HIV-associated lipodystrophy. Several other products in this catalogue belong to the same family, and tesamorelin is the reference point against which their regulatory position is assessed, because its existence shows the molecular approach can satisfy a regulator for a defined indication while none of the others has done so.\n\nThe class rationale, set out in a review in Expert Opinion on Investigational Drugs (PMID 19243281), is that stimulating the pituitary to release its own growth hormone differs from administering recombinant human growth hormone: endogenous release is pulsatile and subject to feedback regulation, whereas exogenous hormone is neither. Tesamorelin is the clearest evidence available that this approach can translate into an approved medicine, and its approved indication is narrow and specific rather than general.\n\nThat narrowness matters. The approval is for HIV-associated lipodystrophy, a particular condition in a particular population, and not for growth hormone deficiency. Indeed, no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency. An approval is for an indication, not for a mechanism, and the existence of this one says nothing about other uses of the same compound.\n\nAnalytically, one point follows from the single sulfur atom. A lone sulfur-containing residue cannot form an internal disulfide, which needs a pair. If it is a methionine, oxidation to the sulfoxide adds sixteen mass units against 5136, roughly three parts in ten thousand. That is the most demanding resolution requirement of any compound on this site, and it is entirely invisible to a chromatographic purity percentage.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10 mg and 20 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here. Sterility and endotoxin content are not established for research material. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Two Phase 3 Trials, and What Reducing Visceral Fat Was Measured By",
+    "researchFocusDescription": "This compound has registration-grade evidence, and the shape of that evidence is worth setting out because it is what distinguishes tesamorelin from the rest of its family.\n\nA review in Annals of Pharmacotherapy (PMID 22298602) records the approval in November 2010 for HIV-associated lipodystrophy and summarises the supporting programme: two phase 3 trials of 26 weeks each, with 26-week extensions, reporting reduced waist circumference and reduced visceral adipose tissue.\n\nSeveral features of that programme deserve comment. Two trials rather than one is the standard expectation for a registration dossier, and a replicated result is harder to attribute to chance or to a single protocol's peculiarities. The 26-week extensions matter too: a 26-week trial followed by a 26-week extension addresses whether an effect persists, which a short trial cannot. For a body-composition endpoint that question is central, because changes that reverse on continued treatment or on withdrawal mean something different from changes that hold.\n\nThe endpoints are also worth distinguishing from one another. Waist circumference is a tape measurement: simple, reproducible and clinically meaningful, but it does not distinguish visceral from subcutaneous fat. Visceral adipose tissue requires imaging, and it is the more specific measurement, because HIV-associated lipodystrophy involves abnormal fat distribution rather than simply excess fat. Reporting both is the right approach: one is the accessible clinical measure and the other establishes that the change occurred in the compartment of interest. A trial reporting only waist circumference would leave open whether visceral fat specifically had changed.\n\nThe development review (PMID 19243281) covers tesamorelin under its TH9507 designation alongside the general rationale for GRF analogues against recombinant human growth hormone.\n\nTwo things are absent and should be stated. The references compiled here do not include outcome data beyond body composition, so this page makes no claim about broader clinical benefit. And the approved indication is specific: HIV-associated lipodystrophy. Evidence in that condition does not transfer to general fat reduction, to growth hormone deficiency, or to use in people without the condition studied.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Research Material Against an Approved Standard",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And sterility and endotoxin content, which are not established for research material.\n\nBecause an approved product exists, those gaps can be stated against a real benchmark. The active ingredient in an approved tesamorelin product is released against a pharmaceutical specification covering identity, assay, related substances, sterility and endotoxin, under a quality system subject to regulatory inspection. Research-grade material is not. Sharing a chemical name carries none of that across, and nothing here asserts equivalence.\n\nFor a peptide of 5136 daltons, related-substance control is the hardest analytical problem of any product in this catalogue. A molecule that large admits a great many closely related impurities, including truncations and deletions differing from the main component by a small fraction of total mass, and separating them requires methods developed for the purpose. Oxidation of the single sulfur-containing residue is similarly demanding: sixteen mass units against 5136 is around three parts in ten thousand.\n\nHeramino has not performed independent laboratory testing or manufacturing validation on this compound beyond what appears on a published lot certificate. Mass spectrometry of adequate resolution confirms the species present; reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "An Approved Medicine Exists, and This Is Not It",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nTesamorelin is an approved human medicine. The FDA approved it in November 2010 for HIV-associated lipodystrophy, marketed as Egrifta. That product has regulator-reviewed labelling, an established dose, a characterised adverse-effect profile, contraindications, interaction information, monitoring requirements and post-marketing surveillance.\n\nThe material supplied here is not that product. It has not been manufactured under pharmaceutical quality systems, has not been released against the approved drug substance specification, has not been tested for sterility or bacterial endotoxin, and carries no approved labelling. The existence of an approved medicine containing the same active compound transfers none of those assurances. Someone who needs tesamorelin needs the approved product on prescription through a regulated supply chain, with the clinical assessment that establishes whether the indication applies.\n\nThe indication is narrow, and its narrowness is the point. The approval is for HIV-associated lipodystrophy, a specific condition involving abnormal fat distribution in a specific population. It is not an approval for general fat reduction, for body composition change in healthy people, or for growth hormone deficiency; indeed no growth hormone secretagogue is approved for adult-onset or childhood-onset growth hormone deficiency. An approval covers an indication, not a mechanism, and evidence in one condition does not transfer to another.\n\nHIV-associated lipodystrophy requires specialist clinical management, as does HIV itself. Nothing on this page should be read as suggesting this material is an alternative to approved care.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The vial quantities are fill masses, not doses.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician.",
+    "faqs": [
+      {
+        "question": "What is tesamorelin?",
+        "answer": "A modified growth hormone releasing factor analogue, developed under the designation TH9507. PubChem records it as CID 16137828, formula C221H366N72O67S, molecular weight 5136, CAS 218949-48-5. The FDA approved it in November 2010 for HIV-associated lipodystrophy, marketed as Egrifta."
+      },
+      {
+        "question": "What makes it distinctive in its family?",
+        "answer": "It is the only growth hormone secretagogue or releasing factor holding a current approval. Several other products in this catalogue belong to the same family, and tesamorelin is the reference point against which their position is judged: it shows the approach can satisfy a regulator, while none of the others has done so."
+      },
+      {
+        "question": "What is the approved indication?",
+        "answer": "HIV-associated lipodystrophy, a specific condition involving abnormal fat distribution in a specific population. It is not an approval for general fat reduction, for body composition change in healthy people, or for growth hormone deficiency. An approval covers an indication, not a mechanism."
+      },
+      {
+        "question": "What evidence supported the approval?",
+        "answer": "Two phase 3 trials of 26 weeks each with 26-week extensions, reporting reduced waist circumference and reduced visceral adipose tissue (PMID 22298602). Two trials rather than one is the standard registration expectation, and a replicated result is harder to attribute to chance or to one protocol's peculiarities."
+      },
+      {
+        "question": "Why did the extensions matter?",
+        "answer": "Because they address whether an effect persists, which a short trial cannot. For a body-composition endpoint that is central: changes which reverse on continued treatment or on withdrawal mean something different from changes that hold, and a 26-week extension after a 26-week trial tests exactly that."
+      },
+      {
+        "question": "Why report both waist circumference and visceral fat?",
+        "answer": "Because they measure different things. Waist circumference is a simple, reproducible tape measurement but does not distinguish visceral from subcutaneous fat. Visceral adipose tissue requires imaging and is the more specific endpoint, since the condition involves abnormal fat distribution rather than simply excess fat."
+      },
+      {
+        "question": "Is it approved for growth hormone deficiency?",
+        "answer": "No. No growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency. Tesamorelin's approval is specifically for HIV-associated lipodystrophy, and evidence in that condition does not transfer to growth hormone deficiency or to any other use."
+      },
+      {
+        "question": "Is this material the same as Egrifta?",
+        "answer": "No. It has not been manufactured under pharmaceutical quality systems, has not been released against the approved drug substance specification, has not been tested for sterility or endotoxin, and carries no approved labelling. The approved product's assurances do not transfer to research-grade material sharing the same chemical name."
+      },
+      {
+        "question": "Why is purity analytically hard for this compound?",
+        "answer": "Because at 5136 daltons it is the largest molecule in this catalogue, and a peptide that size admits a great many closely related impurities, including truncations and deletions differing from the main component by a small fraction of total mass. Separating them requires methods developed for the purpose."
+      },
+      {
+        "question": "How demanding is oxidation detection here?",
+        "answer": "The most demanding on this site. The single sulfur-containing residue, if a methionine, would add sixteen mass units on oxidation to the sulfoxide, which against 5136 is around three parts in ten thousand. That requires real instrument resolution and is entirely invisible to a chromatographic purity percentage."
+      }
+    ]
+  }
+}

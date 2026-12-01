@@ -1,0 +1,220 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ahk-cu",
+    "qc": {
+      "main_content_words": 2067,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED as a medicine. Used as a cosmetic ingredient. Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "50mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "100mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "50mg",
+        "source_file": "AHK-CU 50mg.png",
+        "upload_as": "amino-ahk-cu-50mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "100mg",
+        "source_file": "AHK-CU 100mg.png",
+        "upload_as": "amino-ahk-cu-100mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 168431292 (PUG REST, verified 2026-11-09): C15H24ClCuN6O4-, MW 451.39; CAS 682809-81-0",
+      "PMID 26236730 doi:10.1155/2015/648108 - Biomed Res Int - GHK Peptide as a Natural Modulator of Multiple Cellular Pathways in Skin Regeneration. NOTE: authors are affiliated with Skin Biology, a company selling GHK products - a commercial conflict of interest relevant to the broad claims made.",
+      "PMID 35083444 doi:10.31491/apt.2020.03.014 - Aging Pathobiol Ther - The potential of GHK as an anti-aging peptide; serum GHK ~200 ng/ml at age 20 declining to ~80 ng/ml by age 60",
+      "PMID 15803494 doi:10.1002/jbm.b.30246 - J Biomed Mater Res B - biotinylated GHK in collagen matrix, rat dermal wound healing; ninefold increase in copper concentration at wound site"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Copper loading / stoichiometry of the supplied material - NOT VERIFIED",
+      "AHK-specific research literature is markedly thinner than for GHK. Most mechanistic claims encountered for AHK-Cu are extrapolated from GHK work rather than demonstrated for AHK."
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what AHK-Cu is, how it differs from GHK-Cu, and whether GHK evidence applies.",
+    "primary_keyword": "AHK-Cu",
+    "secondary_keywords": [
+      "AHK copper peptide",
+      "alanyl-histidyl-lysine copper",
+      "AHK-Cu molecular weight",
+      "copper tripeptide",
+      "AHK-Cu CAS"
+    ],
+    "long_tail_keywords": [
+      "what is AHK-Cu",
+      "AHK-Cu vs GHK-Cu difference",
+      "is AHK-Cu researched",
+      "AHK-Cu molecular formula",
+      "AHK-Cu CAS 682809-81-0",
+      "does AHK-Cu work like GHK",
+      "copper tripeptide comparison",
+      "AHK-Cu certificate of analysis",
+      "AHK-Cu copper content",
+      "alanine vs glycine tripeptide copper"
+    ],
+    "semantic_terms": [
+      "coordination complex",
+      "chelate",
+      "histidine imidazole",
+      "conformational flexibility",
+      "single-residue substitution",
+      "metal-catalysed oxidation",
+      "elemental analysis",
+      "counter-ion",
+      "extrapolation",
+      "comparator compound"
+    ],
+    "name_variations": [
+      "AHK-Cu",
+      "AHK",
+      "alanyl-histidyl-lysine copper",
+      "Cu-AHK"
+    ],
+    "informational_queries": [
+      "what is AHK-Cu",
+      "AHK-Cu vs GHK-Cu",
+      "is AHK-Cu effective",
+      "AHK-Cu research",
+      "AHK-Cu mechanism"
+    ],
+    "commercial_queries": [
+      "buy AHK-Cu",
+      "AHK-Cu 50mg 100mg",
+      "AHK-Cu COA"
+    ],
+    "cannibalisation_check": "Owns AHK-Cu and the AHK-vs-GHK comparison intent. /product/ghk-cu owns GHK-Cu and copper tripeptide-1. This page links there rather than reproducing GHK evidence under an AHK heading.",
+    "h1": "Driven by CMS name field; renders as \"AHK-CU\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ghk-cu",
+        "anchor": "GHK-CU",
+        "rationale": "The better-researched relative; essential context and the source of most claims made about this compound.",
+        "verified": true
+      },
+      {
+        "route": "/product/klow",
+        "anchor": "Klow",
+        "rationale": "Blend context for copper peptides.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "AHK-Cu | Copper Tripeptide, Thin Evidence Base | Heramino",
+    "seoDescription": "AHK-Cu is the copper complex of alanyl-histidyl-lysine, CAS 682809-81-0. What is verified, and why most claims about it are borrowed from GHK research.",
+    "description": "AHK-Cu is a copper-binding tripeptide recorded by PubChem as CID 168431292, formula C15H24ClCuN6O4-, molecular weight 451.39, CAS 682809-81-0. It is structurally analogous to GHK-Cu, differing in the first residue. Supplied as a solid for laboratory research use only. The AHK-specific literature is thin, and claims encountered for this compound are frequently extrapolated from work on GHK rather than demonstrated for AHK itself.",
+    "productDetailsTitle": "One Residue Different From GHK, and Why That Is Not a Small Thing",
+    "productDetailsDescription": "AHK-Cu is the copper complex of the tripeptide alanyl-histidyl-lysine. PubChem records it as CID 168431292, formula C15H24ClCuN6O4-, molecular weight 451.39, CAS 682809-81-0. The formula includes chlorine, indicating that the catalogued species is a chloride-containing salt form rather than a bare complex cation, which is worth noting before any molar calculation.\n\nThe obvious comparison is GHK-Cu, and the relationship is close: both are histidine-containing tripeptides that coordinate copper(II), and both appear in cosmetic ingredient listings. The difference is the N-terminal residue, alanine in place of glycine. Alanine carries a methyl side chain where glycine carries a hydrogen. That is a small structural change by atom count and a real one by chemistry, because the N-terminal amine participates directly in copper coordination and its local environment is altered by what sits beside it.\n\nWhat the substitution does to binding affinity, geometry and biological behaviour is not something this page can state from the sources available for it. That is the central caution for this product. Much of the material circulating about AHK-Cu reasons by analogy: GHK-Cu has an extensive literature, AHK-Cu is structurally similar, therefore AHK-Cu is assumed to do comparable things. Structural similarity is a reason to form a hypothesis, not evidence that the hypothesis holds. A one-residue change is routinely enough to alter potency or selectivity substantially, and nothing here establishes that it does not.\n\nAs with any copper tripeptide, whether a given lot is the formed complex or the uncomplexed peptide is a material question. Heramino does not verify copper loading or stoichiometry for this material, and no elemental analysis accompanies it. Where copper content matters to an experiment, measure it.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 50 mg and 100 mg quantities. That is a fill mass, not a statement of peptide content; salt form and residual water both contribute and neither is characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Borrowed Evidence: What Is Actually Published on AHK Rather Than GHK",
+    "researchFocusDescription": "The honest summary of the AHK-Cu research position is that it is thin, and that readers are routinely offered GHK evidence in its place.\n\nThe references compiled for this product are dominated by GHK work. A 2015 review in BioMed Research International (PMID 26236730) describes GHK as a modulator of multiple cellular pathways in skin regeneration; its authors are affiliated with a company selling GHK products, a disclosed but material conflict. Work in Aging Pathobiology and Therapeutics (PMID 35083444) reports serum GHK falling from around 200 ng/ml at age twenty to roughly 80 ng/ml by sixty, an observational association rather than a demonstrated mechanism. A rat dermal wound study (PMID 15803494) found that biotinylated GHK in a collagen matrix was associated with an approximately ninefold rise in copper at the wound site, which supports a copper-delivery reading of GHK's behaviour in that model.\n\nNone of those three studies is about AHK. They are included here because they are the evidence most often cited in connection with AHK-Cu, and a reader deserves to see plainly that the citation trail leads to a different molecule. Where a claim about AHK-Cu rests on a GHK reference, it is an extrapolation.\n\nThat does not mean AHK-Cu is inert or uninteresting. It means the compound is under-characterised relative to the confidence with which it is often described, and that a researcher choosing between the two should not assume the evidence transfers. If anything, the gap is an argument for working on AHK directly: a well-controlled comparison of the two tripeptides under identical conditions would address a question the published record currently leaves open.\n\nTwo design points follow. First, any comparison between AHK-Cu and GHK-Cu needs both compounds run in the same experiment, since cross-study comparison cannot separate compound differences from protocol differences. Second, the copper confound that affects GHK applies here too: an observed effect may belong to the peptide, to the copper, or to the complex, and copper-only and peptide-only controls are the way to tell.\n\nHeramino has not conducted research on this compound. The studies cited were performed by independent groups and none used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made.\n\nFive properties are unverified for this product. Copper loading and stoichiometry are not established. Salt form and counter-ion content are not established, which matters particularly here because the catalogued formula is itself a chloride-containing species and any molar calculation depends on knowing what is actually in the vial. Peptide content against fill mass is not established. No product-specific stability study has been performed. And the AHK-specific evidence base is itself limited, which is a documentation gap of a different kind but a real one.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Methods named here are ones a researcher might apply rather than ones applied to this lot: mass spectrometry to confirm the species present, reverse-phase HPLC for a purity profile, and ICP-MS or atomic absorption to quantify copper.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nAHK-Cu is not an approved medicine in any jurisdiction. It appears in cosmetic ingredient listings, and in many jurisdictions may lawfully be used in finished cosmetic products placed on the market by a manufacturer who has assumed the applicable safety and labelling obligations. That position attaches to those finished products, not to this material, which is a research chemical: not formulated, not assessed for topical safety, and not offered for use on a person.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid chemical powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream, with attention to local requirements for metal-bearing waste.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is AHK-Cu?",
+        "answer": "It is the copper complex of the tripeptide alanyl-histidyl-lysine. PubChem records it as CID 168431292, formula C15H24ClCuN6O4-, molecular weight 451.39, CAS 682809-81-0. The catalogued formula contains chlorine, which indicates a chloride-containing salt form rather than a bare complex ion."
+      },
+      {
+        "question": "How does it differ from GHK-Cu?",
+        "answer": "The N-terminal residue. AHK begins with alanine, GHK with glycine; the histidine and lysine positions are shared. Alanine adds a methyl side chain next to the amine that participates in copper coordination. The molecules are also catalogued separately, with different formulas, masses and CAS numbers, so they are distinct substances rather than variants of one."
+      },
+      {
+        "question": "Does the GHK research apply to AHK-Cu?",
+        "answer": "Not directly, and this is the most important caveat on this page. The references most often cited for AHK-Cu are GHK studies. Structural similarity justifies forming a hypothesis about AHK; it does not demonstrate that the hypothesis holds. A single-residue substitution is frequently enough to change potency or selectivity, and nothing available here rules that out."
+      },
+      {
+        "question": "Is there AHK-specific published research?",
+        "answer": "The AHK-specific literature is markedly thinner than the GHK literature, and that limitation is recorded against this product rather than glossed over. Where you encounter a confident mechanistic claim about AHK-Cu, check whether the citation supporting it is an AHK study or a GHK study. In our experience of the citation trail, it is usually the latter."
+      },
+      {
+        "question": "Why does the formula include chlorine?",
+        "answer": "Because the species catalogued under CID 168431292 is a chloride-containing form rather than an isolated complex cation. For routine identity purposes it makes little difference, but for molar calculations it does: the mass you weigh includes the counter-ion, and the counter-ion content of any particular lot is not verified here."
+      },
+      {
+        "question": "Is the copper content of this lot verified?",
+        "answer": "No. Whether the material is the formed Cu(II) complex or the uncomplexed tripeptide is not established for this product, and the two are materially different substances. Where copper content is relevant to your work, ICP-MS, atomic absorption or elemental analysis will determine it directly."
+      },
+      {
+        "question": "Is AHK-Cu approved for any use?",
+        "answer": "It is not an approved medicine in any jurisdiction. It appears in cosmetic ingredient listings, and finished cosmetic products containing it may be marketed lawfully in many jurisdictions by a manufacturer who has taken on the relevant safety and labelling obligations. That regulatory position belongs to those finished products and not to research material supplied in a vial."
+      },
+      {
+        "question": "How would I compare AHK-Cu against GHK-Cu properly?",
+        "answer": "Run both in the same experiment under identical conditions, with copper-only and peptide-only controls alongside. Comparing results drawn from separate published studies cannot distinguish a genuine compound difference from a difference in cell line, concentration, vehicle or readout, and that is the error most comparative claims about these two peptides rest on."
+      },
+      {
+        "question": "What does the stated milligram figure refer to?",
+        "answer": "The mass of material in the vial. It is not a statement of peptide content and not a statement of copper content. Salt form and residual water both contribute to that mass, and neither is characterised for this product, so a molar quantity should be derived from analysis of the lot rather than from the label."
+      },
+      {
+        "question": "What should I check before relying on a supplier purity figure?",
+        "answer": "That a certificate exists for the specific lot rather than the product line, that the analytical method and integration basis are stated, and that identity was confirmed by mass spectrometry rather than inferred from retention time. For a copper peptide, also check whether metal content was quantified at all, since an organic purity figure says nothing about stoichiometry."
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "glp-1trz",
+    "qc": {
+      "main_content_words": 2024,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "product_name_note": "Catalogue name GLP-1TRZ. Molecular identity confirmed by the site owner on 2026-11-09 as TIRZEPATIDE. The repo itself is contradictory on this point (see lib/productSlugs.ts redirects vs lib/products/productImage.ts \"unconfirmed\" note), so this confirmation is the authority.",
+    "regulatory_class": "APPROVED HUMAN DRUG - compliance section written specifically; RUO boilerplate does not apply",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "87.99"
+      },
+      {
+        "variant": "30mg",
+        "price_usd": "115.49"
+      },
+      {
+        "variant": "60mg",
+        "price_usd": "175.99"
+      }
+    ],
+    "note": "Price, SKU, stock, variants and categories are reference only. NOT part of this content payload.",
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "GLP-1TRZ 10mg.png",
+        "upload_as": "amino-glp-1trz-10mg.png"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "GLP-1TRZ 20mg.png",
+        "upload_as": "amino-glp-1trz-20mg.png"
+      },
+      {
+        "variant": "30mg",
+        "source_file": "GLP-1TRZ 30mg.png",
+        "upload_as": "amino-glp-1trz-30mg.png"
+      },
+      {
+        "variant": "60mg",
+        "source_file": "GLP-1TRZ 60mg.png",
+        "upload_as": "amino-glp-1trz-60mg.png"
+      }
+    ],
+    "references": [
+      "PubChem PUG REST (compound/name/tirzepatide): MolecularFormula C225H348N48O68, MolecularWeight 4813; CIDs incl. 166567236, 163285897",
+      "PubChem synonyms: CAS 2023788-19-2",
+      "PMID 36050763 doi:10.1186/s12933-022-01604-7 - Cardiovasc Diabetol - dual GIP/GLP-1 co-agonist; SURPASS 1-5; head-to-head vs semaglutide 1.0mg; open GIP mechanism question",
+      "PMID 38302593 doi:10.1038/s41366-024-01473-y - Int J Obes - obesity pipeline; tirzepatide up to 22.5% weight loss in phase 3 obesity trials",
+      "PMID 38687506 doi:10.2337/dci23-0100 - Diabetes Care - incretin pharmacotherapy and lean mass loss",
+      "PMID 33068776 doi:10.1016/j.molmet.2020.101102 - Mol Metab - GLP-1 RA class mechanisms"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for 10/20/30/60 mg presentations - no data supplied",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset",
+      "Sterility and endotoxin content - not established for research material"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to know what GLP-1TRZ actually is, confirm it is tirzepatide, and compare it against semaglutide and retatrutide.",
+    "primary_keyword": "tirzepatide",
+    "secondary_keywords": [
+      "GLP-1TRZ",
+      "tirzepatide research peptide",
+      "GIP GLP-1 dual agonist",
+      "tirzepatide molecular weight",
+      "tirzepatide CAS number",
+      "dual incretin agonist"
+    ],
+    "long_tail_keywords": [
+      "what is GLP-1TRZ",
+      "is GLP-1TRZ the same as tirzepatide",
+      "tirzepatide molecular formula C225H348N48O68",
+      "tirzepatide vs semaglutide difference",
+      "tirzepatide vs retatrutide",
+      "is tirzepatide a GLP-1 analogue",
+      "tirzepatide mechanism GIP receptor",
+      "tirzepatide SURPASS trial results",
+      "does tirzepatide cause muscle loss",
+      "research grade tirzepatide verification"
+    ],
+    "semantic_terms": [
+      "incretin",
+      "GIP receptor",
+      "GLP-1 receptor",
+      "dual agonist",
+      "acylation",
+      "C20 fatty diacid",
+      "albumin binding",
+      "SURPASS",
+      "HbA1c",
+      "lean mass",
+      "sarcopenia",
+      "high-resolution mass spectrometry",
+      "reverse-phase HPLC",
+      "lyophilised",
+      "fill mass"
+    ],
+    "name_variations": [
+      "GLP-1TRZ",
+      "tirzepatide",
+      "Mounjaro (brand)",
+      "Zepbound (brand)",
+      "LY3298176",
+      "GIP/GLP-1 co-agonist"
+    ],
+    "informational_queries": [
+      "what is tirzepatide",
+      "tirzepatide mechanism of action",
+      "tirzepatide vs semaglutide",
+      "is GLP-1TRZ tirzepatide",
+      "tirzepatide lean mass loss"
+    ],
+    "commercial_queries": [
+      "buy tirzepatide research peptide",
+      "GLP-1TRZ 10mg 20mg 30mg 60mg",
+      "tirzepatide certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns the tirzepatide and GLP-1TRZ intent. /product/semaglutide owns single-target GLP-1; /product/glp-3rta owns retatrutide. Comparison FAQs here must link out rather than target those pages primary keywords.",
+    "h1": "Driven by CMS name field; renders as \"GLP-1TRZ\" after extractDosageFromName() strips the dosage suffix. Generic name is carried in seoTitle and the opening sentence so the identity is machine-readable."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/semaglutide",
+        "anchor": "Semaglutide",
+        "rationale": "The head-to-head comparator in the cited trial evidence; highest-intent comparison query.",
+        "verified": true
+      },
+      {
+        "route": "/product/glp-3rta",
+        "anchor": "GLP-3RTA (retatrutide)",
+        "rationale": "Completes the single/dual/triple agonist set.",
+        "verified": true
+      },
+      {
+        "route": "/product/cagrilintide",
+        "anchor": "Cagrilintide",
+        "rationale": "Amylin analogue studied in combination with incretin agonists.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Relevant to the fill-mass versus peptide-content discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement for an approved-drug molecule.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Commercial promotion inappropriate adjacent to an approved-drug molecule."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Tirzepatide (GLP-1TRZ) | Dual GIP/GLP-1 Agonist | Heramino",
+    "seoDescription": "Tirzepatide is a dual GIP and GLP-1 receptor agonist, CAS 2023788-19-2, MW 4813. An approved medicine exists; this research material is not that product.",
+    "description": "Tirzepatide is a dual GIP and GLP-1 receptor co-agonist. PubChem records a molecular formula of C225H348N48O68 and molecular weight 4813, with CAS 2023788-19-2 and CIDs including 166567236 and 163285897. Approved tirzepatide medicines exist and are available on prescription; the material supplied here is research-grade and is not an approved product. Supplied for laboratory research use only.",
+    "productDetailsTitle": "A Dual Agonist, and a Compound That Already Has an Approved Form",
+    "productDetailsDescription": "Tirzepatide is a large modified peptide acting as a co-agonist at two incretin receptors. PubChem records a molecular formula of C225H348N48O68 and a molecular weight of 4813, with CAS 2023788-19-2 and CIDs including 166567236 and 163285897. At that mass it is among the largest compounds in this catalogue, and the formula contains no sulfur, so there is no disulfide bridge to reduce.\n\nIts defining pharmacological feature is dual receptor activity. GLP-1 receptor agonists were established before it; tirzepatide adds agonism at the receptor for glucose-dependent insulinotropic polypeptide, GIP. A review in Cardiovascular Diabetology (PMID 36050763) characterises it as a dual GIP and GLP-1 co-agonist and covers the SURPASS 1 to 5 programme, including a head-to-head comparison against semaglutide 1.0 mg.\n\nThat review also records something more interesting than the efficacy data, and it is the detail worth carrying away. The contribution of the GIP component remains an open mechanistic question. GIP receptor pharmacology has historically been ambiguous, with both agonism and antagonism argued to be metabolically favourable, and a compound that works well while engaging it does not by itself settle which account is right. So the most pharmacologically interesting question about this molecule is not whether it produces an effect but why, and that question is live.\n\nThis product differs from most of the catalogue in one crucial respect: approved tirzepatide medicines exist. That changes what research material means here. For an investigational compound, research-grade material is the only form there is. For this one, a regulator-reviewed product exists, manufactured under pharmaceutical quality systems with established labelling, and the material supplied here is not it. The compliance section sets out what follows from that.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10, 20, 30, 40 and 60 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here. Sterility and endotoxin content are not established for research material and are not claimed. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Phase 3 Evidence, and the Question of What Is Lost",
+    "researchFocusDescription": "This compound has a stronger evidence base than almost anything else in this catalogue, which makes it a useful case for reading such evidence carefully rather than only citing its headline.\n\nThe Cardiovascular Diabetology review (PMID 36050763) covers the SURPASS 1 to 5 trials in type 2 diabetes and the head-to-head against semaglutide 1.0 mg. A review in the International Journal of Obesity (PMID 38302593) surveys the obesity development landscape and puts the phase 3 figure at as much as 22.5 per cent of body weight. Those are large, randomised, regulator-reviewed results, and they are why approved products exist.\n\nBroader mechanism for the class is set out in Molecular Metabolism (PMID 33068776), covering GLP-1 receptor agonist mechanisms: effects on insulin secretion, gastric emptying and central appetite regulation that account for both the glycaemic and the weight effects.\n\nThe reference that deserves the most attention is the one least often quoted. A paper in Diabetes Care (PMID 38687506) addresses incretin pharmacotherapy and lean mass loss. Across this class, substantial total weight reduction is accompanied by loss of lean tissue as well as fat. A figure of 22.5 per cent weight loss describes how much was lost, not what, and those are different questions with different implications. Lean mass contributes to resting metabolic rate, strength and physical function, and the composition of a given weight change matters for the outcome it produces.\n\nThat is not a criticism of the compound, which has been studied and approved on evidence this page is not disputing. It is an observation about how the evidence is summarised. Any account of this class built on a single weight percentage has left out a variable the published literature addresses explicitly.\n\nOn the open mechanistic question, the GIP contribution remains unresolved. A dual agonist producing better results than a single agonist is consistent with GIP agonism being beneficial, and also with other explanations including differences in potency, exposure and receptor coverage. Distinguishing them requires experiments designed for the purpose rather than inference from a comparative trial outcome.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Research Material Against an Approved Standard",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And sterility and endotoxin content, which are not established for research material.\n\nThose gaps carry a particular weight for this compound because a benchmark exists. An approved tirzepatide product is released against pharmaceutical specifications covering identity, assay, related substances, sterility and endotoxin, under a quality system subject to regulatory inspection. Research-grade material is not. The difference is not a matter of degree in how carefully the same thing was made; it is the difference between material with a documented specification and material without one. Nothing on this page asserts equivalence to an approved product.\n\nFor a modified peptide of 4813 daltons, related-substance control is also a substantial analytical undertaking, since truncations, deletions and incomplete modifications are numerous and some are chromatographically close to the main peak. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile; both are methods a researcher might apply rather than methods applied to this lot. Heramino has not performed independent laboratory testing or manufacturing validation on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "An Approved Medicine Exists, and This Is Not It",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThis compliance notice differs from most in this catalogue because the regulatory position differs. Tirzepatide is an approved human medicine. Approved products containing it are available on prescription, with regulator-reviewed labelling, established dosing, a characterised adverse-effect profile, contraindications, interaction information and ongoing post-marketing surveillance.\n\nThe material supplied here is not an approved product and is not a substitute for one. It has not been manufactured under pharmaceutical quality systems, has not been released against a compendial or regulatory specification, has not been tested for sterility or bacterial endotoxin, and carries no approved labelling. The existence of an approved medicine containing the same active compound does not transfer any of that product's assurances to this material. Someone who needs tirzepatide needs the approved product, obtained on prescription through a regulated supply chain, with the clinical oversight that comes with it.\n\nType 2 diabetes and obesity are serious conditions requiring clinical management, and approved treatments for both exist. Tirzepatide medicines have specific contraindications, warnings and monitoring requirements set out in their approved labelling. None of that information is reproduced here, and this page is not a source for it.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The milligram figures in the research descriptions above are reported trial parameters, and the vial quantities are fill masses; neither is a dose.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician.",
+    "faqs": [
+      {
+        "question": "What is tirzepatide?",
+        "answer": "A large modified peptide acting as a co-agonist at the GIP and GLP-1 receptors. PubChem records a formula of C225H348N48O68 and molecular weight 4813, with CAS 2023788-19-2 and CIDs including 166567236 and 163285897. It is an approved human medicine, and the material supplied here is research-grade rather than an approved product."
+      },
+      {
+        "question": "How does it differ from a GLP-1 agonist?",
+        "answer": "By adding agonism at the receptor for glucose-dependent insulinotropic polypeptide. A review in Cardiovascular Diabetology (PMID 36050763) characterises it as a dual GIP and GLP-1 co-agonist and covers the SURPASS 1 to 5 programme, including a head-to-head comparison against semaglutide 1.0 mg."
+      },
+      {
+        "question": "Is the GIP mechanism understood?",
+        "answer": "Not fully, and that is the most interesting open question about the molecule. GIP receptor pharmacology has historically been ambiguous, with both agonism and antagonism argued to be metabolically favourable. A dual agonist performing well is consistent with GIP agonism helping and also with differences in potency, exposure and receptor coverage."
+      },
+      {
+        "question": "What weight loss has been reported?",
+        "answer": "A review in the International Journal of Obesity (PMID 38302593) records up to 22.5 per cent in phase 3 obesity trials. That is a large, randomised, regulator-reviewed result. It describes how much weight was lost rather than what tissue was lost, which is a separate question addressed elsewhere in the literature."
+      },
+      {
+        "question": "What about lean mass?",
+        "answer": "A paper in Diabetes Care (PMID 38687506) addresses incretin pharmacotherapy and lean mass loss. Across this class, substantial weight reduction is accompanied by loss of lean tissue as well as fat. Lean mass contributes to resting metabolic rate, strength and physical function, so composition matters to the outcome a weight figure produces."
+      },
+      {
+        "question": "Is this the same as the approved medicine?",
+        "answer": "No. Approved tirzepatide products are available on prescription with regulator-reviewed labelling, established dosing, a characterised adverse-effect profile and post-marketing surveillance. This material is research-grade: not made under pharmaceutical quality systems, not released against a regulatory specification, not tested for sterility or endotoxin, and carrying no approved labelling."
+      },
+      {
+        "question": "Does the existence of an approved product say anything about this material?",
+        "answer": "Nothing that transfers. The approved product's assurances attach to that product, which was manufactured, tested and labelled under a regulated quality system. Sharing an active compound does not carry any of that across. Someone who needs tirzepatide needs the approved product through a regulated supply chain with clinical oversight."
+      },
+      {
+        "question": "Why does purity matter for a peptide this size?",
+        "answer": "Because a 4813-dalton modified peptide admits many more closely related impurities than a short sequence: truncations, deletions and incomplete modifications, some of them chromatographically close to the main peak. Related-substance control is a substantial analytical undertaking, which is why an approved product's specification covers it and why its absence here matters."
+      },
+      {
+        "question": "Does it have a disulfide bridge?",
+        "answer": "No. The formula C225H348N48O68 contains no sulfur, so there are no cysteine residues and no disulfide bridge. That removes one common analytical complication: there is no reduced versus oxidised form to distinguish and no small mass shift to resolve against a large total mass."
+      },
+      {
+        "question": "What do the vial quantities mean?",
+        "answer": "They are fill masses, not statements of peptide content and not doses. Salt form and counter-ion content are unverified and both affect molar calculations, so a molar quantity should be derived from analysis of the lot. Sterility and endotoxin content are also not established and are not claimed."
+      }
+    ]
+  }
+}

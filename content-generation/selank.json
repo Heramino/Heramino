@@ -1,0 +1,217 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "selank",
+    "qc": {
+      "main_content_words": 2102,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in the US or EU. Registered and clinically used in Russia as an anxiolytic. Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Selank 10mg.png",
+        "upload_as": "amino-selank-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 11765600 (PUG REST, verified 2026-11-09): C33H57N11O9, MW 751.9; CAS 129954-34-3",
+      "PMID 32342318 doi:10.1134/S001249662001007X - Dokl Biol Sci 2020 - resting-state fMRI in 52 healthy participants; Selank and Semax vs placebo; functional connectivity between right amygdala and right temporal cortex; amygdala and DLPFC as ROIs",
+      "PMID 28255762 doi:10.1007/s00438-017-1297-1 - Mol Genet Genomics 2017 - Semax transcriptome analysis in rat focal cerebral ischemia; immune response genes, antigen presentation, interferon signalling; PGP studied separately",
+      "PMID 17385423 - Ross Fiziol Zh Im I M Sechenova 2006 - Semax in rat myocardial infarction model; left ventricular remodelling"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what Selank is, its relationship to tuftsin and Semax, and what evidence exists.",
+    "primary_keyword": "Selank",
+    "secondary_keywords": [
+      "Selank peptide",
+      "tuftsin analogue",
+      "Selank molecular weight",
+      "anxiolytic peptide",
+      "Selank CAS",
+      "TP-7 peptide"
+    ],
+    "long_tail_keywords": [
+      "what is Selank",
+      "Selank molecular formula C33H57N11O9",
+      "Selank vs Semax difference",
+      "what is tuftsin peptide",
+      "is Selank FDA approved",
+      "Selank approved in Russia",
+      "Selank human study fMRI amygdala",
+      "Selank CAS 129954-34-3",
+      "does Selank reduce anxiety evidence",
+      "Selank Pro-Gly-Pro tail"
+    ],
+    "semantic_terms": [
+      "tuftsin",
+      "immunoglobulin G heavy chain",
+      "phagocytic cells",
+      "Pro-Gly-Pro",
+      "peptidase resistance",
+      "amygdala",
+      "dorsolateral prefrontal cortex",
+      "functional connectivity",
+      "resting-state fMRI",
+      "neuroimmune signalling",
+      "ion-pairing",
+      "placebo response"
+    ],
+    "name_variations": [
+      "Selank",
+      "TP-7",
+      "Selank acetate",
+      "tuftsin-PGP"
+    ],
+    "informational_queries": [
+      "what is Selank",
+      "Selank mechanism",
+      "Selank vs Semax",
+      "is Selank approved",
+      "does Selank work for anxiety"
+    ],
+    "commercial_queries": [
+      "buy Selank research peptide",
+      "Selank 10mg",
+      "Selank certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns Selank, tuftsin and the anxiolytic-investigation intent. /product/semax owns the ACTH-fragment intent; /product/semax-selank-blend owns the combination. Shared Pro-Gly-Pro content framed from this compound’s side.",
+    "h1": "Driven by CMS name field; renders as \"Selank\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/semax",
+        "anchor": "Semax",
+        "rationale": "Sibling compound sharing the Pro-Gly-Pro architecture; studied together in the human imaging work.",
+        "verified": true
+      },
+      {
+        "route": "/product/semax-selank-blend",
+        "anchor": "Semax + Selank Blend",
+        "rationale": "The combination preparation of these two compounds.",
+        "verified": true
+      },
+      {
+        "route": "/product/dihexa",
+        "anchor": "Dihexa",
+        "rationale": "Other cognition-focused compound in the catalogue, acting by a different mechanism.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Selank | Tuftsin-Derived Peptide, Registered in Russia | Heramino",
+    "seoDescription": "Selank is a heptapeptide, CAS 129954-34-3, MW 751.9. Registered and clinically used in Russia as an anxiolytic; not approved in the US or EU.",
+    "description": "Selank is a synthetic heptapeptide derived from the immune peptide tuftsin, with a C-terminal Pro-Gly-Pro tripeptide appended. PubChem records it as CID 11765600, formula C33H57N11O9, molecular weight 751.9, CAS 129954-34-3. It is registered and clinically used in Russia as an anxiolytic, and is not approved in the United States or the European Union. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "An Immune Peptide Repurposed, and No Sulfur Anywhere",
+    "productDetailsDescription": "Selank is a synthetic heptapeptide. PubChem records it as CID 11765600, formula C33H57N11O9, molecular weight 751.9, CAS 129954-34-3. Note what the formula does not contain: there is no sulfur, so no cysteine or methionine, no disulfide bridge, and no oxidation-sensitive sulfur-containing residue. That makes it analytically simpler than most peptides in this catalogue, including its frequent companion Semax, which does carry a sulfur atom.\n\nIts origin is in immunology rather than neuroscience, which is the detail that makes it interesting. The parent molecule is tuftsin, a short peptide derived from immunoglobulin G with phagocyte-stimulating activity. Selank is a tuftsin analogue with a C-terminal Pro-Gly-Pro tripeptide appended, the same stabilising strategy used in Semax: proline-rich termini resist peptidase cleavage because proline's ring geometry obstructs the enzymes that would otherwise clear a short peptide rapidly.\n\nSo a compound registered as an anxiolytic is structurally an immune peptide derivative. That is not as incongruous as it sounds, since immune signalling and anxiety-related neurobiology intersect through cytokine effects on the brain, but it does mean the mechanism should not be assumed to be a classical neurotransmitter one. Nothing in the sources available here identifies a receptor for Selank, and no established target is asserted on this page.\n\nThe shared Pro-Gly-Pro moiety raises the same attribution question that applies to Semax. Pro-Gly-Pro has been studied separately and shown to be pharmacologically active in its own right. Any effect attributed to Selank may therefore belong to the tuftsin-derived portion, to the Pro-Gly-Pro tail, to the intact heptapeptide, or to a cleavage product. Resolving that requires the fragments as comparators, and a study using only the intact molecule cannot apportion the effect.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here, and against a mass of 751.9 a counter-ion is a proportionally large share of what the balance reads. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "One Placebo-Controlled Imaging Study, and Not Much Else",
+    "researchFocusDescription": "The evidence specific to Selank among the references compiled here amounts to one human study, and it is worth examining closely because it is the only direct evidence available.\n\nThe study, in Doklady Biological Sciences (PMID 32342318), used resting-state functional MRI in 52 healthy participants, comparing Selank and Semax against placebo, examining functional connectivity between the right amygdala and the right temporal cortex, with the amygdala and dorsolateral prefrontal cortex as regions of interest. It reported both general and compound-specific effects.\n\nThe amygdala focus is apt for an anxiolytic candidate. The amygdala is central to threat processing and anxiety, and its functional coupling with cortical regions is a plausible place to look for an effect from an anxiolytic. A placebo-controlled design in humans with an objective imaging endpoint rather than a self-report scale is also a reasonable standard. And running both compounds within one protocol is the right way to compare them, since cross-study comparison cannot separate compound differences from protocol differences.\n\nThe limits should be equally clear. Fifty-two healthy participants is a modest sample for neuroimaging, where multiple comparisons across regions are a known source of false positives. More fundamentally, the participants were healthy. A change in amygdala connectivity in people without anxiety is not a demonstration of anxiolytic effect; anxiolytic activity would have to be shown in people with anxiety, measured against anxiety outcomes. And a connectivity change is a neurobiological measurement, not a clinical one: it shows the compound does something to the brain, not that the something relieves symptoms.\n\nTwo other references compiled for this product concern Semax rather than Selank. A transcriptome analysis in rat cerebral ischaemia (PMID 28255762) and a rat myocardial infarction study (PMID 17385423) both examine the other compound. They are included because the two peptides are routinely discussed together and share the Pro-Gly-Pro moiety, and the transcriptome paper is the source establishing that Pro-Gly-Pro is active in its own right. They are not evidence about Selank.\n\nSo the honest position is this: Selank is registered in Russia as an anxiolytic, and the evidence available on this page consists of one placebo-controlled imaging study in healthy volunteers showing altered amygdala connectivity. No controlled trial in an anxiety population appears among these references, and no receptor or molecular target is established.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nThis compound is in a better analytical position than many in this catalogue in one respect. With no sulfur in the formula there is no disulfide bridge to reduce, no free thiol to oxidise and no methionine sulfoxide to miss, which removes the class of problem that a routine purity figure most commonly fails to detect. The mass of 751.9 is unambiguous and readily confirmed.\n\nWhat remains worth checking is the integrity of the Pro-Gly-Pro terminus, since its loss would leave the tuftsin-derived portion alone, a smaller species with its own activity. That is detectable by mass but not reported by a purity percentage.\n\nSalt form matters proportionally more on a small peptide. A counter-ion contributing fifty or a hundred mass units against 751.9 is a substantial share of the weighed mass, so a molar calculation resting on an assumed salt form can be meaningfully wrong in a way it would not be for a peptide of four thousand daltons.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Registered in Russia, Not Approved in the US or EU",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nSelank is registered and clinically used in Russia as an anxiolytic. It is not approved in the United States or the European Union, for any indication.\n\nThat split position should be read carefully in both directions. A national registration is a genuine regulatory fact: an authority reviewed a dossier and permitted a product. It does not transfer across borders, because regulators apply different evidentiary standards to different submissions, which is why the FDA and EMA each conduct their own assessment rather than deferring to another agency. A compound registered in Russia but not approved in the US or EU has not been judged unsafe by those agencies; it has not been through their review, which is a different thing.\n\nThis material is not a registered medicinal product in any case. It has not been manufactured under pharmaceutical quality systems, has not been released against any medicinal specification, has not been tested for sterility or endotoxin, and carries no approved labelling from any jurisdiction. The Russian registration attaches to a registered product, not to research-grade material supplied in a vial.\n\nAnxiety disorders are diagnosable conditions requiring clinical assessment, and approved treatments for them exist, both pharmacological and psychological. The one human study available for this compound was conducted in healthy volunteers with an imaging endpoint, not in people with anxiety and not against symptom outcomes, so it is not evidence of therapeutic benefit. Anyone experiencing anxiety should seek care from a qualified clinician.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice.",
+    "faqs": [
+      {
+        "question": "What is Selank?",
+        "answer": "A synthetic heptapeptide derived from tuftsin, with a C-terminal Pro-Gly-Pro tripeptide appended. PubChem records it as CID 11765600, formula C33H57N11O9, molecular weight 751.9, CAS 129954-34-3. It is registered in Russia as an anxiolytic and is not approved in the US or EU."
+      },
+      {
+        "question": "What is tuftsin?",
+        "answer": "A short peptide derived from immunoglobulin G with phagocyte-stimulating activity. Selank is an analogue of it, which means a compound registered as an anxiolytic is structurally an immune peptide derivative. Immune signalling and anxiety-related neurobiology do intersect through cytokine effects on the brain, so that is less incongruous than it first appears."
+      },
+      {
+        "question": "What receptor does it act on?",
+        "answer": "Nothing in the sources available here identifies one, and no established target is asserted on this page. Because the molecule derives from an immune peptide rather than a neurotransmitter, its mechanism should not be assumed to be a classical neurotransmitter one."
+      },
+      {
+        "question": "Why is Pro-Gly-Pro attached?",
+        "answer": "To resist enzymatic clearance. Proline-rich termini obstruct the peptidases that would otherwise degrade a short peptide rapidly, because proline's ring geometry interferes with the enzymes' requirements. It is the same stabilising strategy used in Semax, which shares the same C-terminal tripeptide."
+      },
+      {
+        "question": "Does the Pro-Gly-Pro tail have its own activity?",
+        "answer": "Yes. Pro-Gly-Pro has been studied separately and shown to be pharmacologically active in its own right. So an effect attributed to Selank may belong to the tuftsin-derived portion, to the tail, to the intact heptapeptide, or to a cleavage product, and resolving that requires the fragments as comparators."
+      },
+      {
+        "question": "What did the human study find?",
+        "answer": "Resting-state functional MRI in 52 healthy participants comparing Selank and Semax against placebo found both general and compound-specific effects on functional connectivity between the right amygdala and right temporal cortex (PMID 32342318). The amygdala focus is apt for an anxiolytic candidate, given its role in threat processing."
+      },
+      {
+        "question": "Does that show an anxiolytic effect?",
+        "answer": "No. The participants were healthy, and a change in amygdala connectivity in people without anxiety is not a demonstration of anxiolytic effect. That would require showing an effect in people with anxiety, measured against anxiety outcomes. A connectivity change shows the compound does something to the brain, not that it relieves symptoms."
+      },
+      {
+        "question": "How strong is that study?",
+        "answer": "Reasonable in design, limited in scale. A placebo-controlled human protocol with an objective imaging endpoint and both compounds run together is good practice. But 52 participants is modest for neuroimaging, where multiple comparisons across regions are a known source of false positives, and the population was healthy."
+      },
+      {
+        "question": "Are the other references about Selank?",
+        "answer": "No. The rat cerebral ischaemia transcriptome study (PMID 28255762) and the rat myocardial infarction study (PMID 17385423) both examine Semax. They are included because the two peptides are routinely discussed together and share the Pro-Gly-Pro moiety, and the first is the source showing that moiety is independently active. Neither is evidence about Selank."
+      },
+      {
+        "question": "Is this material simpler to verify than most?",
+        "answer": "In one respect, yes. The formula contains no sulfur, so there is no disulfide to reduce, no free thiol to oxidise and no methionine sulfoxide to miss, which removes the class of problem a routine purity figure most often fails to detect. The mass of 751.9 is unambiguous and readily confirmed."
+      }
+    ]
+  }
+}

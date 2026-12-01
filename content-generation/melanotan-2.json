@@ -1,0 +1,230 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "melanotan-2",
+    "qc": {
+      "main_content_words": 2929,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Multiple national health organisations have issued safety warnings regarding melanotan I and II.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Melanotan-2 10mg.png",
+        "upload_as": "amino-melanotan-2-10mg.png"
+      }
+    ],
+    "critical_analytical_finding": "NEAR-ISOBARIC WITH PT-141. Melanotan-II is C50H69N15O9, MW 1024.2 (CID 92432). PT-141 / bremelanotide is C50H68N14O10, MW 1025.2 (CID 9941379). The two differ by one hydrogen and one nitrogen replaced by one oxygen - approximately 1 g/mol on molecules of about 1024, i.e. roughly 0.1 per cent. Bremelanotide is effectively the C-terminal amide of Melanotan-II replaced by a hydroxyl. CONSEQUENCE: intact low-resolution mass spectrometry CANNOT reliably distinguish these two compounds, and both are sold in this catalogue. Derived by comparing the two VERIFIED PubChem formulas; stated as an arithmetic consequence, not as a database-sourced figure.",
+    "references": [
+      "PubChem CID 92432 (PUG REST, verified 2026-11-09, matched name \"melanotan II\"): C50H69N15O9, MW 1024.2, CAS 121062-08-6.",
+      "PubChem CID 9941379 (bremelanotide, verified 2026-11-09): C50H68N14O10, MW 1025.2 - included here to document the near-isobaric relationship.",
+      "PMID 28266027 doi:10.1111/ijd.13585 - Int J Dermatol 56(10):975-980 - review of risks of UNREGULATED use of alpha-MSH analogues. Increasing case reports of cutaneous complications from both melanotan I and II, particularly melanocytic changes in existing moles and newly emerging (dysplastic) nevi. FOUR case reports of melanomas emerging from existing moles during or shortly after melanotan use; conclusive causal evidence LACKING. Multiple national health organisations have issued safety warnings. Reviewers note questions regarding preparation, administration and dosage of these substances, and describe melanotan as part of a tanning culture in certain subpopulations.",
+      "PMID 31119650 doi:10.1007/s40257-019-00444-8 - Am J Clin Dermatol 20(5):669-682 - systematic review of eruptive melanocytic nevi; 93 articles, 179 patients. Suspected causes: skin and other diseases 50%; immunosuppressive agents, chemotherapy or MELANOTAN 41%; miscellaneous including idiopathic 9%. 16% of cases had at least one histologically confirmed dysplastic nevus; five cases of associated melanoma. Authors state the nature of the data PRECLUDED assessment of risk of malignant transformation.",
+      "PMID 22425244 doi:10.1016/j.ad.2011.10.001 - Actas Dermosifiliogr 103(4):329-31 - case report, eruptive dysplastic nevi following melanotan use."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Cyclic (lactam) ring integrity - Melanotan-II is cyclic and the linear form is a distinct compound differing by only 18 mass units",
+      "Discrimination from PT-141 / bremelanotide - the two differ by roughly 1 g/mol and intact low-resolution MS cannot separate them",
+      "D-amino acid configuration - non-natural stereochemistry is part of the design and is invisible to mass spectrometry"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with safety and verification components. The searcher wants to know what Melanotan-2 is, whether it is risky, and how it differs from Melanotan-1 and PT-141.",
+    "primary_keyword": "Melanotan-2",
+    "secondary_keywords": [
+      "Melanotan II",
+      "MT-2 peptide",
+      "Melanotan-2 molecular weight",
+      "melanocortin agonist",
+      "Melanotan 2 vs PT-141",
+      "melanotan safety"
+    ],
+    "long_tail_keywords": [
+      "what is Melanotan-2",
+      "is Melanotan-2 safe",
+      "Melanotan-2 molecular formula C50H69N15O9",
+      "Melanotan-2 CAS 121062-08-6",
+      "Melanotan-2 vs PT-141 difference",
+      "melanotan melanoma case reports",
+      "melanotan dysplastic nevi",
+      "is Melanotan-2 approved anywhere",
+      "Melanotan-2 MC4R",
+      "Melanotan-2 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "melanocortin receptor",
+      "MC1R",
+      "MC3R",
+      "MC4R",
+      "alpha-MSH",
+      "cyclic peptide",
+      "lactam bridge",
+      "receptor selectivity",
+      "eruptive melanocytic nevi",
+      "dysplastic nevi",
+      "melanoma",
+      "case report",
+      "confounding",
+      "near-isobaric",
+      "high-resolution mass spectrometry",
+      "D-amino acid"
+    ],
+    "name_variations": [
+      "Melanotan-2",
+      "Melanotan II",
+      "MT-2",
+      "MT-II",
+      "MT2",
+      "Melanotan-1 / afamelanotide is a DIFFERENT compound",
+      "PT-141 / bremelanotide is a DIFFERENT, near-isobaric compound"
+    ],
+    "informational_queries": [
+      "what is Melanotan-2",
+      "is Melanotan-2 dangerous",
+      "Melanotan-2 vs Melanotan-1",
+      "does Melanotan-2 cause melanoma",
+      "Melanotan-2 mechanism"
+    ],
+    "commercial_queries": [
+      "buy Melanotan-2",
+      "Melanotan-2 10mg",
+      "MT-2 research peptide",
+      "Melanotan-2 COA"
+    ],
+    "cannibalisation_check": "Owns Melanotan-2 and the melanotan safety-signal and near-isobaric-identity intents. /product/melanotan-1 owns afamelanotide and the EPP intent; /product/pt-141 owns bremelanotide and the HSDD intent.",
+    "h1": "Driven by CMS name field; renders as \"Melanotan-2\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/pt-141",
+        "anchor": "PT-141",
+        "rationale": "Near-isobaric successor compound differing by roughly 1 g/mol; critical for the identity-verification discussion and for selectivity comparison.",
+        "verified": true
+      },
+      {
+        "route": "/product/melanotan-1",
+        "anchor": "Melanotan-1",
+        "rationale": "MC1R-selective comparator with a genuine approval; the selectivity contrast is the central pharmacological point.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Alpha-MSH fragment acting at least partly independently of melanocortin receptors; informative mechanistic contrast.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Melanotan-2 | Cyclic alpha-MSH Analogue, Safety Warnings | Heramino",
+    "seoDescription": "Melanotan-2 is a cyclic alpha-MSH analogue, CAS 121062-08-6, MW 1024.2. Near-isobaric with bremelanotide, and the subject of national health safety warnings.",
+    "description": "Melanotan-2 is a cyclic lactam analogue of alpha-melanocyte-stimulating hormone. PubChem records it as CID 92432, formula C50H69N15O9, molecular weight 1024.2, CAS 121062-08-6. It is within about 1 g/mol of bremelanotide, which low-resolution mass spectrometry cannot separate. No jurisdiction has approved it, and several national health bodies have put out safety warnings covering melanotan I and II. Supplied for laboratory research use only.",
+    "productDetailsTitle": "A Cyclic Peptide That Is Nearly Isobaric With a Different Drug",
+    "productDetailsDescription": "Melanotan-2 is a synthetic analogue of alpha-melanocyte-stimulating hormone. PubChem records it as CID 92432, formula C50H69N15O9, molecular weight 1024.2, CAS 121062-08-6.\n\nThree structural features define it, and all three create analytical problems that a routine certificate does not address.\n\nFirst, it is cyclic. The molecule contains a lactam ring, and the linear form is a distinct compound differing by only 18 mass units, the mass of a water molecule lost on ring closure. Eighteen units against 1024.2 is under two per cent, resolvable by a good instrument and easy to miss on a poor one. Cyclic ring integrity is unverified for this product, and a linear analogue is pharmacologically different from a cyclised one because the ring constrains the conformation that binds the receptor.\n\nSecond, and more consequential, is the relationship with bremelanotide. PubChem records bremelanotide as CID 9941379, formula C50H68N14O10, molecular weight 1025.2. That is roughly one mass unit from Melanotan-2. These are different compounds with different pharmacology and different regulatory status, and intact low-resolution mass spectrometry cannot separate them. A certificate reporting an observed mass of about 1025 with modest resolution has not distinguished the two. Discriminating them requires high-resolution mass spectrometry, where the exact masses differ measurably, or fragmentation analysis, or orthogonal separation against reference standards.\n\nThird, the molecule contains D-amino acids. Non-natural stereochemistry is part of the design, and it is invisible to mass spectrometry because a D residue has the same mass as its L counterpart. A purity figure does not address configuration either. Establishing it requires chiral analysis.\n\nTaken together, these three features mean that the two tests most commonly supplied for a peptide, a mass and a purity percentage, can both come back satisfactory on material that is linear rather than cyclic, has the wrong stereochemistry, or is a different compound entirely. That is unusual, and it is why identity work on this product needs to be specified rather than assumed.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity; that is a fill mass. Salt form, peptide content against fill mass, stability and purity are unverified. The solid is hygroscopic, so a sealed vial should reach room temperature before opening.",
+    "researchFocusTitle": "The Case Literature: Dysplastic Nevi, Melanoma Reports and What They Can Establish",
+    "researchFocusDescription": "The published literature on Melanotan-2 is dominated not by efficacy research but by reports of harm, and the methodological limits of that literature matter as much as its content.\n\nA review in the International Journal of Dermatology (PMID 28266027) addresses the risks of unregulated use of alpha-MSH analogues. It records increasing case reports of cutaneous complications from both melanotan I and II, particularly melanocytic changes in existing moles and newly emerging dysplastic nevi. Four case reports describe melanomas emerging from existing moles during or shortly after melanotan use. The reviewers state explicitly that conclusive causal evidence is lacking. Safety warnings have come from several national health bodies. The reviewers also note questions regarding preparation, administration and dosage of these substances, and describe melanotan as part of a tanning culture in certain subpopulations.\n\nThe largest dataset is a systematic review in the American Journal of Clinical Dermatology (PMID 31119650) on eruptive melanocytic nevi, covering 93 articles and 179 patients. Suspected causes were skin and other diseases in 50 per cent; immunosuppressive agents, chemotherapy or melanotan in 41 per cent; and miscellaneous including idiopathic in 9 per cent. Sixteen per cent of cases had at least one histologically confirmed dysplastic nevus, and there were five cases of associated melanoma. Their data, the authors state, was of a kind that ruled out any assessment of how far malignant transformation risk extended.\n\nA case report in Actas Dermo-Sifiliográficas (PMID 22425244) describes eruptive dysplastic nevi following melanotan use.\n\nWhat this body of evidence can and cannot establish should be stated carefully in both directions. Case reports and case series cannot establish causation: there is no comparison group, no denominator, and reporting is driven by whoever chose to publish. Both review papers say so, one noting that conclusive causal evidence is lacking and the other that the data precluded risk assessment. Anyone citing these papers as proof that Melanotan-2 causes melanoma is overstating them.\n\nBut the converse overstatement is worse. A consistent pattern of reports describing new and dysplastic melanocytic lesions after use of a compound that acts directly on melanocytes is a coherent safety signal, not noise. The mechanism is plausible on its face, since the drug's intended action is melanocyte stimulation. Multiple national health organisations have judged the signal sufficient to warrant public warnings. Absence of proof of causation is not evidence of safety, particularly where the proof would require a study nobody will ethically run.\n\nNo efficacy trial for Melanotan-2 appears among these references. Heramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status: Three Things Routine Testing Will Miss",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Cyclic lactam ring integrity, the linear form being a distinct compound differing by only 18 mass units. Discrimination from PT-141 and bremelanotide, the two differing by roughly 1 g/mol so that intact low-resolution mass spectrometry cannot separate them. And D-amino acid configuration, non-natural stereochemistry being part of the design and invisible to mass spectrometry.\n\nThe last three are the ones worth dwelling on, because they are not ordinary lot-level gaps. Each describes something a standard certificate of analysis cannot detect. A mass measurement at modest resolution will not distinguish Melanotan-2 from bremelanotide at about one unit apart; may not resolve the linear form at eighteen units; and cannot see stereochemistry at all. A chromatographic purity percentage addresses none of the three.\n\nSo on this product the usual pair of tests is not sufficient to establish identity. What would be required is high-resolution mass spectrometry, where the exact masses of the two near-isobaric compounds differ measurably, together with fragmentation analysis or orthogonal separation against authentic reference standards, plus chiral analysis for configuration.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Research Use Only, and Documented Safety Warnings",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nMelanotan-2 is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing, no characterised adverse-effect profile and no post-marketing surveillance, and no efficacy trial for it appears among the references compiled for this page.\n\nMultiple national health organisations have issued safety warnings regarding melanotan I and II. The published literature records increasing case reports of cutaneous complications from unregulated use, particularly melanocytic changes in existing moles and newly emerging dysplastic nevi, and four case reports of melanomas emerging from existing moles during or shortly after melanotan use. A systematic review of eruptive melanocytic nevi attributed 41 per cent of 179 cases to immunosuppressive agents, chemotherapy or melanotan, with 16 per cent having at least one histologically confirmed dysplastic nevus and five cases of associated melanoma. Both reviews state that the data cannot establish causation. That is a limitation of the evidence, not a reassurance: the absence of proof of causation is not evidence of safety, and the signal concerns a compound whose intended action is melanocyte stimulation.\n\nThis information is reproduced because it is the substance of the published record on this compound, not because the material is offered for any use in a person. Anyone concerned about a mole or a change in their skin should see a doctor; melanoma is a serious condition and early assessment matters.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice.",
+    "faqs": [
+      {
+        "question": "What is Melanotan-2?",
+        "answer": "A cyclic lactam analogue of alpha-melanocyte-stimulating hormone. PubChem records it as CID 92432, formula C50H69N15O9, molecular weight 1024.2, CAS 121062-08-6. No jurisdiction has approved it, and several national health bodies have put out safety warnings covering melanotan I and II."
+      },
+      {
+        "question": "Why is it hard to distinguish from bremelanotide?",
+        "answer": "Because they are nearly isobaric. PubChem records bremelanotide as CID 9941379, molecular weight 1025.2, roughly one mass unit from Melanotan-2's 1024.2. They are different compounds with different pharmacology and regulatory status, and intact low-resolution mass spectrometry cannot separate them."
+      },
+      {
+        "question": "How would the two be distinguished?",
+        "answer": "By high-resolution mass spectrometry, where their exact masses differ measurably, together with fragmentation analysis or orthogonal separation against authentic reference standards. A certificate reporting an observed mass of about 1025 at modest resolution has not distinguished them."
+      },
+      {
+        "question": "What does cyclic mean here and why does it matter?",
+        "answer": "The molecule contains a lactam ring, and the linear form is a distinct compound differing by only 18 mass units, the water lost on ring closure. The ring constrains the conformation that binds the receptor, so a linear analogue is pharmacologically different. Ring integrity is unverified for this product."
+      },
+      {
+        "question": "Can testing detect the D-amino acids?",
+        "answer": "Not by the usual methods. A D residue has the same mass as its L counterpart, so mass spectrometry cannot distinguish them, and a purity percentage does not address configuration. Establishing stereochemistry requires chiral analysis, which is not a routine identity test and has not been applied to this lot."
+      },
+      {
+        "question": "So what can a standard certificate establish for this compound?",
+        "answer": "Less than for most. A mass plus a purity percentage will not distinguish Melanotan-2 from bremelanotide at about one unit apart, may not resolve the linear form at eighteen units, and cannot see stereochemistry at all. On this product the usual pair of tests is not sufficient to establish identity."
+      },
+      {
+        "question": "What do the case reports describe?",
+        "answer": "Melanocytic changes in existing moles and newly emerging dysplastic nevi following unregulated use of melanotan I and II, with four case reports of melanomas emerging from existing moles during or shortly after use (PMID 28266027). A case report in Actas Dermo-Sifiliográficas (PMID 22425244) describes eruptive dysplastic nevi after melanotan use."
+      },
+      {
+        "question": "What did the systematic review find?",
+        "answer": "Across 93 articles and 179 patients with eruptive melanocytic nevi (PMID 31119650), suspected causes were skin and other diseases in 50 per cent, immunosuppressive agents, chemotherapy or melanotan in 41 per cent, and miscellaneous including idiopathic in 9 per cent. In 16 per cent of cases at least one dysplastic nevus was confirmed histologically, and melanoma accompanied five of them."
+      },
+      {
+        "question": "Does that prove Melanotan-2 causes melanoma?",
+        "answer": "No, and each review concedes as much: the first notes that conclusive causal evidence is absent, while the second states its data could support no assessment of malignant transformation risk. Case reports have no comparison group and no denominator. Citing them as proof of causation overstates them."
+      },
+      {
+        "question": "Does that mean it is safe?",
+        "answer": "No, and that is the more serious misreading. A consistent pattern of reports of new and dysplastic melanocytic lesions after use of a compound whose intended action is melanocyte stimulation is a coherent safety signal with a plausible mechanism. Multiple national health organisations judged it sufficient to warrant public warnings. Absence of proof of causation is not evidence of safety."
+      }
+    ]
+  }
+}

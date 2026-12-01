@@ -1,0 +1,230 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "melanotan-1",
+    "qc": {
+      "main_content_words": 2939,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "The MOLECULE is FDA-APPROVED as afamelanotide (SCENESSE, NDA 210797, approved 8 October 2019, Clinuvel) to increase pain-free light exposure in adults with a history of phototoxic reactions from erythropoietic protoporphyria. The approved product is a 16 mg controlled-release IMPLANT placed subcutaneously by a clinician every 2 months - not an injectable vial. EU marketing authorisation December 2014; Australian approval October 2020.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Melanotan-1 10mg.png",
+        "upload_as": "amino-melanotan-1-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 16197727 (PUG REST, verified 2026-11-09, matched name \"afamelanotide\"): C78H111N21O19, MW 1646.8, CAS 75921-69-6.",
+      "FDA, SCENESSE (afamelanotide) implant - NDA 210797; approval letter and approval package dated 8 October 2019 (accessdata.fda.gov/drugsatfda_docs/appletter/2019/210797Orig1s000ltr.pdf; .../nda/2019/210797Orig1s000Approv.pdf); label accessdata.fda.gov/drugsatfda_docs/label/2019/210797s000lbl.pdf. 16 mg controlled-release implant for subcutaneous administration, placed by a health professional every 2 months above the anterior supra-iliac crest. Verified 2026-11-09.",
+      "FDA Drug Trials Snapshots: SCENESSE - approval rested on three trials in 244 adult patients aged 18-74 with EPP. In the first trial, drug-arm patients spent approximately 64 hours in direct sunlight without pain versus approximately 41 hours on placebo over 180 days. Most common adverse event implant site reaction, 26/124 (21%) drug versus 12/118 (10%) vehicle. Verified 2026-11-09.",
+      "PMID 28266027 doi:10.1111/ijd.13585 - Int J Dermatol 56(10):975-980 - review of the risks of UNREGULATED use of alpha-MSH analogues. States afamelanotide is the only alpha-MSH analogue approved for use, and has been thoroughly tested and deemed safe; whereas illegal melanotans are likely risky. Increasing case reports of cutaneous complications from unregulated use of BOTH melanotan I and II, particularly melanocytic changes in existing moles and newly emerging (dysplastic) nevi. FOUR case reports describe melanomas emerging from existing moles during or shortly after melanotan use; conclusive causal evidence lacking. MULTIPLE NATIONAL HEALTH ORGANISATIONS have issued safety warnings about melanotan I and II.",
+      "PMID 30704898 doi:10.1016/j.ymgme.2019.01.020 - Mol Genet Metab 128(3):298-303 - EPP/XLP review: partial ferrochelatase deficiency; erythrocyte protoporphyrin accumulates, is activated by sunlight generating singlet oxygen reactions causing tissue damage and excruciating pain; acute non-blistering phototoxicity within minutes of sun exposure; 2-5% develop clinically significant liver dysfunction; anaemia in about 47%, abnormal serum aminotransferases in about 27%.",
+      "PMID 33507118 doi:10.1080/17512433.2021.1879638 - Expert Rev Clin Pharmacol 14(2):151-160 - afamelanotide review: activates eumelanogenesis WITHOUT exposure to UV radiation; acts on melanocortin-1 receptors; clinical studies showed significantly increased sunlight exposure and quality of life; well tolerated, common adverse events headache, fatigue and nausea. Notes the 60-day interval was not based on effectiveness studies."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Whether the supplied material meets the approved drug substance specification for afamelanotide - it should not be assumed to",
+      "D-phenylalanine configuration at position 7 - a defining structural feature, invisible to mass spectrometry, and not addressed by a routine purity figure"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a regulatory component. The searcher wants to know what Melanotan-1 is, that it is afamelanotide, whether it is approved, and how it differs from Melanotan-2.",
+    "primary_keyword": "Melanotan-1",
+    "secondary_keywords": [
+      "afamelanotide",
+      "Melanotan 1 peptide",
+      "SCENESSE",
+      "Melanotan-1 molecular weight",
+      "alpha-MSH analogue",
+      "Melanotan 1 vs 2"
+    ],
+    "long_tail_keywords": [
+      "what is Melanotan-1",
+      "is Melanotan-1 afamelanotide",
+      "is Melanotan-1 FDA approved",
+      "Melanotan-1 molecular formula C78H111N21O19",
+      "Melanotan-1 CAS 75921-69-6",
+      "SCENESSE implant 16 mg",
+      "Melanotan-1 vs Melanotan-2 difference",
+      "melanotan melanoma case reports",
+      "afamelanotide erythropoietic protoporphyria",
+      "Melanotan-1 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "melanocortin-1 receptor",
+      "MC1R",
+      "eumelanogenesis",
+      "eumelanin",
+      "alpha-melanocyte-stimulating hormone",
+      "erythropoietic protoporphyria",
+      "ferrochelatase",
+      "protoporphyrin",
+      "phototoxicity",
+      "singlet oxygen",
+      "controlled-release implant",
+      "D-phenylalanine",
+      "norleucine",
+      "stereoisomer",
+      "dysplastic nevi",
+      "eruptive melanocytic nevi"
+    ],
+    "name_variations": [
+      "Melanotan-1",
+      "Melanotan I",
+      "MT-1",
+      "MT-I",
+      "afamelanotide",
+      "SCENESSE",
+      "[Nle4, D-Phe7]-alpha-MSH",
+      "Melanotan-2 and PT-141 are DIFFERENT compounds"
+    ],
+    "informational_queries": [
+      "what is Melanotan-1",
+      "is Melanotan-1 approved",
+      "Melanotan-1 vs Melanotan-2",
+      "how does Melanotan-1 work",
+      "is melanotan dangerous"
+    ],
+    "commercial_queries": [
+      "buy Melanotan-1",
+      "Melanotan-1 10mg",
+      "afamelanotide research peptide",
+      "Melanotan-1 COA"
+    ],
+    "cannibalisation_check": "Owns Melanotan-1 / afamelanotide and the EPP and implant-dosage-form intents. /product/melanotan-2 owns the cyclic heptapeptide and the tanning-risk intent; /product/pt-141 owns bremelanotide and the HSDD intent. All three cross-link rather than restate.",
+    "h1": "Driven by CMS name field; renders as \"Melanotan-1\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/melanotan-2",
+        "anchor": "Melanotan-2",
+        "rationale": "Essential disambiguation: a cyclic heptapeptide, not a linear 13-residue peptide, with different selectivity and no approval.",
+        "verified": true
+      },
+      {
+        "route": "/product/pt-141",
+        "anchor": "PT-141",
+        "rationale": "Third melanocortin agonist in the catalogue; completes the comparator set for receptor-subtype selectivity work.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Alpha-MSH C-terminal fragment acting at least partly independently of melanocortin receptors; informative mechanistic contrast.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Melanotan-1 (Afamelanotide) | Approved as an Implant Only | Heramino",
+    "seoDescription": "The molecule is FDA-approved as afamelanotide (SCENESSE), but only as a 16 mg clinician-placed implant. CAS 75921-69-6, MW 1646.8. This research material is not that product.",
+    "description": "Melanotan-1 is afamelanotide, an alpha-MSH analogue that activates eumelanogenesis through melanocortin-1 receptors. PubChem records it as CID 16197727, formula C78H111N21O19, molecular weight 1646.8, CAS 75921-69-6. The molecule is FDA-approved as SCENESSE for erythropoietic protoporphyria, but only as a 16 mg controlled-release implant placed by a clinician, not as an injectable vial. This research material is not that product. Supplied for laboratory research use only.",
+    "productDetailsTitle": "An Approved Molecule in an Unapproved Form",
+    "productDetailsDescription": "Melanotan-1 is afamelanotide, a synthetic analogue of alpha-melanocyte-stimulating hormone. PubChem records it, matched on the name afamelanotide, as CID 16197727, formula C78H111N21O19, molecular weight 1646.8, CAS 75921-69-6.\n\nThis compound occupies an unusual position. The molecule is approved: the FDA approved SCENESSE under NDA 210797 on 8 October 2019, to increase pain-free light exposure in adults with a history of phototoxic reactions from erythropoietic protoporphyria. The EU granted marketing authorisation in December 2014 and Australia approved it in October 2020. A review in Expert Review of Clinical Pharmacology (PMID 33507118) describes it as activating eumelanogenesis without exposure to UV radiation, acting on melanocortin-1 receptors.\n\nThe approved product is not a vial. It is a 16 mg controlled-release implant, placed subcutaneously above the anterior supra-iliac crest by a health professional every two months. That is a fundamentally different pharmaceutical object from a powder for reconstitution: the implant releases the peptide slowly over weeks under a defined release profile, which is a substantial part of what was reviewed and approved. Material supplied as a solid in a vial cannot reproduce that, whatever its chemical identity.\n\nOne structural feature deserves specific attention because it is invisible to routine testing. The molecule contains D-phenylalanine at position 7. Non-natural stereochemistry at that position is a defining design feature, and a D-amino acid has exactly the same mass as its L counterpart. Mass spectrometry therefore cannot detect a substitution there, and a routine purity figure does not address it either. A material could pass both a mass check and a purity check while having the wrong configuration at position 7, which would make it a different compound pharmacologically. Confirming stereochemistry requires chiral analysis, such as chiral chromatography or amino acid analysis after hydrolysis.\n\nWhether the supplied material meets the approved drug substance specification for afamelanotide is unverified and should not be assumed. Salt form, peptide content against fill mass, stability and purity are also unverified. The material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity; that is a fill mass. The solid is hygroscopic, so a sealed vial should reach room temperature before opening.",
+    "researchFocusTitle": "What the Approval Rested On, and What Unregulated Use Has Produced",
+    "researchFocusDescription": "This compound has genuine clinical evidence behind it, and a parallel literature documenting harm from use outside that setting. Both belong on the page.\n\nThree trials underpinned the approval, between them enrolling 244 adults aged from 18 to 74 who had erythropoietic protoporphyria. Over 180 days in the first of them, the drug arm accumulated roughly 64 pain-free hours in direct sunlight where placebo reached roughly 41. Reaction at the implant site topped the adverse-event tally, arising in 26 of 124 on drug, 21 per cent, and in 12 of 118 on vehicle, 10 per cent. The Expert Review of Clinical Pharmacology review records significantly increased sunlight exposure and quality of life, good tolerability, and common adverse events of headache, fatigue and nausea. It also notes that the 60-day dosing interval was not based on effectiveness studies, which is a candid detail worth knowing.\n\nThe condition treated is severe. A review in Molecular Genetics and Metabolism (PMID 30704898) describes erythropoietic protoporphyria as arising from partial ferrochelatase deficiency: erythrocyte protoporphyrin accumulates and is activated by sunlight, generating singlet oxygen reactions that cause tissue damage and excruciating pain, with acute non-blistering phototoxicity within minutes of sun exposure. Two to five per cent develop clinically significant liver dysfunction, around 47 per cent have anaemia and around 27 per cent abnormal serum aminotransferases. An approval for a condition of that severity reflects a specific risk-benefit judgement for that population.\n\nThe other literature concerns use outside it. A review in the International Journal of Dermatology (PMID 28266027) addresses the risks of unregulated use of alpha-MSH analogues. It states that afamelanotide is the only approved alpha-MSH analogue and has been thoroughly tested and deemed safe, whereas illegal melanotans are likely risky. It records increasing case reports of cutaneous complications from unregulated use of both melanotan I and II, particularly melanocytic changes in existing moles and newly emerging dysplastic nevi. Four case reports describe melanomas emerging from existing moles during or shortly after melanotan use, with the reviewers noting that conclusive causal evidence is lacking. Multiple national health organisations have issued safety warnings about melanotan I and II.\n\nThose findings sit together coherently. A molecule reviewed and approved for a rare, severe photosensitivity disorder, delivered as a clinician-placed controlled-release implant with monitoring, is not the same proposition as the same molecule obtained unregulated and used for cosmetic tanning. The distinction is the delivery system, the oversight, the indication and the population, and the case literature concerns the second situation.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, Including What Testing Cannot See",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Whether the supplied material meets the approved drug substance specification for afamelanotide, which should not be assumed. And the D-phenylalanine configuration at position 7, a defining structural feature that is invisible to mass spectrometry and not addressed by a routine purity figure.\n\nThat last entry is the most instructive gap on this page. A D-amino acid has the same mass as its L counterpart, so mass spectrometry cannot distinguish them, and a chromatographic purity method is not designed to. A material can satisfy both a mass check and a purity check while carrying the wrong configuration at position 7, which would make it a different compound pharmacologically. Establishing stereochemistry requires chiral analysis: chiral chromatography, or amino acid analysis following hydrolysis.\n\nThe comparison with the approved drug substance is worth being explicit about. An approved product's active ingredient is released against a specification covering identity, assay, related substances and stereochemical purity, under a quality system subject to regulatory inspection. Research-grade material is not, and sharing a chemical name carries none of those assurances across.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "An Approved Implant Exists, and This Is Not It",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThe regulatory position here requires care because the molecule is approved while this material is not an approved product. Afamelanotide is approved as SCENESSE under FDA NDA 210797, approved 8 October 2019, with an EU marketing authorisation from December 2014 and Australian approval in October 2020. Its approved indication is to increase pain-free light exposure in adults with a history of phototoxic reactions from erythropoietic protoporphyria.\n\nThe approved product is a 16 mg controlled-release implant, inserted subcutaneously above the anterior supra-iliac crest by a health professional every two months. It is not an injectable vial and not a powder for reconstitution. The controlled-release delivery, the clinician placement and the clinical setting are part of what was reviewed and approved. Material in a vial cannot reproduce any of that, and the approval does not extend to it.\n\nThis material has not been manufactured under pharmaceutical quality systems, has not been released against the approved drug substance specification, has not been tested for sterility or endotoxin, and carries no approved labelling. Its stereochemistry at position 7 is unverified and cannot be checked by routine testing.\n\nThe published literature on unregulated use of alpha-MSH analogues records case reports of melanocytic changes in existing moles, newly emerging dysplastic nevi, and four reports of melanomas emerging from existing moles during or shortly after melanotan use, though conclusive causal evidence is lacking. Multiple national health organisations have issued safety warnings about melanotan I and II. Anyone with erythropoietic protoporphyria needs the approved product through a clinician, and anyone concerned about moles or skin changes should see a doctor.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The 16 mg and interval figures above describe the approved implant, not this material, and are not instructions. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice.",
+    "faqs": [
+      {
+        "question": "What is Melanotan-1?",
+        "answer": "It is afamelanotide, a synthetic alpha-MSH analogue that activates eumelanogenesis through melanocortin-1 receptors without UV exposure. PubChem records it as CID 16197727, formula C78H111N21O19, molecular weight 1646.8, CAS 75921-69-6."
+      },
+      {
+        "question": "Is this molecule approved?",
+        "answer": "Yes, but in a specific form for a specific condition. The FDA approved SCENESSE under NDA 210797 on 8 October 2019 to increase pain-free light exposure in adults with a history of phototoxic reactions from erythropoietic protoporphyria. The EU authorised it in December 2014 and Australia in October 2020."
+      },
+      {
+        "question": "Is the approved product an injection?",
+        "answer": "No, and this is the central distinction. It is a 16 mg controlled-release implant placed subcutaneously above the anterior supra-iliac crest by a health professional every two months. The implant releases the peptide slowly under a defined release profile, which is part of what was reviewed and approved. A vial of powder cannot reproduce that."
+      },
+      {
+        "question": "What did the approval rest on?",
+        "answer": "Three trials in 244 adults aged 18 to 74 with erythropoietic protoporphyria. In the first, drug-arm patients spent approximately 64 hours in direct sunlight without pain over 180 days against approximately 41 hours on placebo. Implant site reaction was the most common adverse event, 21 per cent on drug against 10 per cent on vehicle."
+      },
+      {
+        "question": "How serious is the approved indication?",
+        "answer": "Severe. Erythropoietic protoporphyria arises from partial ferrochelatase deficiency; accumulated erythrocyte protoporphyrin is activated by sunlight, generating singlet oxygen reactions causing tissue damage and excruciating pain within minutes of exposure (PMID 30704898). Two to five per cent develop significant liver dysfunction and about 47 per cent have anaemia."
+      },
+      {
+        "question": "Why does the D-phenylalanine at position 7 matter?",
+        "answer": "Because it is a defining structural feature that routine testing cannot see. A D-amino acid has exactly the same mass as its L counterpart, so mass spectrometry cannot distinguish them, and a purity figure does not address configuration. A material could pass both checks while being a different compound pharmacologically."
+      },
+      {
+        "question": "How would stereochemistry be confirmed?",
+        "answer": "By chiral analysis rather than by mass. Chiral chromatography, or amino acid analysis following hydrolysis, can establish configuration. Neither is a routine identity test and neither has been applied to this lot by Heramino, so the configuration at position 7 is recorded as unverified."
+      },
+      {
+        "question": "Does this material meet the approved drug substance specification?",
+        "answer": "Unverified, and it should not be assumed to. An approved product's active ingredient is released against a specification covering identity, assay, related substances and stereochemical purity under an inspected quality system. Research-grade material is not, and sharing a chemical name carries none of those assurances across."
+      },
+      {
+        "question": "What has been reported from unregulated use?",
+        "answer": "A review in the International Journal of Dermatology (PMID 28266027) records increasing case reports of cutaneous complications from unregulated use of both melanotan I and II, particularly melanocytic changes in existing moles and newly emerging dysplastic nevi. Four case reports describe melanomas emerging from existing moles during or shortly after use, though conclusive causal evidence is lacking."
+      },
+      {
+        "question": "Was the two-month dosing interval based on effectiveness data?",
+        "answer": "No, and the review that notes this (PMID 33507118) deserves credit for saying so. It records that the 60-day interval was not based on effectiveness studies. That is a candid detail about an approved product, and the kind of thing worth knowing when reading any dosing interval as though it were optimised."
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "snap-8",
+    "qc": {
+      "main_content_words": 3038,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "A COSMETIC INGREDIENT, not a drug. Not approved as a drug in any jurisdiction. No peer-reviewed clinical trial of SNAP-8 (acetyl octapeptide-3) was identified in the PubMed-indexed literature.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Snap8 10mg.png",
+        "upload_as": "amino-snap-8-10mg.png"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "Snap8 20mg.png",
+        "upload_as": "amino-snap-8-20mg.png"
+      }
+    ],
+    "penetration_finding": "CRITICAL MECHANISM FINDING, from the FDA's own laboratory. The claimed mechanism for this peptide class is interference with neuromuscular signalling - which requires the peptide to reach nerve or muscle. An FDA CFSAN study of the closely related acetyl hexapeptide-8 found that from a 10% oil-in-water emulsion applied at 2 mg/cm2 for 24 hours, the majority was washed off the surface; penetrated peptide remained mostly in the STRATUM CORNEUM (0.54% of applied dose in hairless guinea pig, 0.22% in human cadaver skin); total in the EPIDERMIS was 0.01% in both; and NO PEPTIDE WAS DETECTED IN THE DERMIS or in the receptor buffer beneath the skin, in either species. The target tissue is below the epidermis.",
+    "references": [
+      "PubChem CID 71587832 (PUG REST, verified 2026-11-09, matched name \"SNAP-8\"): C42H72N16O15S, MW 1073.2. No CAS obtained.",
+      "PMID 24754410 doi:10.3109/15569527.2014.894521 - Cutan Ocul Toxicol 34(1):46-52 - US FOOD AND DRUG ADMINISTRATION, CFSAN Office of Applied Research and Safety Assessment, Division of Toxicology. In vitro skin penetration of acetyl hexapeptide-8 (Ac-EEMQRR-amide) from a 10% oil-in-water cosmetic emulsion, 2 mg/cm2, 24 h, in hairless guinea pig and HUMAN CADAVER skin in diffusion cells, quantified by hydrophilic interaction LC-MS/MS with stable isotopically labelled internal standards. Results as percent of applied dose: majority washed from the surface; mostly retained in stratum corneum (0.54% guinea pig, 0.22% human), decreasing with each tape-stripped layer; total in epidermis 0.01% in both species; NO peptide detected in the dermis or in buffer beneath the skin in either species; no hexapeptide metabolite detected anywhere. The paper notes the claimed anti-wrinkle mechanism is interference with neuromuscular signalling.",
+      "PMID 38376906 doi:10.2196/54217 - JMIR Dermatol 7:e54217 (2024) - longitudinal analysis of US Google search volume 2013-2023 for acetyl hexapeptide-8 (Argireline). \"Argireline\" and \"Botox in a Bottle\" both rose substantially in 2022, while remaining less searched than \"Botox\". Describes the agent as a topical, SHORT-ACTING synthetic peptide marketed as a more accessible alternative to botulinum neurotoxin. This is a SEARCH-INTEREST study, NOT an efficacy study."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "CAS registry number - none obtained during verification",
+      "Any clinical efficacy trial of SNAP-8 specifically - none identified in the PubMed-indexed literature",
+      "Whether SNAP-8 penetrates to the dermis - not directly studied; the FDA penetration data concerns the related, SHORTER acetyl hexapeptide-8, and a longer peptide would not be expected to penetrate better",
+      "Disulfide or thiol status - the formula contains one sulfur atom, indicating one sulfur-containing residue of unestablished identity and oxidation state"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with scepticism. The searcher wants to know what SNAP-8 is and whether topical \"Botox alternative\" peptides actually work.",
+    "primary_keyword": "SNAP-8",
+    "secondary_keywords": [
+      "acetyl octapeptide-3",
+      "SNAP8 peptide",
+      "SNAP-8 molecular weight",
+      "Argireline vs SNAP-8",
+      "topical botox alternative peptide",
+      "SNAP-25 peptide"
+    ],
+    "long_tail_keywords": [
+      "what is SNAP-8",
+      "does SNAP-8 actually work",
+      "acetyl octapeptide-3 vs acetyl hexapeptide-8",
+      "SNAP-8 molecular formula C42H72N16O15S",
+      "does Argireline penetrate skin FDA study",
+      "is SNAP-8 a botox alternative",
+      "SNAP-8 SNARE complex mechanism",
+      "acetyl hexapeptide-8 skin penetration dermis",
+      "SNAP-8 clinical trials",
+      "SNAP-8 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "SNAP-25",
+      "SNARE complex",
+      "botulinum neurotoxin",
+      "acetylcholine release",
+      "neuromuscular signalling",
+      "stratum corneum",
+      "epidermis",
+      "dermis",
+      "percutaneous absorption",
+      "in vitro diffusion cell",
+      "tape stripping",
+      "human cadaver skin",
+      "LC-MS/MS",
+      "stable isotope internal standard",
+      "N-terminal acetylation"
+    ],
+    "name_variations": [
+      "SNAP-8",
+      "SNAP8",
+      "acetyl octapeptide-3",
+      "acetyl octapeptide-8",
+      "acetyl hexapeptide-8 / Argireline is a DIFFERENT, shorter peptide",
+      "SNAP-25 is the full protein",
+      "botulinum neurotoxin is unrelated"
+    ],
+    "informational_queries": [
+      "what is SNAP-8",
+      "does SNAP-8 work",
+      "SNAP-8 vs Argireline",
+      "do topical botox peptides work",
+      "SNAP-8 mechanism"
+    ],
+    "commercial_queries": [
+      "buy SNAP-8",
+      "SNAP-8 10mg",
+      "acetyl octapeptide-3 raw material",
+      "SNAP-8 COA"
+    ],
+    "cannibalisation_check": "Owns SNAP-8 / acetyl octapeptide-3 and the topical-peptide-penetration intent. /product/ghk-cu and /product/ahk-cu own the copper-peptide skin intent; this page is the only SNARE-mechanism cosmetic peptide and does not overlap them.",
+    "h1": "Driven by CMS name field; renders as \"Snap-8\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ghk-cu",
+        "anchor": "GHK-Cu",
+        "rationale": "Other skin-focused peptide in the catalogue; the same percutaneous-delivery question applies and the evidence bases differ instructively.",
+        "verified": true
+      },
+      {
+        "route": "/product/ahk-cu",
+        "anchor": "AHK-Cu",
+        "rationale": "Adjacent cosmetic peptide intent; keeps the topical-delivery comparison available.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Short peptide studied with engineered delivery systems; directly relevant to the general problem of getting small peptides to target tissue.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "SNAP-8 | Acetyl Octapeptide-3, Cosmetic Ingredient | Heramino",
+    "seoDescription": "SNAP-8 is acetyl octapeptide-3, MW 1073.2, no CAS obtained. No clinical trial identified, and FDA penetration data on a shorter analogue found none reaching the dermis.",
+    "description": "SNAP-8 is acetyl octapeptide-3, a cosmetic ingredient rather than a drug. PubChem records it, matched on the name SNAP-8, as CID 71587832, formula C42H72N16O15S, molecular weight 1073.2; no CAS number was obtained. A search of the PubMed-indexed literature produces no peer-reviewed clinical trial of SNAP-8. It is not approved as a drug in any jurisdiction. Supplied for laboratory research use only.",
+    "productDetailsTitle": "A Cosmetic Peptide With an Incomplete Identity Record",
+    "productDetailsDescription": "SNAP-8 is acetyl octapeptide-3, an eight-residue peptide used as a cosmetic ingredient. PubChem records it, matched on the name SNAP-8, as CID 71587832, formula C42H72N16O15S, molecular weight 1073.2. Verification did not yield a CAS registry number, so this page asserts none.\n\nThat missing CAS number is worth flagging rather than glossing. A CAS number is the standard unambiguous handle for a substance in commerce and regulation, and its absence from the verification record means one common route to confirming identity is unavailable. The CID and formula remain, so identity is not unestablished, but it is less completely documented than for most products in this catalogue.\n\nThe formula contains one sulfur atom. That indicates a single sulfur-containing residue, and both its identity and its oxidation state are unestablished for this product. A lone sulfur-containing residue cannot form an internal disulfide, since that needs a pair, so the relevant possibilities are a free thiol liable to oxidise or to form an intermolecular bridge, or a thioether which is comparatively inert but can oxidise to a sulfoxide. Those behave differently on storage, and the sulfur status is recorded as unverified.\n\nThe compound's claimed mechanism, as described in the FDA study discussed below, is interference with neuromuscular signalling. It is positioned as a topical alternative to botulinum neurotoxin, and the name SNAP relates to the SNAP-25 protein of the neurotransmitter release machinery. Two observations follow. The mechanism, if operative, would require the peptide to reach neuromuscular junctions beneath the skin. And an eight-residue peptide is a large, polar molecule by the standards of what crosses the stratum corneum. The penetration question is therefore not a technicality but the whole question, and the research section addresses what is known about it.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "An FDA Penetration Study on a Shorter Analogue, and a Search-Interest Paper",
+    "researchFocusDescription": "Searching the PubMed-indexed literature produces no peer-reviewed clinical trial of SNAP-8. That is the starting point, and the two papers available are both about something adjacent.\n\nThe substantive one is a skin penetration study conducted by the US Food and Drug Administration, at the CFSAN Office of Applied Research and Safety Assessment, Division of Toxicology, published in Cutaneous and Ocular Toxicology (PMID 24754410). It examined in vitro penetration of acetyl hexapeptide-8, sequence Ac-EEMQRR-amide, from a 10 per cent oil-in-water cosmetic emulsion at 2 mg per square centimetre over 24 hours, in hairless guinea pig and human cadaver skin in diffusion cells, quantified by hydrophilic interaction LC-MS/MS with stable isotopically labelled internal standards.\n\nThe results, as a percentage of applied dose: the majority washed from the surface. Most of the remainder was retained in the stratum corneum, 0.54 per cent in guinea pig and 0.22 per cent in human skin, decreasing with each tape-stripped layer. Epidermal content totalled 0.01 per cent in each species. Neither species yielded any detectable peptide in the dermis or in the buffer below the skin. No hexapeptide metabolite was detected anywhere. The paper notes that the claimed anti-wrinkle mechanism is interference with neuromuscular signalling.\n\nThat is a well-designed study from a regulator's own laboratory with isotopically labelled internal standards, and its finding is unambiguous: effectively none of the peptide reached the dermis. The reason it matters here is the mechanism. If the proposed action requires reaching neuromuscular junctions, and the peptide does not reach beyond the epidermis at 0.01 per cent, then the mechanism as stated is difficult to sustain.\n\nThe caveat is that the study examined acetyl hexapeptide-8, not SNAP-8. Those are related but different: a hexapeptide and an octapeptide. Whether SNAP-8 penetrates to the dermis has not been directly studied, and it is recorded as unverified. But the direction of the inference is worth being explicit about: SNAP-8 is the longer peptide, and a longer, larger peptide would not be expected to penetrate better than a shorter one. The available evidence therefore does not favour penetration for this compound.\n\nThe second paper is not an efficacy study at all. A longitudinal analysis in JMIR Dermatology (PMID 38376906) tracked US Google search volume for acetyl hexapeptide-8, marketed as Argireline, from 2013 to 2023. Searches for Argireline climbed sharply through 2022, as did those for Botox in a Bottle, though neither term caught up with Botox itself. It describes the agent as a topical, short-acting synthetic peptide marketed as a more accessible alternative to botulinum neurotoxin. This is a search-interest study. It measures what people looked up, not whether anything works, and it is included here so that it is not mistaken for evidence of effect.\n\nHeramino has not conducted research on this compound, and neither study used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nEight properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. The CAS registry number, none having been obtained during verification. Any clinical efficacy trial of SNAP-8 specifically, none having been identified in the PubMed-indexed literature. Whether SNAP-8 penetrates to the dermis, which has not been directly studied, the FDA penetration data concerning the related, shorter acetyl hexapeptide-8, and a longer peptide not being expected to penetrate better. And disulfide or thiol status, the formula containing one sulfur atom indicating a single sulfur-containing residue of unestablished identity and oxidation state.\n\nThree of those are not lot-level gaps but gaps in what is known about the compound: the missing CAS number, the absent efficacy literature, and the unstudied penetration question. They constrain what any experiment can conclude regardless of how well a particular vial is characterised.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass of 1073.2 and would resolve a sulfoxide at plus sixteen units; reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "A Cosmetic Ingredient, Supplied as a Research Chemical",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nSNAP-8, acetyl octapeptide-3, is a cosmetic ingredient rather than a drug, and it is not approved as a drug in any jurisdiction. In many jurisdictions it may lawfully appear in finished cosmetic products placed on the market by a manufacturer who has assumed the applicable safety and labelling obligations. That regulatory position attaches to those finished products, not to this material, which is a research chemical: not formulated, not assessed for topical safety, and not offered for application to a person.\n\nThe distinction between a cosmetic and a drug claim is substantive rather than semantic. A cosmetic affects appearance; a product claiming to alter a physiological function, such as interfering with neuromuscular signalling, is making a claim of a different character. Nothing on this page asserts that this material produces any effect on appearance or on physiology.\n\nThe indexed literature holds no peer-reviewed clinical trial of SNAP-8. The one penetration study available concerns a shorter related peptide and found none of it reaching the dermis, and the only other paper measures internet search volume rather than any biological outcome.\n\nNo dosing, administration or use guidance is provided for human or veterinary purposes. The concentrations and application rates in the research description above are parameters from an in vitro study on a different compound, not instructions.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is SNAP-8?",
+        "answer": "Acetyl octapeptide-3, an eight-residue peptide used as a cosmetic ingredient rather than a drug. PubChem records it as CID 71587832, formula C42H72N16O15S, molecular weight 1073.2. Verification did not yield a CAS registry number, so this page asserts none."
+      },
+      {
+        "question": "Why does the missing CAS number matter?",
+        "answer": "Because a CAS number is the standard unambiguous handle for a substance in commerce and regulation, and its absence removes one common route to confirming identity. The CID and formula remain, so identity is not unestablished, but it is less completely documented than for most products in this catalogue."
+      },
+      {
+        "question": "Is there a clinical trial of SNAP-8?",
+        "answer": "None was identified in the PubMed-indexed literature, and that absence is recorded among the unverified properties. The two available papers concern a shorter related peptide and internet search volume respectively, so neither is evidence of an effect for this compound."
+      },
+      {
+        "question": "What did the FDA penetration study find?",
+        "answer": "That effectively none of the peptide reached the dermis. Examining acetyl hexapeptide-8 from a 10 per cent emulsion over 24 hours in guinea pig and human cadaver skin (PMID 24754410), most washed from the surface, most of the remainder stayed in the stratum corneum, total epidermal content was 0.01 per cent, and none was detected in the dermis or the buffer beneath."
+      },
+      {
+        "question": "Does that study apply to SNAP-8?",
+        "answer": "Not directly, and this is stated as unverified: the study examined acetyl hexapeptide-8, a hexapeptide, while SNAP-8 is an octapeptide. But the direction of inference is clear. SNAP-8 is the longer, larger peptide, and a longer peptide would not be expected to penetrate better, so the available evidence does not favour penetration."
+      },
+      {
+        "question": "Why does penetration matter for the proposed mechanism?",
+        "answer": "Because the claimed anti-wrinkle mechanism is interference with neuromuscular signalling, which would require reaching neuromuscular junctions beneath the skin. If a related peptide does not get past the epidermis at more than 0.01 per cent of applied dose, the mechanism as stated is difficult to sustain."
+      },
+      {
+        "question": "What does the search-volume paper show?",
+        "answer": "Only what people looked up. A longitudinal analysis in JMIR Dermatology (PMID 38376906) tracked US Google searches for Argireline from 2013 to 2023, finding that Argireline and Botox in a Bottle both rose substantially in 2022 while remaining less searched than Botox. It is a search-interest study, not an efficacy study."
+      },
+      {
+        "question": "What does the single sulfur atom indicate?",
+        "answer": "One sulfur-containing residue, whose identity and oxidation state are unestablished for this product. A lone such residue cannot form an internal disulfide, which needs a pair, so the possibilities are a free thiol liable to oxidise or bridge intermolecularly, or a comparatively inert thioether that can oxidise to a sulfoxide. These behave differently on storage."
+      },
+      {
+        "question": "If it is a cosmetic ingredient, why is this research use only?",
+        "answer": "Because the cosmetic regulatory position attaches to finished products placed on the market by a manufacturer who has assumed the applicable safety and labelling obligations. This material is a research chemical: not formulated, not assessed for topical safety, and not offered for application to a person."
+      },
+      {
+        "question": "How would I confirm identity in the laboratory?",
+        "answer": "Mass spectrometry against the catalogued mass of 1073.2, which would also resolve a sulfoxide at plus sixteen mass units, and reverse-phase HPLC with UV detection for a purity profile. Neither has been applied to this lot by Heramino, and with no CAS number available the mass and formula are the primary identity handles."
+      }
+    ]
+  }
+}

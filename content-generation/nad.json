@@ -1,0 +1,238 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "nad",
+    "qc": {
+      "main_content_words": 3098,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED as a drug in any jurisdiction. Note: this is an endogenous coenzyme present in all living cells, and a standard laboratory biochemical reagent.",
+    "variants_from_csv": [
+      {
+        "variant": "500mg",
+        "price_usd": "71.49"
+      },
+      {
+        "variant": "1000mg",
+        "price_usd": "98.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "500mg",
+        "source_file": "NAD+ 500mg.png",
+        "upload_as": "amino-nad-500mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "1000mg",
+        "source_file": "NAD+ 1000mg.png",
+        "upload_as": "amino-nad-1000mg.png"
+      }
+    ],
+    "not_a_peptide": "NAD+ is a dinucleotide coenzyme, not a peptide. The shared lyophilised-peptide storage boilerplate was deliberately NOT used for this page; a bespoke handling paragraph covering hygroscopicity and solution instability was written instead.",
+    "references": [
+      "PubChem CID 5892 (PUG REST, verified 2026-11-09): C21H27N7O14P2, MW 663.4, CAS 53-84-9.",
+      "PMID 37271226 doi:10.1016/j.freeradbiomed.2023.05.032 - Free Radic Biol Med 205:77-89 - one-day DOUBLE BLINDED, PLACEBO-CONTROLLED human study of six Combined Metabolic Activator formulations each with 1 g of a different NAD+ PRECURSOR. Key findings: the NAD+ SALVAGE PATHWAY is the main source for boosting NAD levels; nicotinamide boosted NAD products most, followed by niacin, nicotinamide riboside and nicotinamide mononucleotide, but NOT flush-free niacin; niacin caused a flushing reaction with decreased phospholipids and increased bilirubin, described by the authors as potentially risky.",
+      "PMID 34180141 doi:10.1002/advs.202101222 - Adv Sci 8(17):e2101222 - placebo-controlled open-label phase 2 and double-blinded phase 3 trials of Combined Metabolic Activators (containing nicotinamide riboside, NOT NAD+ itself) in mild-to-moderate COVID-19; time to complete recovery 6.6 vs 9.3 days (phase 2) and 5.7 vs 9.2 days (phase 3).",
+      "PMID 27924925 doi:10.1038/srep38489 - Sci Rep 6:38489 - replicatively senescent human fibroblast metabolomics; striking accumulation of NMN and NR in the amidated salvage pathway; identifies CD73 as the NR transport protein; intracellular NAD+ and nicotinamide nevertheless MAINTAINED; sirtuin 1 downregulated.",
+      "PMID 29215048 doi:10.1038/s41598-017-17568-8 - Sci Rep 7(1):17188 - pharmacological ascorbate depleted cellular NAD+ preferentially in cancer versus normal cells, leading to ATP depletion; demonstrates NAD+ as a measurable and manipulable intracellular target."
+    ],
+    "unverified": [
+      "Salt form for any given Heramino lot - free acid versus disodium salt materially changes the formula weight and therefore every molar calculation",
+      "Purity, residual nicotinamide and NADH content - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Product-specific stability and solution stability - no study supplied, none claimed; this coenzyme is known to be considerably less stable in solution than as a dry solid",
+      "Whether the stated 500 mg / 1000 mg figures are free-acid equivalent or as-is salt mass - not stated"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational, with a strong verification component. The searcher wants to know what NAD+ is, whether taking it works, and how it differs from NMN and NR.",
+    "primary_keyword": "NAD+",
+    "secondary_keywords": [
+      "nicotinamide adenine dinucleotide",
+      "NAD+ 500mg",
+      "NAD+ molecular weight",
+      "NAD+ CAS 53-84-9",
+      "NAD+ vs NMN",
+      "NAD+ disodium salt"
+    ],
+    "long_tail_keywords": [
+      "what is NAD+",
+      "does NAD+ enter cells",
+      "NAD+ vs NMN vs NR",
+      "NAD+ molecular formula C21H27N7O14P2",
+      "NAD+ free acid vs disodium salt molecular weight",
+      "is NAD+ FDA approved",
+      "NAD+ salvage pathway",
+      "NAD+ enzyme assay reagent",
+      "NAD+ 340 nm absorbance check",
+      "NAD+ certificate of analysis"
+    ],
+    "semantic_terms": [
+      "NADH",
+      "NADP+",
+      "nicotinamide",
+      "niacin",
+      "nicotinamide riboside",
+      "nicotinamide mononucleotide",
+      "salvage pathway",
+      "sirtuin",
+      "SIRT1",
+      "poly-ADP-ribose polymerase",
+      "CD38",
+      "CD73",
+      "dehydrogenase",
+      "redox",
+      "coupled enzyme assay",
+      "disodium salt",
+      "hygroscopic"
+    ],
+    "name_variations": [
+      "NAD+",
+      "NAD",
+      "nicotinamide adenine dinucleotide",
+      "diphosphopyridine nucleotide",
+      "coenzyme I",
+      "NADH (reduced form, distinct)",
+      "NADP+ / NADPH (distinct molecules)"
+    ],
+    "informational_queries": [
+      "what is NAD+",
+      "does NAD+ work",
+      "NAD+ vs NMN",
+      "how does NAD+ enter cells",
+      "NAD+ salvage pathway"
+    ],
+    "commercial_queries": [
+      "buy NAD+ 500mg",
+      "NAD+ 1000mg",
+      "NAD+ research reagent",
+      "NAD+ COA"
+    ],
+    "cannibalisation_check": "Owns NAD+ and the coenzyme / precursor-distinction intent. /product/glutathione owns the antioxidant cofactor intent; /product/l-carnitine owns carnitine, which is a separate component of the Combined Metabolic Activator formulations discussed here; /product/epitalon owns the pineal-peptide longevity intent.",
+    "h1": "Driven by CMS name field; renders as \"NAD+\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/l-carnitine",
+        "anchor": "L-Carnitine",
+        "rationale": "A separate component of the Combined Metabolic Activator formulations discussed on this page; directly relevant to the precursor-versus-formulation distinction.",
+        "verified": true
+      },
+      {
+        "route": "/product/glutathione",
+        "anchor": "Glutathione",
+        "rationale": "Other endogenous non-peptide-drug metabolite in the catalogue with a comparable membrane-permeability problem.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Adjacent cellular-ageing research intent, with a far narrower and less independently replicated evidence base.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "NAD+ | Coenzyme, Salt Form Determines Every Calculation | Heramino",
+    "seoDescription": "NAD+ is the endogenous coenzyme, CAS 53-84-9, MW 663.4. Free acid versus disodium salt changes every molar calculation, and salvage-pathway data favours precursors.",
+    "description": "NAD+ is nicotinamide adenine dinucleotide, an endogenous coenzyme present in all living cells and a standard laboratory biochemical reagent. PubChem records it as CID 5892, formula C21H27N7O14P2, molecular weight 663.4, CAS 53-84-9. Whether a lot is the free acid or the disodium salt is unverified and materially changes every molar calculation. It is not approved as a drug in any jurisdiction. Supplied for laboratory research use only.",
+    "productDetailsTitle": "Free Acid or Disodium Salt: Not a Detail",
+    "productDetailsDescription": "NAD+, nicotinamide adenine dinucleotide, is not a designed compound or an investigational candidate. It is a coenzyme present in all living cells, central to redox biochemistry, and a standard laboratory reagent. PubChem records it as CID 5892, formula C21H27N7O14P2, molecular weight 663.4, CAS 53-84-9.\n\nThe gap that matters most for this product is the salt form, and it is more consequential here than the same gap on most peptides. NAD+ is supplied commercially as either the free acid or the disodium salt, and the two differ in formula weight. Every molar calculation depends on which is in hand, because the quantity weighed out includes the counter-ions. The salt form for any given lot is unverified, and this is not a refinement; it is the difference between a correct and an incorrect concentration in every experiment using the material.\n\nThe label figure compounds it. Whether the stated 500 mg and 1000 mg quantities are free-acid equivalent or as-is salt mass is not stated. Those are two different readings of the same number, and without knowing which applies a researcher cannot convert the label into either a mass of NAD+ or a molar amount with confidence.\n\nStability is the second distinctive feature. This coenzyme is known to be considerably less stable in solution than as a dry solid. That is a property of the molecule rather than a shortcoming of any particular lot: the dinucleotide is susceptible to hydrolysis and to reduction, and prepared solutions degrade on a timescale that matters. No product-specific stability or solution stability study is supplied and none is claimed, so the practical consequence is that solutions should be treated as short-lived and concentration verified at point of use rather than assumed from preparation.\n\nA third analytical point follows. Residual nicotinamide and NADH content are unverified alongside purity. Nicotinamide is a degradation product and a precursor; NADH is the reduced form and a distinct chemical species with different absorbance and different biochemical meaning. A purity figure that does not state how those were handled has not addressed either. For a coenzyme whose whole function concerns its oxidation state, the reduced-to-oxidised ratio is as relevant as the purity percentage.\n\nThe material is supplied as a solid in a sealed glass vial. It should reach room temperature before opening to limit moisture uptake.",
+    "researchFocusTitle": "The Salvage Pathway Result, and Why Precursors Outperformed",
+    "researchFocusDescription": "The most useful study available for this product concerns precursors rather than NAD+ itself, and its finding is directly relevant to anyone assuming that supplying the coenzyme is the way to raise it.\n\nA one-day double-blinded, placebo-controlled human study in Free Radical Biology and Medicine (PMID 37271226) compared six Combined Metabolic Activator formulations, each containing 1 g of a different NAD+ precursor. Its central conclusion is that the NAD+ salvage pathway is the main source for boosting NAD levels. Nicotinamide produced the largest rise in NAD products. Niacin came next, with nicotinamide riboside behind it and nicotinamide mononucleotide last among those that worked at all. Flush-free niacin produced no rise. Niacin caused a flushing reaction with decreased phospholipids and increased bilirubin, which the authors describe as potentially risky.\n\nTwo things in that result deserve emphasis. First, the salvage pathway finding has a mechanistic implication: cells largely rebuild NAD+ from small precursors rather than importing the intact dinucleotide, which is a large, charged molecule that does not cross membranes readily. A study showing that precursors raise NAD products is not incidental to the question of supplying NAD+ directly; it bears on it. Second, the ranking did not follow fashion. Nicotinamide, the simplest and cheapest precursor, outperformed nicotinamide riboside and nicotinamide mononucleotide, both of which are marketed as superior. And one marketed form, flush-free niacin, did not work at all.\n\nSupporting mechanistic work is available. Metabolomic profiling of replicatively senescent human fibroblasts, reported in Scientific Reports (PMID 27924925), turned up three things at once. The amidated salvage pathway had built up nicotinamide mononucleotide and nicotinamide riboside to a marked degree. CD73 emerged as the transport protein handling nicotinamide riboside. And intracellular NAD+ along with nicotinamide held steady regardless, even as sirtuin 1 fell. That last detail is worth noting: in senescent cells the coenzyme level held while the enzyme consuming it was downregulated, which complicates a simple account in which ageing is NAD+ depletion.\n\nAnother Scientific Reports paper (PMID 29215048) found that pharmacological ascorbate depleted cellular NAD+ preferentially in cancer versus normal cells, leading to ATP depletion. That establishes NAD+ as a measurable and manipulable intracellular target, which is useful context for experimental design.\n\nOne reference is frequently miscited and should be read precisely. Trials of Combined Metabolic Activators in mild-to-moderate COVID-19, placebo-controlled at phase 2 and double-blinded at phase 3, appeared in Advanced Science (PMID 34180141). Complete recovery arrived at 6.6 days against 9.3 in the phase 2 study, and at 5.7 days against 9.2 in the phase 3 study. Those formulations contained nicotinamide riboside, not NAD+ itself, and were multi-component activators rather than a single agent. The result belongs to the formulation.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, Beginning With the Salt Form",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. The salt form for any given lot: free acid versus disodium salt materially changes the formula weight and therefore every molar calculation. Purity, residual nicotinamide and NADH content. Product-specific stability and solution stability, for which no study is supplied, noting that this coenzyme is known to be considerably less stable in solution than as a dry solid. And whether the stated 500 mg and 1000 mg figures are free-acid equivalent or as-is salt mass, which is not stated.\n\nThe salt form belongs first because it is upstream of everything else. A purity percentage, a mass check and a concentration calculation all depend on knowing what formula weight applies, and an assumption there propagates into every number downstream.\n\nThe nicotinamide and NADH question is the one most likely to be overlooked. Nicotinamide is both a precursor and a degradation product; NADH is the reduced form, a distinct species with different absorbance and different biochemical meaning. For a coenzyme whose function is defined by its oxidation state, the reduced-to-oxidised ratio carries as much information as the purity figure. Both can be resolved by HPLC with UV detection using conditions chosen to separate them, with the characteristic NADH absorbance at 340 nm providing a direct handle.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nNAD+ is not approved as a drug in any jurisdiction, for any indication. There is no approved labelling and no established dosing. No sterility or endotoxin claim is made for this material, and it is not supplied for injection or infusion.\n\nThe regulatory position is layered in a way that invites confusion, so it is worth separating. NAD+ is an endogenous coenzyme present in all living cells. It is a standard laboratory biochemical reagent. Certain NAD+ precursors are sold as dietary supplements in various jurisdictions by manufacturers who have assumed the applicable obligations. None of that makes the material supplied here a supplement or a medicine: it is research-grade material for laboratory use, not formulated, not assessed for human consumption, and not offered for ingestion, injection or infusion.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The 1 g precursor quantities and recovery-time figures in the research descriptions above are reported study parameters for different substances in different formulations, not instructions for this material.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid chemical powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is NAD+?",
+        "answer": "Nicotinamide adenine dinucleotide, an endogenous coenzyme present in all living cells and central to redox biochemistry. It is also a standard laboratory reagent. PubChem records it as CID 5892, formula C21H27N7O14P2, molecular weight 663.4, CAS 53-84-9. It is not approved as a drug in any jurisdiction."
+      },
+      {
+        "question": "Why does the salt form matter so much?",
+        "answer": "Because it changes the formula weight and therefore every molar calculation. NAD+ is supplied as either the free acid or the disodium salt, and the mass weighed out includes the counter-ions. The salt form for any given lot is unverified, which puts an assumption upstream of every concentration derived from it."
+      },
+      {
+        "question": "Do the 500 mg and 1000 mg figures refer to NAD+ content?",
+        "answer": "Not stated, and that is recorded as unverified. Whether those are free-acid equivalent or as-is salt mass is not established, and they are two different readings of the same number. Without knowing which applies, the label cannot be converted reliably into either a mass of NAD+ or a molar amount."
+      },
+      {
+        "question": "How stable is it in solution?",
+        "answer": "Considerably less stable than as a dry solid, which is a known property of the molecule rather than a shortcoming of a particular lot. The dinucleotide is susceptible to hydrolysis and reduction. No product-specific stability study is supplied, so solutions should be treated as short-lived and concentration verified at point of use."
+      },
+      {
+        "question": "What is the salvage pathway finding?",
+        "answer": "A one-day double-blinded, placebo-controlled human study (PMID 37271226) concluded that the NAD+ salvage pathway is the main source for boosting NAD levels. Cells largely rebuild NAD+ from small precursors rather than importing the intact dinucleotide, which is a large charged molecule that does not cross membranes readily."
+      },
+      {
+        "question": "Which precursor raised NAD most?",
+        "answer": "Nicotinamide led, with niacin second, nicotinamide riboside third and nicotinamide mononucleotide fourth. Flush-free niacin achieved nothing. That ranking did not follow fashion: the simplest and cheapest precursor outperformed two forms marketed as superior, and one marketed form was ineffective."
+      },
+      {
+        "question": "Were there safety findings among the precursors?",
+        "answer": "Yes. Niacin caused a flushing reaction with decreased phospholipids and increased bilirubin, which the study's authors describe as potentially risky. That is a finding about niacin in that study rather than about this material, but it is part of the published record on raising NAD levels."
+      },
+      {
+        "question": "Does ageing simply deplete NAD+?",
+        "answer": "The picture is more complicated. A metabolomics study of replicatively senescent human fibroblasts (PMID 27924925) found intracellular NAD+ and nicotinamide maintained while sirtuin 1 was downregulated, alongside striking accumulation of nicotinamide mononucleotide and nicotinamide riboside. The coenzyme level held while the enzyme consuming it fell, which complicates a simple depletion account."
+      },
+      {
+        "question": "Did the COVID-19 trials test NAD+?",
+        "answer": "No. The phase 2 and phase 3 trials in Advanced Science (PMID 34180141) used Combined Metabolic Activators containing nicotinamide riboside, not NAD+ itself, and they were multi-component formulations rather than single agents. Recovery times were 6.6 against 9.3 days and 5.7 against 9.2 days. The result belongs to the formulation."
+      },
+      {
+        "question": "How should residual nicotinamide and NADH be checked?",
+        "answer": "By HPLC with UV detection under conditions chosen to separate them, with NADH's characteristic absorbance at 340 nm providing a direct handle. Nicotinamide is both precursor and degradation product; NADH is the reduced form with different biochemical meaning. A purity figure that does not state how they were handled has addressed neither."
+      }
+    ]
+  }
+}

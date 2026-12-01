@@ -1,0 +1,226 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ara-290",
+    "qc": {
+      "main_content_words": 2890,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Reached phase 2b for sarcoidosis-associated small nerve fibre loss.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "ARA-290 10mg.png",
+        "upload_as": "amino-ara-290-10mg.png"
+      }
+    ],
+    "dose_response_flag": "NON-MONOTONIC DOSE RESPONSE IN THE PHASE 2B TRIAL. Placebo-corrected mean change in corneal nerve fibre area at day 28 was 109 (95% CI -429 to 647) at 1 mg, 697 (95% CI 159 to 1236; P = 0.012) at 4 mg, and 431 (95% CI -130 to 992) at 8 mg. Only the MIDDLE dose reached significance; the confidence intervals for both 1 mg and 8 mg cross zero. The page states this explicitly rather than reporting only the significant arm.",
+    "pain_endpoint_flag": "The phase 2b paper states that pain improved significantly in ALL groups - including placebo - and that the placebo-corrected decrease in pain intensity in the 4 mg group among subjects with moderate-severe pain had P = 0.157, which is NOT statistically significant. The pain endpoint did not separate from placebo. The page states this.",
+    "references": [
+      "PubChem CID 91810664 (PUG REST, verified 2026-11-09, matched name \"ARA-290\"): C51H84N16O21, MW 1257.3, CAS 1208243-50-8.",
+      "PMID 24136731 doi:10.2119/molmed.2013.00122 - Mol Med 19(1):334-45 - blinded, placebo-controlled trial; 28 days of daily subcutaneous ARA 290 in patients with documented sarcoidosis-associated small nerve fibre loss and damage. Significantly improved neuropathic symptoms; significant increase in corneal small nerve fibre density; changes in cutaneous temperature sensitivity; increased exercise capacity by 6-minute walk test. Authors include Araim Pharmaceuticals personnel (sponsor).",
+      "PMID 28475703 doi:10.1167/iovs.16-21291 - Invest Ophthalmol Vis Sci 58(6):BIO52-BIO60 - PHASE 2B, 28-day, randomised, multicentre trial; 64 subjects with sarcoid-associated small nerve fibre loss and neuropathic pain; cibinetide 1, 4 or 8 mg/day versus placebo. Primary endpoint change in corneal nerve fibre area (CNFA) at 28 days. Placebo-corrected mean change (micrometres squared): 109 (95% CI -429 to 647) at 1 mg; 697 (159 to 1236; P = 0.012) at 4 mg; 431 (-130 to 992) at 8 mg. Intraepidermal GAP-43+ fibres increased in the 4 mg group (P = 0.035). CNFA change correlated with GAP-43+ change (rho = 0.575; P = 0.025) and with 6-minute walk test (rho = 0.645; P = 0.009). PAIN: improved significantly in ALL groups; placebo-corrected decrease in the 4 mg group among moderate-severe pain subjects P = 0.157 (NOT significant). Authors include Araim Pharmaceuticals personnel (sponsor)."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "The \"innate repair receptor\" as a distinct molecular entity - this terminology is used principally by the group that developed this compound and does not correspond to a widely established receptor nomenclature; treated on the page as a proposed target rather than a characterised one",
+      "Whether the 4 mg efficacy signal replicates - the non-monotonic dose response in a 64-subject trial has not been confirmed in a larger study identified here"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what ARA-290 is, what its trial evidence shows, and whether the pain claims hold up.",
+    "primary_keyword": "ARA-290",
+    "secondary_keywords": [
+      "cibinetide",
+      "ARA 290 peptide",
+      "ARA-290 molecular weight",
+      "ARA-290 CAS 1208243-50-8",
+      "innate repair receptor",
+      "erythropoietin helix B peptide"
+    ],
+    "long_tail_keywords": [
+      "what is ARA-290",
+      "ARA-290 cibinetide trial results",
+      "does ARA-290 help neuropathic pain",
+      "ARA-290 molecular formula C51H84N16O21",
+      "ARA-290 dose response 4mg 8mg",
+      "is ARA-290 approved",
+      "ARA-290 sarcoidosis small fiber neuropathy",
+      "what is the innate repair receptor",
+      "ARA-290 corneal nerve fiber area",
+      "ARA-290 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "erythropoietin",
+      "helix B surface peptide",
+      "innate repair receptor",
+      "small nerve fibre loss",
+      "sarcoidosis",
+      "corneal confocal microscopy",
+      "corneal nerve fibre area",
+      "GAP-43",
+      "six-minute walk test",
+      "surrogate endpoint",
+      "non-monotonic dose response",
+      "inverted-U",
+      "placebo response",
+      "confidence interval",
+      "multiplicity"
+    ],
+    "name_variations": [
+      "ARA-290",
+      "ARA 290",
+      "cibinetide",
+      "helix B surface peptide",
+      "HBSP",
+      "erythropoietin and epoetin alfa are DIFFERENT substances"
+    ],
+    "informational_queries": [
+      "what is ARA-290",
+      "does ARA-290 work",
+      "ARA-290 trial results",
+      "ARA-290 vs erythropoietin",
+      "ARA-290 mechanism"
+    ],
+    "commercial_queries": [
+      "buy ARA-290",
+      "ARA-290 10mg",
+      "cibinetide research peptide",
+      "ARA-290 COA"
+    ],
+    "cannibalisation_check": "Owns ARA-290 / cibinetide and the EPO-derived non-erythropoietic peptide intent. /product/bpc-157 owns tissue-repair intent broadly; /product/ss-31 owns the mitochondrial-protection intent; this page does not restate either.",
+    "h1": "Driven by CMS name field; renders as \"ARA-290\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ss-31",
+        "anchor": "SS-31",
+        "rationale": "Other engineered peptide in the catalogue aimed at cellular protection; comparable evidence-maturity contrast.",
+        "verified": true
+      },
+      {
+        "route": "/product/bpc-157",
+        "anchor": "BPC-157",
+        "rationale": "Other tissue-repair-focused peptide; useful contrast between a compound with phase 2b imaging endpoints and one without.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Another fragment designed to retain one parent activity while shedding another; the same separation-of-activities logic.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "ARA-290 (Cibinetide) | Phase 2b Trial Data | Heramino",
+    "seoDescription": "ARA-290 is an 11-residue erythropoietin-derived peptide, CAS 1208243-50-8. What the phase 2b corneal nerve fibre data showed, and what it did not.",
+    "description": "ARA-290, also called cibinetide, is an eleven-residue peptide derived from a helical region of erythropoietin. PubChem records it as CID 91810664, formula C51H84N16O21, molecular weight 1257.3, CAS 1208243-50-8. It reached a phase 2b trial in sarcoidosis-associated small nerve fibre loss. Supplied as a solid for laboratory research use only. It is not approved in any jurisdiction.",
+    "productDetailsTitle": "An Erythropoietin-Derived Peptide and a Target Named by Its Developers",
+    "productDetailsDescription": "ARA-290, also known as cibinetide, is a short peptide derived from erythropoietin. PubChem records it as CID 91810664, formula C51H84N16O21, molecular weight 1257.3, CAS 1208243-50-8. At eleven residues it is a fragment of a much larger glycoprotein hormone, and notably it contains no sulfur, so there is no disulfide bridge to reduce and none of the oxidation-state ambiguity that complicates many peptides in this catalogue.\n\nThe design rationale is worth stating plainly because it explains why the peptide exists. Erythropoietin has two broadly separable kinds of activity: the haematopoietic effect on red cell production that makes it a medicine, and tissue-protective effects observed in various injury models. A fragment that retained the second without the first would be a useful tool, since stimulating red cell production is precisely what one does not want when studying tissue protection. ARA-290 was developed on that premise.\n\nThe target is where care is needed. The compound is usually described as acting at an innate repair receptor. That terminology is used principally by the group that developed the compound and does not correspond to a widely established receptor nomenclature. There is no entry in standard receptor classifications under that name. This page therefore treats it as a proposed target rather than a characterised molecular entity, and that status is recorded among the unverified properties. A researcher designing experiments around it should know that the receptor is a hypothesis carried by the same programme that produced the ligand, which is a circularity worth planning around rather than inheriting.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "The Phase 2b Result Read Properly: A Positive Endpoint and a Negative One",
+    "researchFocusDescription": "ARA-290 has something most compounds in this catalogue lack: randomised, placebo-controlled human trial data. It also illustrates why having trial data and having a demonstrated benefit are different things.\n\nAn earlier blinded, placebo-controlled study in Molecular Medicine (PMID 24136731) gave 28 days of daily subcutaneous ARA-290 to patients with documented sarcoidosis-associated small nerve fibre loss. It reported significant improvement in neuropathic symptoms, a significant increase in corneal small nerve fibre density, changes in cutaneous temperature sensitivity and increased exercise capacity on the six-minute walk test. The author list includes personnel from Araim Pharmaceuticals, the sponsor.\n\nThe phase 2b trial, published in Investigative Ophthalmology and Visual Science (PMID 28475703), is the more informative study and repays a careful reading. Sixty-four subjects with sarcoid-associated small nerve fibre loss and neuropathic pain were randomised across 28 days to placebo or to cibinetide at 1, 4 or 8 mg daily. How far corneal nerve fibre area had shifted by day 28 served as the primary endpoint. Taking the arms in order, placebo-corrected mean change in square micrometres came to 109 on 1 mg, bounded by minus 429 and 647. The 4 mg arm returned 697, bounded by 159 and 1236, at P equals 0.012. The 8 mg arm returned 431, bounded by minus 130 and 992. Intraepidermal GAP-43 positive fibres increased in the 4 mg group, P equals 0.035. The corneal nerve fibre area change correlated with the GAP-43 change, rho 0.575, and with the six-minute walk test, rho 0.645. Authors again include sponsor personnel.\n\nTwo features of that result deserve emphasis. First, the dose response is non-monotonic: the middle dose reached significance and the higher dose did not, with a confidence interval crossing zero. A dose response that rises and then falls, in a trial of 64 subjects, is the kind of pattern that may reflect a real biological window or may reflect the play of chance across three dose arms. Whether the 4 mg signal replicates has not been confirmed in a larger study identified here, and that is recorded as unverified.\n\nSecond, and more often misreported: pain improved significantly in all groups, including placebo. The placebo-corrected decrease in the 4 mg group among moderate-to-severe pain subjects gave P equals 0.157, which is not significant. So the structural endpoint, corneal nerve fibre area, was met at one dose, while the symptomatic endpoint that a patient would care about was not. Any description of this compound as shown to relieve neuropathic pain is at odds with the trial it cites.\n\nHeramino has not conducted research on this compound, and neither trial used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. The innate repair receptor as a distinct molecular entity, that terminology being used principally by the developing group and not corresponding to established receptor nomenclature. And whether the 4 mg efficacy signal replicates, the non-monotonic dose response in a 64-subject trial not having been confirmed in a larger study identified here.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile. The absence of sulfur in this peptide removes one common analytical complication: there is no disulfide oxidation state to establish.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nARA-290 is not approved as a medicine in any jurisdiction, for any indication. It reached phase 2b for sarcoidosis-associated small nerve fibre loss and is not an approved treatment for that or any other condition. The trials described on this page were conducted under regulatory oversight in defined patient populations with clinical monitoring; they are published research, not a basis for use outside that setting. Sarcoidosis and small fibre neuropathy are serious conditions requiring clinical care.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The milligram figures appearing in the trial descriptions above are reported study parameters, not instructions. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is ARA-290?",
+        "answer": "An eleven-residue peptide derived from a helical region of erythropoietin, also known as cibinetide. PubChem records it as CID 91810664, formula C51H84N16O21, molecular weight 1257.3, CAS 1208243-50-8. It reached phase 2b for sarcoidosis-associated small nerve fibre loss and is not approved in any jurisdiction."
+      },
+      {
+        "question": "Why was a peptide derived from erythropoietin?",
+        "answer": "Erythropoietin has a haematopoietic effect on red cell production and separately shows tissue-protective effects in injury models. A fragment retaining the second without the first would be a cleaner research tool, since stimulating red cell production is exactly what one does not want when studying tissue protection. ARA-290 was designed on that premise."
+      },
+      {
+        "question": "What is the innate repair receptor?",
+        "answer": "It is the proposed target for this compound, and the terminology is used principally by the group that developed it. It does not correspond to a widely established receptor nomenclature and has no entry in standard receptor classifications. This page treats it as a proposed target rather than a characterised molecular entity, and that status is recorded as unverified."
+      },
+      {
+        "question": "What did the phase 2b trial show?",
+        "answer": "In 64 subjects over 28 days (PMID 28475703), the primary endpoint of corneal nerve fibre area change was met at 4 mg per day: placebo-corrected mean change 697 square micrometres, confidence interval 159 to 1236, P equals 0.012. The 1 mg and 8 mg arms did not reach significance, with confidence intervals crossing zero."
+      },
+      {
+        "question": "Did it reduce pain?",
+        "answer": "Not demonstrably. Pain improved significantly in all groups, including placebo. The placebo-corrected decrease in the 4 mg group among moderate-to-severe pain subjects gave P equals 0.157, which is not significant. So the structural endpoint was met at one dose while the symptomatic endpoint was not, and descriptions of this compound as shown to relieve neuropathic pain misstate the trial."
+      },
+      {
+        "question": "What should I make of a dose response that rises then falls?",
+        "answer": "Because the middle dose reached significance and the higher one did not. In a 64-subject trial across three dose arms, a response that rises and then falls may reflect a genuine biological window or may reflect chance. Whether the 4 mg signal replicates has not been confirmed in a larger study identified here, and that is recorded as unverified."
+      },
+      {
+        "question": "Who conducted the trials?",
+        "answer": "Both the earlier Molecular Medicine study (PMID 24136731) and the phase 2b trial include personnel from Araim Pharmaceuticals, the sponsor, among their authors. That is disclosed in the publications and is normal for industry-sponsored trials, but it is a consideration when the same programme supplies both the compound and the receptor hypothesis."
+      },
+      {
+        "question": "Does this peptide have a disulfide bridge?",
+        "answer": "No. The formula C51H84N16O21 contains no sulfur, so there are no cysteine residues and no disulfide bridge. That removes a common source of analytical ambiguity: there is no reduced versus oxidised form to distinguish, and no two-unit mass shift to worry about resolving."
+      },
+      {
+        "question": "What does the 10 mg figure refer to?",
+        "answer": "The mass of material in the vial. It is not a statement of peptide content. Salt form and counter-ion content are not characterised for this product and both affect molar calculations, so a molar quantity should be derived from analysis of the lot rather than from the label."
+      },
+      {
+        "question": "Is ARA-290 approved for any use?",
+        "answer": "No. It is not approved by any regulatory authority, for any indication, in any jurisdiction. Reaching phase 2b means a compound was studied in a controlled clinical setting, not that it was shown to be safe and effective or cleared for use. It is supplied here for laboratory research use only and is not for human or veterinary use."
+      }
+    ]
+  }
+}

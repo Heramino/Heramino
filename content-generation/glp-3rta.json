@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "glp-3rta",
+    "qc": {
+      "main_content_words": 2093,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "product_name_note": "Catalogue name GLP-3RTA. Molecular identity confirmed by the site owner on 2026-11-09 as RETATRUTIDE (LY3437943).",
+    "regulatory_class": "INVESTIGATIONAL - not approved in any jurisdiction. Standard RUO compliance language applies.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "87.99"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "137.49"
+      },
+      {
+        "variant": "30mg",
+        "price_usd": "192.49"
+      },
+      {
+        "variant": "60mg",
+        "price_usd": "274.99"
+      }
+    ],
+    "note": "Price, SKU, stock, variants and categories are reference only. NOT part of this content payload.",
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "GLP-3RTA 10mg.png",
+        "upload_as": "amino-glp-3rta-10mg.png"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "GLP-3RTA 20mg.png",
+        "upload_as": "amino-glp-3rta-20mg.png"
+      },
+      {
+        "variant": "30mg",
+        "source_file": "GLP-3RTA 30mg.png",
+        "upload_as": "amino-glp-3rta-30mg.png"
+      },
+      {
+        "variant": "60mg",
+        "source_file": "GLP-3RTA 60mg.png",
+        "upload_as": "amino-glp-3rta-60mg.png"
+      }
+    ],
+    "references": [
+      "PubChem PUG REST: NO CID found for \"retatrutide\", \"LY3437943\" or CAS 2381089-83-2 (verified 2026-11-09). PubChem therefore cannot be cited as a source for this compound.",
+      "FDA GSRS/GINAS retatrutide records: CAS 2381089-83-2. Two entries conflict - C187H281N43O60 at ~4091.5 (a software DEFAULT for an unresolved protein, not a measurement) and C221H342N46O68 at 4731.36.",
+      "PMID 42559975 doi:10.1111/dar.70231 - Drug Alcohol Rev 2026 - Composition and Labelling Accuracy of Products Sold as Retatrutide in Australia; cites expected mass of authentic retatrutide ~4730.477 Da",
+      "PMID 38302593 doi:10.1038/s41366-024-01473-y - Int J Obes - obesity pipeline; retatrutide as GLP-1/GIP/glucagon triple agonist progressed to phase 3",
+      "PMID 38687506 doi:10.2337/dci23-0100 - Diabetes Care - incretin pharmacotherapy; ~15-24% weight loss and ~10% / ~6kg lean mass loss across the class",
+      "PMID 36050763 doi:10.1186/s12933-022-01604-7 - Cardiovasc Diabetol - comparator context for the incretin class",
+      "PMC13578828 - Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis"
+    ],
+    "unverified": [
+      "EXACT MOLECULAR FORMULA - NOT INDEPENDENTLY VERIFIED. FDA GSRS holds two conflicting entries and PubChem has no record. C221H342N46O68 is the better supported of the two; the page states the uncertainty rather than resolving it.",
+      "Salt form / counter-ion content for any Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for 10/20/30/60 mg presentations - no data supplied",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset",
+      "Sterility and endotoxin content - not established for research material"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to establish what GLP-3RTA is, confirm it is retatrutide, and understand how provisional the evidence is.",
+    "primary_keyword": "retatrutide",
+    "secondary_keywords": [
+      "GLP-3RTA",
+      "LY3437943",
+      "retatrutide research peptide",
+      "triple agonist peptide",
+      "retatrutide molecular weight",
+      "GLP-1 GIP glucagon agonist"
+    ],
+    "long_tail_keywords": [
+      "what is GLP-3RTA",
+      "is GLP-3RTA retatrutide",
+      "retatrutide molecular weight 4731",
+      "retatrutide CAS 2381089-83-2",
+      "retatrutide vs tirzepatide",
+      "what is a triple agonist peptide",
+      "is retatrutide FDA approved",
+      "retatrutide glucagon receptor energy expenditure",
+      "are retatrutide products mislabelled",
+      "retatrutide certificate of analysis mass spectrometry"
+    ],
+    "semantic_terms": [
+      "triple agonist",
+      "glucagon receptor",
+      "GIP receptor",
+      "GLP-1 receptor",
+      "energy expenditure",
+      "hepatic glucose output",
+      "incretin",
+      "phase 3",
+      "investigational",
+      "lean mass",
+      "high-resolution mass spectrometry",
+      "labelling accuracy",
+      "lyophilised",
+      "fill mass",
+      "acylation"
+    ],
+    "name_variations": [
+      "GLP-3RTA",
+      "retatrutide",
+      "LY3437943",
+      "LY-3437943",
+      "triple G agonist",
+      "GGG agonist"
+    ],
+    "informational_queries": [
+      "what is retatrutide",
+      "retatrutide mechanism of action",
+      "retatrutide vs tirzepatide",
+      "is retatrutide approved",
+      "retatrutide side effects"
+    ],
+    "commercial_queries": [
+      "buy retatrutide research peptide",
+      "GLP-3RTA 10mg 20mg 30mg 60mg",
+      "retatrutide COA"
+    ],
+    "cannibalisation_check": "Owns retatrutide, LY3437943 and GLP-3RTA intent plus the triple-agonist concept. /product/glp-1trz owns tirzepatide; /product/semaglutide owns single-target GLP-1.",
+    "h1": "Driven by CMS name field; renders as \"GLP-3RTA\". Generic name carried in seoTitle and the opening sentence so the identity is machine-readable."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/glp-1trz",
+        "anchor": "GLP-1TRZ (tirzepatide)",
+        "rationale": "The direct comparator in pipeline reviews; highest-intent comparison query.",
+        "verified": true
+      },
+      {
+        "route": "/product/semaglutide",
+        "anchor": "Semaglutide",
+        "rationale": "Completes the single/dual/triple agonist progression.",
+        "verified": true
+      },
+      {
+        "route": "/product/cagrilintide",
+        "anchor": "Cagrilintide",
+        "rationale": "Amylin analogue; the other combination approach in the same pipeline review.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; especially relevant given documented labelling-accuracy problems.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Relevant to the molar-calculation uncertainty discussed in characterisation.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement for an investigational compound.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Commercial promotion inappropriate adjacent to an investigational compound with provisional evidence."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Retatrutide (GLP-3RTA) | Triple Agonist, Formula Disputed | Heramino",
+    "seoDescription": "Retatrutide is an investigational GLP-1, GIP and glucagon triple agonist. PubChem has no record, FDA GSRS holds two conflicting formulas, and mislabelled products are documented.",
+    "description": "Retatrutide, also designated LY3437943, is an investigational triple agonist at the GLP-1, GIP and glucagon receptors, CAS 2381089-83-2. PubChem holds no record for it, and FDA GSRS contains two conflicting formula entries, so the exact molecular formula is not independently verified. Published work documents composition and labelling inaccuracy in products sold under this name. Supplied for laboratory research use only. It is investigational and not approved in any jurisdiction.",
+    "productDetailsTitle": "Three Receptors, Two Conflicting Formulas and No PubChem Record",
+    "productDetailsDescription": "Retatrutide, development designation LY3437943, is an investigational peptide acting as an agonist at three receptors: GLP-1, GIP and glucagon. Its CAS number is 2381089-83-2.\n\nThe identity position is unusually poor for a compound at this stage of development, and it needs setting out carefully. PubChem holds no record for retatrutide, for LY3437943 or for the CAS number, so PubChem cannot be cited as a source for this compound at all. FDA GSRS and GINAS records do exist, but they contain two conflicting entries: C187H281N43O60 at approximately 4091.5, and C221H342N46O68 at 4731.36.\n\nThose are not two ways of describing one substance; they differ by more than 600 mass units. The first figure appears to be a software default for an unresolved protein rather than a measurement, which is a known artefact in substance registries and a trap for anyone reading such a record at face value. The second is the better supported of the two, and it has independent corroboration: a 2026 paper in Drug and Alcohol Review (PMID 42559975) on the composition and labelling accuracy of products sold as retatrutide in Australia cites an expected mass for authentic retatrutide of approximately 4730.477 Da. That figure agrees with C221H342N46O68 and not with the lower entry.\n\nThis page states the uncertainty rather than resolving it. The exact molecular formula is recorded as not independently verified, with C221H342N46O68 noted as better supported. Presenting one of two conflicting registry entries as settled fact would misrepresent the state of the record.\n\nThat same Australian paper carries a warning that bears directly on material sold under this name. Its subject is composition and labelling accuracy in such products, and the existence of that study is itself informative: the accuracy of retatrutide-labelled products was considered a question worth investigating in the peer-reviewed literature. A reader should treat identity confirmation on this compound as necessary rather than optional, and the expected mass of approximately 4730.477 Da is the figure to confirm against.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10, 15, 20, 30, 40 and 60 mg quantities. Those are fill masses. Sterility and endotoxin content are not established for research material and are not claimed. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Phase 3 Progress, the Class Lean Mass Figure, and Anti-Doping Detection",
+    "researchFocusDescription": "This compound is investigational, and the published material compiled for it is review literature on the incretin class plus two analytically specific papers.\n\nA review in the International Journal of Obesity (PMID 38302593) places retatrutide in the obesity development pipeline as a GLP-1, GIP and glucagon triple agonist that progressed to phase 3. Reaching phase 3 means a compound has passed earlier-phase hurdles sufficiently for a sponsor to commit to large confirmatory trials. It does not mean it has been shown to be safe and effective, and it is not an approval.\n\nThe glucagon receptor component is what distinguishes this compound from the dual agonists, and it is worth noting that it adds a receptor whose metabolic role points in a different direction from the incretins: glucagon raises hepatic glucose output and also increases energy expenditure. Engaging it alongside GLP-1 and GIP agonism is a deliberate balancing act rather than simply more of the same, which is why a triple agonist is a genuinely different pharmacological object from a dual one.\n\nThe most quantitatively useful reference is in Diabetes Care (PMID 38687506), on incretin pharmacotherapy. Across the class it reports roughly 15 to 24 per cent weight loss, and approximately 10 per cent or around 6 kg of lean mass loss. Those figures belong together. A weight reduction in the twenties per cent accompanied by six kilograms of lean tissue loss is a different outcome from the same weight reduction without it, and a summary quoting only the first number has omitted information the literature supplies. For this compound specifically, that is class-level data rather than a retatrutide-specific trial result.\n\nComparator context for the class is available in Cardiovascular Diabetology (PMID 36050763).\n\nOne further reference is unusual enough to flag. Work catalogued as PMC13578828 reports detection and excretion profiling of retatrutide in human plasma and urine by LC-HRMS, with implications for antidoping analysis. The development of a detection method is a signal in itself: analytical chemists build assays for substances they expect to encounter in doping control samples. Anyone subject to anti-doping rules should note that a validated detection method for this compound exists in the published literature.\n\nNo retatrutide-specific trial outcome appears among the references compiled for this page. Heramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status: Identity First, and Mass Is the Measurement",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. The exact molecular formula, which is not independently verified: FDA GSRS holds two conflicting entries and PubChem has no record, with C221H342N46O68 the better supported of the two, and this page states the uncertainty rather than resolving it. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And sterility and endotoxin content, which are not established for research material.\n\nIdentity confirmation deserves priority on this product for a documented reason rather than a generic one. The composition and labelling accuracy of products sold as retatrutide has been the subject of a peer-reviewed study (PMID 42559975), which cites an expected mass for the authentic compound of approximately 4730.477 Da. That figure is the practical benchmark: a mass measurement that agrees with it supports identity, and one that does not, or a document that names the compound without reporting a mass at all, has not established what is in the vial.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry is the measurement that carries the information here; reverse-phase HPLC with UV detection adds a purity profile.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nRetatrutide is investigational and not approved in any jurisdiction, for any indication. Investigational means under study, which is the opposite of established. There is no approved labelling, no established dosing, no characterised adverse-effect profile outside trial settings and no post-marketing surveillance. Reaching phase 3 means a sponsor committed to large confirmatory trials; it does not mean safety and effectiveness were demonstrated.\n\nTwo further points are specific to this compound. Its exact molecular formula is not independently verified, with two conflicting registry entries and no PubChem record, so a purchaser cannot fully confirm identity from public sources. And the composition and labelling accuracy of products sold under this name has been examined in the peer-reviewed literature, which is a reason to treat material labelled as retatrutide with particular care.\n\nA validated LC-HRMS method for detecting retatrutide in human plasma and urine has been published with explicit reference to antidoping analysis. Anyone subject to anti-doping rules should understand that detection capability for this compound exists in the published literature.\n\nObesity and metabolic disease are conditions requiring clinical care, and approved medicines for them exist. No dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes; the percentages and masses above are reported study figures, not instructions.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is retatrutide?",
+        "answer": "An investigational peptide, development designation LY3437943, acting as an agonist at three receptors: GLP-1, GIP and glucagon. Its CAS number is 2381089-83-2. It is not approved in any jurisdiction and has progressed to phase 3 in obesity development."
+      },
+      {
+        "question": "Why is no PubChem record cited?",
+        "answer": "Because there is none. PubChem holds no record for retatrutide, for LY3437943 or for the CAS number, so it cannot be cited as a source for this compound at all. That is an unusually poor identity position for a compound at this stage of development."
+      },
+      {
+        "question": "What are the two conflicting formulas?",
+        "answer": "FDA GSRS and GINAS records contain C187H281N43O60 at approximately 4091.5 and C221H342N46O68 at 4731.36. They differ by more than 600 mass units, so they are not two descriptions of one substance. The lower figure appears to be a software default for an unresolved protein rather than a measurement."
+      },
+      {
+        "question": "Which formula is better supported?",
+        "answer": "C221H342N46O68. It has independent corroboration: a 2026 paper in Drug and Alcohol Review (PMID 42559975) cites an expected mass for authentic retatrutide of approximately 4730.477 Da, which agrees with that formula and not with the lower entry. This page states the uncertainty rather than resolving it."
+      },
+      {
+        "question": "Has product labelling accuracy been studied?",
+        "answer": "Yes, and the existence of the study is informative in itself. The 2026 Drug and Alcohol Review paper examined the composition and labelling accuracy of products sold as retatrutide in Australia. That the question was considered worth peer-reviewed investigation is a reason to treat identity confirmation on this compound as necessary rather than optional."
+      },
+      {
+        "question": "How should I confirm identity?",
+        "answer": "By mass, against approximately 4730.477 Da. A mass measurement agreeing with that figure supports identity; one that does not, or a document naming the compound without reporting a mass at all, has not established what is in the vial. Mass spectrometry is the measurement that carries the information for this product."
+      },
+      {
+        "question": "What does adding the glucagon receptor change?",
+        "answer": "It makes this a genuinely different pharmacological object from a dual agonist rather than more of the same. Glucagon raises hepatic glucose output and also increases energy expenditure, so its metabolic role points in a different direction from the incretins. Engaging it alongside GLP-1 and GIP agonism is a deliberate balancing act."
+      },
+      {
+        "question": "What weight and lean mass figures are reported for the class?",
+        "answer": "A paper in Diabetes Care (PMID 38687506) reports roughly 15 to 24 per cent weight loss and approximately 10 per cent or around 6 kg of lean mass loss across incretin pharmacotherapy. Those belong together: a summary quoting only the weight figure omits information the literature supplies. For this compound it is class-level data, not a retatrutide-specific result."
+      },
+      {
+        "question": "Does phase 3 mean it works?",
+        "answer": "No. Reaching phase 3 means a compound passed earlier-phase hurdles sufficiently for a sponsor to commit to large confirmatory trials. It is a development milestone, not a demonstration of safety and effectiveness, and it is not an approval. No retatrutide-specific trial outcome appears among the references compiled for this page."
+      },
+      {
+        "question": "Can this compound be detected in doping control?",
+        "answer": "Yes. A validated LC-HRMS method for detecting retatrutide in human plasma and urine, with explicit reference to antidoping analysis, has been published (PMC13578828). Analytical chemists develop such assays for substances they expect to encounter in doping control samples, so the method's existence is itself a signal."
+      }
+    ]
+  }
+}

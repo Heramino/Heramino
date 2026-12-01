@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Prose authored for Heramino. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ghk-cu",
+    "qc": {
+      "main_content_words": 2225,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED as a medicine. Used as a cosmetic ingredient in many jurisdictions. Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "50mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "100mg",
+        "price_usd": "88.00"
+      }
+    ],
+    "images": [
+      {
+        "variant": "50mg",
+        "source_file": "GHK-Cu 50mg.png",
+        "upload_as": "amino-ghk-cu-50mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "100mg",
+        "source_file": "GHK-Cu 100mg.png",
+        "upload_as": "amino-ghk-cu-100mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 139035031 (PUG REST, verified 2026-11-09): C14H21CuN6O4-, MW 400.90; CAS 130120-56-8",
+      "PMID 26236730 doi:10.1155/2015/648108 - Biomed Res Int - GHK Peptide as a Natural Modulator of Multiple Cellular Pathways in Skin Regeneration. NOTE: authors are affiliated with Skin Biology, a company selling GHK products - a commercial conflict of interest relevant to the broad claims made.",
+      "PMID 35083444 doi:10.31491/apt.2020.03.014 - Aging Pathobiol Ther - The potential of GHK as an anti-aging peptide; serum GHK ~200 ng/ml at age 20 declining to ~80 ng/ml by age 60",
+      "PMID 15803494 doi:10.1002/jbm.b.30246 - J Biomed Mater Res B - biotinylated GHK in collagen matrix, rat dermal wound healing; ninefold increase in copper concentration at wound site"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Copper loading / stoichiometry of the supplied material - whether it is the fully formed Cu(II) chelate or the free tripeptide is NOT VERIFIED and materially changes what the material is"
+    ],
+    "content_rewritten": "2026-11-30 — prose rewritten originally for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what GHK-Cu is, how it differs from GHK, and how much the broad claims should be trusted.",
+    "primary_keyword": "GHK-Cu",
+    "secondary_keywords": [
+      "copper tripeptide-1",
+      "GHK peptide",
+      "glycyl-histidyl-lysine copper",
+      "GHK-Cu molecular weight",
+      "copper peptide"
+    ],
+    "long_tail_keywords": [
+      "what is GHK-Cu",
+      "GHK vs GHK-Cu difference",
+      "GHK-Cu molecular formula",
+      "does GHK decline with age",
+      "GHK-Cu 4000 genes claim",
+      "GHK-Cu CAS 130120-56-8",
+      "is GHK-Cu FDA approved",
+      "copper tripeptide-1 cosmetic",
+      "GHK-Cu copper content analysis",
+      "GHK-Cu vs AHK-Cu"
+    ],
+    "semantic_terms": [
+      "coordination complex",
+      "chelate",
+      "matrikine",
+      "extracellular matrix",
+      "metalloproteinase",
+      "decorin",
+      "glycosaminoglycan",
+      "histidine imidazole",
+      "metal-catalysed oxidation",
+      "elemental analysis",
+      "copper tripeptide-1"
+    ],
+    "name_variations": [
+      "GHK-Cu",
+      "GHK",
+      "copper tripeptide-1",
+      "glycyl-L-histidyl-L-lysine copper",
+      "Cu-GHK"
+    ],
+    "informational_queries": [
+      "what is GHK-Cu",
+      "GHK-Cu mechanism",
+      "is GHK-Cu effective",
+      "GHK vs GHK-Cu",
+      "GHK-Cu side effects"
+    ],
+    "commercial_queries": [
+      "buy GHK-Cu",
+      "GHK-Cu 50mg 100mg",
+      "GHK-Cu certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns GHK-Cu and copper tripeptide-1. /product/ahk-cu owns the AHK variant. Blend pages (glow, klow) own their combinations and link here rather than restating identity content.",
+    "h1": "Driven by CMS name field; renders as \"GHK-CU\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ahk-cu",
+        "anchor": "AHK-CU",
+        "rationale": "The closely related copper tripeptide; direct comparison.",
+        "verified": true
+      },
+      {
+        "route": "/product/glow",
+        "anchor": "Glow",
+        "rationale": "Blend commonly containing this compound.",
+        "verified": true
+      },
+      {
+        "route": "/product/klow",
+        "anchor": "Klow",
+        "rationale": "Blend commonly containing this compound.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "GHK-Cu | Copper Tripeptide-1 Research Material | Heramino",
+    "seoDescription": "GHK-Cu is the copper(II) complex of glycyl-histidyl-lysine, CAS 130120-56-8. Identity, copper stoichiometry and what the literature does and does not establish.",
+    "description": "GHK-Cu is the copper(II) coordination complex of the tripeptide glycyl-L-histidyl-L-lysine, catalogued by PubChem as CID 139035031 with the formula C14H21CuN6O4- and a molecular weight of 400.90, CAS 130120-56-8. It is the species referred to in cosmetic ingredient listings as Copper Tripeptide-1. Supplied as a solid for laboratory research use only; whether any given lot is the fully formed chelate or the uncomplexed tripeptide is not verified here.",
+    "productDetailsTitle": "Identity, Copper Stoichiometry and What a Vial Label Does Not Tell You",
+    "productDetailsDescription": "GHK-Cu is not a peptide in the ordinary sense. It is a coordination complex: the tripeptide glycyl-L-histidyl-L-lysine acting as a ligand around a single copper(II) centre. PubChem records it as CID 139035031, formula C14H21CuN6O4-, molecular weight 400.90, CAS 130120-56-8. The free tripeptide is a separate entity with its own identifiers and mass, yet both are routinely sold under one name.\n\nCopper(II) is bound through the N-terminal amine, the deprotonated backbone amide nitrogen and the histidine imidazole, giving the square-planar geometry typical of Cu(II); the lysine side chain stays free. A three-residue sequence is therefore acting as a chelator. Remove the copper and the molecule keeps its sequence but loses the property most of the literature is about.\n\nThat bears on any supplied material. A vial labelled GHK-Cu may hold the preformed complex, or the tripeptide with copper absent or present only in traces. Heramino does not verify copper loading or stoichiometry here, and no elemental analysis accompanies the material. Where copper content matters it should be measured rather than assumed: ICP-MS, atomic absorption or elemental analysis answer directly.\n\nThe material is supplied as a solid in a sealed glass vial, in nominal 50 mg and 100 mg quantities. That figure is a fill mass and nothing more; its relationship to the mass of the complex depends on salt form and residual water, neither characterised here. These complexes are hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.\n\nOne design point follows from the chemistry: copper is redox-active. An effect seen in a cell-containing system may derive from copper delivery, from the peptide, or from both, and one experimental arm cannot separate them.",
+    "researchFocusTitle": "Reading the GHK Literature: Scope, Provenance and the Copper Confound",
+    "researchFocusDescription": "The literature on GHK is unusually wide for a tripeptide, spanning dermal wound models, gene-expression profiling and age-related plasma concentration. It is also, in places, entangled with commercial interest.\n\nA 2015 review in BioMed Research International (PMID 26236730) presents GHK as a modulator of multiple cellular pathways in skin regeneration and is among the most-cited sources on the compound. Its authors are affiliated with a company selling GHK products, which is disclosed but remains a material conflict attached to the source most often invoked for the broadest claims. Assertions that GHK influences several thousand genes trace back through this work to transcriptomic signature analyses: hypothesis-generating observations about one cell line under particular conditions, not demonstrations of physiological consequence.\n\nA second strand concerns concentration and age. Work in Aging Pathobiology and Therapeutics (PMID 35083444) reports serum GHK near 200 ng/ml around age twenty, falling to roughly 80 ng/ml by sixty. That is an observational association. It does not establish that the decline causes anything, nor that restoring the concentration would reverse it.\n\nThe most mechanistically informative result compiled here is a rat dermal wound model (PMID 15803494), where biotinylated GHK in a collagen matrix was associated with an approximately ninefold increase in copper at the wound site. That is a result about copper delivery, from an animal study using a modified peptide.\n\nTogether these support a narrow statement: GHK binds copper(II) with appreciable affinity, serum GHK declines with age, and in one animal model it increased local copper. They do not support clinical efficacy in humans, and no controlled human trial appears among the references for this page.\n\nA problem specific to this compound affects every result above. Because copper-bound and copper-free forms are both called GHK, and papers do not always state which was used, it is often unclear whether an effect belongs to the peptide, the metal or the complex. A copper-only and a peptide-only control yield more here than almost any other design decision.\n\nHeramino has not conducted research on this compound, and none of these studies used material supplied by Heramino.",
+    "qualityPurityTitle": "What Is Documented for This Material, and What Is Not",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it is published on the Certificates page, and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a number means no result is being claimed.\n\nFour properties are unverified here. Copper loading and stoichiometry: whether this is the formed Cu(II) chelate or the uncomplexed tripeptide is not established, and the two are materially different substances. Salt form and counter-ion content, without which a mass cannot be converted reliably into a molar quantity. Peptide content against fill mass. And stability, for which no study has been performed.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Methods named here are ones a researcher might apply, not ones applied to this lot: mass spectrometry confirms the species present, reverse-phase HPLC gives a purity profile, and ICP-MS or atomic absorption quantifies copper.",
+    "complianceNoticeTitle": "Research Use Only: Terms on Which This Material Is Supplied",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nGHK-Cu is not an approved medicine in any jurisdiction. It appears in cosmetic ingredient listings as Copper Tripeptide-1, and in many jurisdictions may lawfully be used in finished cosmetic products placed on the market by a manufacturer who has assumed the applicable safety and labelling obligations. That position attaches to those finished products, not to this material, which is a research chemical: not formulated, not assessed for topical safety, and not offered for use on a person.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid chemical powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is GHK-Cu?",
+        "answer": "It is the copper(II) coordination complex of the tripeptide glycyl-L-histidyl-L-lysine. PubChem records it as CID 139035031, formula C14H21CuN6O4-, molecular weight 400.90, CAS 130120-56-8. In cosmetic ingredient nomenclature the same species is listed as Copper Tripeptide-1. The defining feature is that the peptide acts as a chelating ligand around a single copper ion rather than as a conventional signalling peptide alone."
+      },
+      {
+        "question": "How is GHK-Cu different from GHK?",
+        "answer": "GHK is the free tripeptide; GHK-Cu is that tripeptide bound to copper(II). They are separate chemical entities with different formulas, different masses and different properties. Most of the literature describing effects on matrix remodelling concerns the copper-bound form or does not clearly distinguish the two. If copper content matters to your work, the distinction is not cosmetic and should be resolved analytically rather than assumed from a product name."
+      },
+      {
+        "question": "Which part of the peptide binds the copper?",
+        "answer": "Coordination involves the N-terminal amine, the deprotonated backbone amide nitrogen and the imidazole nitrogen of the histidine side chain, giving the square-planar geometry typical of Cu(II). The lysine side chain is not part of the coordination sphere and remains available. This is why histidine in the central position is structurally essential: substitute it and the chelation behaviour that defines the molecule is lost."
+      },
+      {
+        "question": "Is the copper content of this material verified?",
+        "answer": "No. Whether this lot is the fully formed Cu(II) chelate or the uncomplexed tripeptide is not verified, and it is recorded as an open question for this product. Because that difference changes what the material is, researchers for whom copper content is experimentally relevant should determine it directly — elemental analysis, atomic absorption or ICP-MS will quantify it, and UV-visible absorbance gives a rapid qualitative indication."
+      },
+      {
+        "question": "Does GHK really decline with age?",
+        "answer": "Published work summarised in Aging Pathobiology and Therapeutics (PMID 35083444) reports serum GHK of roughly 200 ng/ml around age twenty falling to approximately 80 ng/ml by age sixty. That is an observational association between concentration and age. It does not demonstrate that the decline causes any age-related process, nor that raising the concentration would alter one. Treating the association as a mechanism is a common overreach."
+      },
+      {
+        "question": "What about the claim that GHK affects thousands of genes?",
+        "answer": "That figure derives from transcriptomic signature analyses of the kind reported in the 2015 BioMed Research International review (PMID 26236730). A gene-expression signature records what changed in a particular cell line under particular conditions. It is hypothesis-generating, not a demonstration of physiological consequence, and the number of genes touched is not a measure of effect size or benefit. The review's authors are affiliated with a company selling GHK products, which is disclosed and worth weighing."
+      },
+      {
+        "question": "What is the best-supported experimental finding?",
+        "answer": "Among the sources compiled for this page, the clearest mechanistic result is from a rat dermal wound model (PMID 15803494), where biotinylated GHK in a collagen matrix was associated with an approximately ninefold increase in copper concentration at the wound site. It supports a copper-delivery interpretation of GHK's activity in that setting. It is an animal study using a modified peptide in a specific matrix, and those limits travel with the finding."
+      },
+      {
+        "question": "Are there controlled human trials?",
+        "answer": "No controlled human trial outcome is identified among the references compiled for this product. Statements about cosmetic performance in finished consumer formulations are a separate evidence category from controlled clinical research on the isolated compound, and should not be read across to it. Nothing here supports a claim of clinical efficacy in humans for any indication."
+      },
+      {
+        "question": "How does GHK-Cu compare with AHK-Cu?",
+        "answer": "Both are copper-binding tripeptides and both appear in cosmetic ingredient listings, but they are distinct molecules with different sequences, formulas and CAS numbers. The practical difference for a researcher is evidentiary rather than chemical: the GHK literature is considerably more developed, and much of what is asserted about AHK-Cu is extrapolated from GHK rather than demonstrated for AHK directly. Comparative claims between the two are not well supported."
+      },
+      {
+        "question": "What should I verify before relying on a supplier purity figure?",
+        "answer": "Check that a certificate exists for the specific lot you received rather than for the product in general, that the method and the integration basis are stated, and that identity was confirmed by mass spectrometry and not inferred from retention time alone. For this compound, add copper quantification: a purity figure describing the organic species says nothing about metal stoichiometry, and stoichiometry is what distinguishes GHK-Cu from GHK."
+      }
+    ]
+  }
+}

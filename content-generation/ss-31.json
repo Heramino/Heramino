@@ -1,0 +1,225 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ss-31",
+    "qc": {
+      "main_content_words": 2051,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED. Elamipretide has been studied in clinical trials but is not an approved medicine.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "71.49"
+      },
+      {
+        "variant": "50mg",
+        "price_usd": "131.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "SS-31 10mg.png",
+        "upload_as": "amino-ss-31-10mg.png"
+      },
+      {
+        "variant": "50mg",
+        "source_file": "SS-31 50mg.png",
+        "upload_as": "amino-ss-31-50mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 11764719 (PUG REST, verified 2026-11-09): C32H49N9O5, MW 639.8; CAS 736992-21-5 (elamipretide)",
+      "PMID 23813215 doi:10.1681/ASN.2012121216 - J Am Soc Nephrol - SS-31 binds cardiolipin with high affinity; protects cristae membranes; inhibits cytochrome c peroxidase activity by protecting its heme iron; renal ischaemia model in rats",
+      "PMID 32554501 doi:10.1073/pnas.2002250117 - PNAS - mitochondrial protein interaction landscape of SS-31 by chemical cross-linking mass spectrometry; interactors are known cardiolipin binders in oxidative phosphorylation and 2-oxoglutarate metabolism"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to understand the cardiolipin mechanism and the difference between trials and approval.",
+    "primary_keyword": "SS-31",
+    "secondary_keywords": [
+      "elamipretide",
+      "MTP-131",
+      "mitochondria targeted peptide",
+      "cardiolipin binding peptide",
+      "SS-31 molecular weight"
+    ],
+    "long_tail_keywords": [
+      "what is SS-31 elamipretide",
+      "SS-31 cardiolipin mechanism",
+      "is elamipretide approved",
+      "SS-31 molecular formula C32H49N9O5",
+      "SS-31 CAS 736992-21-5",
+      "is SS-31 an antioxidant",
+      "SS-31 cristae protection ischaemia",
+      "SS-31 mitochondrial interactome",
+      "SS-31 vs MOTS-c",
+      "SS-31 salt form molar calculation"
+    ],
+    "semantic_terms": [
+      "cardiolipin",
+      "inner mitochondrial membrane",
+      "cristae",
+      "oxidative phosphorylation",
+      "cytochrome c peroxidase",
+      "heme iron",
+      "lipid peroxidation",
+      "ischaemia-reperfusion",
+      "ATP recovery",
+      "cross-linking mass spectrometry",
+      "2-oxoglutarate",
+      "dimethyltyrosine"
+    ],
+    "name_variations": [
+      "SS-31",
+      "elamipretide",
+      "MTP-131",
+      "Bendavia",
+      "SS31"
+    ],
+    "informational_queries": [
+      "what is SS-31",
+      "SS-31 mechanism",
+      "is elamipretide approved",
+      "SS-31 vs MOTS-c",
+      "SS-31 mitochondria"
+    ],
+    "commercial_queries": [
+      "buy SS-31 research peptide",
+      "SS-31 10mg 50mg",
+      "elamipretide COA"
+    ],
+    "cannibalisation_check": "Owns SS-31, elamipretide and the cardiolipin/mitochondrial-targeting intent. /product/mots-c owns mitochondrial-derived peptides; /product/nad owns cellular energy cofactor intent. Distinct mechanisms, cross-linked.",
+    "h1": "Driven by CMS name field; renders as \"SS-31\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/mots-c",
+        "anchor": "MOTS-c",
+        "rationale": "The other mitochondria-focused compound; different mechanism, genuine research adjacency.",
+        "verified": true
+      },
+      {
+        "route": "/product/nad",
+        "anchor": "NAD+",
+        "rationale": "Cellular energy metabolism adjacency.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Commonly researched alongside in ageing contexts.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "SS-31 (Elamipretide) | Cardiolipin-Binding Peptide | Heramino",
+    "seoDescription": "SS-31 is elamipretide, CAS 736992-21-5, MW 639.8. It binds cardiolipin with high affinity and protects cristae membranes. Studied in trials but not approved.",
+    "description": "SS-31 is elamipretide, a small synthetic peptide that binds cardiolipin, the signature phospholipid of the inner mitochondrial membrane. PubChem records it as CID 11764719, formula C32H49N9O5, molecular weight 639.8, CAS 736992-21-5. It has been studied in clinical trials but is not an approved medicine. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "A Peptide With a Lipid Target Rather Than a Receptor",
+    "productDetailsDescription": "SS-31, also known as elamipretide, is a small synthetic peptide. PubChem records it as CID 11764719, formula C32H49N9O5, molecular weight 639.8, CAS 736992-21-5. At under 640 daltons it is among the smallest peptides in this catalogue, and the formula contains no sulfur, so there is no disulfide bridge and no oxidation-sensitive sulfur-containing residue.\n\nWhat distinguishes this compound mechanistically is that its target is a lipid, not a protein. Most peptides in this catalogue act at receptors. SS-31 binds cardiolipin, the distinctive phospholipid of the inner mitochondrial membrane, and it does so with high affinity. Cardiolipin is largely confined to that membrane and is essential to the structure of its folded cristae and to the function of the respiratory chain complexes embedded in it. A molecule that targets cardiolipin is therefore targeting a location as much as a molecule: it concentrates where cardiolipin is, which is inside mitochondria.\n\nThat design explains the compound's description as mitochondria-targeted. The peptide is cationic, and the mitochondrial inner membrane carries a substantial negative electrochemical potential, so a positively charged molecule accumulates there. Combining charge-driven accumulation with high-affinity binding to a lipid unique to that compartment gives a reasonably specific delivery mechanism that does not require a receptor at all.\n\nFor laboratory work two practical points follow. First, because the mechanism depends on membrane potential, any experimental condition that depolarises mitochondria may alter the peptide's distribution, which is a confound in models of mitochondrial dysfunction, the very setting the compound is studied in. Second, a cationic peptide of 639.8 daltons will have its molar content substantially affected by its counter-ion: a counter-ion contributing fifty or a hundred mass units is a large fraction of what the balance reads. Salt form and counter-ion content are unverified here.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10 mg and 50 mg quantities. Those are fill masses rather than statements of peptide content. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Cristae Protection, a Peroxidase Inhibited, and an Interaction Map",
+    "researchFocusDescription": "The mechanistic work on this compound is specific and unusually well targeted, which makes it a more satisfying evidence base than most entries here, though it stops short of clinical outcomes.\n\nThe principal study, in the Journal of the American Society of Nephrology (PMID 23813215), reports several linked findings in a rat renal ischaemia model. SS-31 binds cardiolipin with high affinity. It protects cristae membranes, the folded inner-membrane structures where oxidative phosphorylation occurs. And it inhibits the peroxidase activity of cytochrome c by protecting the heme iron.\n\nThat last finding deserves unpacking because it is the mechanistically most interesting part. Cytochrome c normally carries electrons in the respiratory chain. When it associates with cardiolipin in certain conditions it can instead act as a peroxidase, oxidising cardiolipin itself. That is a self-amplifying problem: oxidised cardiolipin destabilises the membrane, which releases more cytochrome c, which oxidises more cardiolipin. Interrupting that loop by shielding the heme iron addresses a specific failure mode rather than acting as a generic antioxidant, and the distinction matters. A generic antioxidant scavenges reactive species wherever they are; this is a targeted intervention in one identified reaction.\n\nThe second study provides an unbiased check on the mechanism. Work in PNAS (PMID 32554501) mapped the mitochondrial protein interaction landscape of SS-31 using chemical cross-linking mass spectrometry, and found that the interactors are known cardiolipin binders involved in oxidative phosphorylation and 2-oxoglutarate metabolism.\n\nThat is a strong form of confirmation and worth recognising as such. Cross-linking mass spectrometry asks what a molecule is physically near, without presupposing an answer. Finding that the proteins it contacts are predominantly cardiolipin-binding proteins of the respiratory machinery is independent corroboration of the cardiolipin mechanism, arrived at by a method that could easily have returned something else. Convergence between a targeted binding study and an unbiased interaction map is the kind of agreement that makes a mechanism credible.\n\nWhat is absent is clinical outcome data. Elamipretide has been studied in clinical trials, but no trial result appears among the references compiled for this page, and it is not an approved medicine. So the position is a well-supported mechanism and an unestablished clinical effect, which is a common and frequently conflated pair. A clear mechanism makes a compound worth studying; it does not predict whether intervening produces benefit in a disease.\n\nHeramino has not conducted research on this compound, and neither study used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nSalt form is the most consequential of those for this compound, for two reasons that reinforce each other. The peptide is small, 639.8 daltons, so a counter-ion is a proportionally large share of any weighed mass. And it is cationic, which is central to its mechanism, so it will necessarily be supplied as a salt rather than a neutral species. A molar calculation built on an assumed counter-ion can therefore be wrong by a substantial margin, and on a compound whose accumulation depends on charge that error is not merely arithmetic.\n\nThe absence of sulfur simplifies the rest. There is no disulfide to reduce, no free thiol to oxidise and no methionine sulfoxide to go undetected, which removes the class of problem that a routine purity figure most often misses. The mass of 639.8 is unambiguous and readily confirmed.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile; ion chromatography or elemental analysis would establish the counter-ion.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nElamipretide is not an approved medicine in any jurisdiction, for any indication. It has been studied in clinical trials, which means it has been administered to people under regulatory oversight with clinical monitoring; that is not an approval and does not indicate that safety and effectiveness were established. There is no approved labelling, no established dosing and no post-marketing surveillance.\n\nNo clinical trial result for this compound appears among the references compiled for this page. The available evidence is mechanistic: a well-supported account of how the molecule interacts with cardiolipin and the respiratory machinery, in cells and in a rat model. A clear mechanism is a reason to study a compound further, not evidence that intervening produces clinical benefit, and the two are frequently conflated.\n\nMitochondrial diseases and the conditions for which compounds in this area are investigated require specialist clinical assessment. Nothing on this page should be read as suggesting this material is a treatment for any of them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is SS-31?",
+        "answer": "It is elamipretide, a small synthetic peptide that binds cardiolipin, the signature phospholipid of the inner mitochondrial membrane. PubChem records it as CID 11764719, formula C32H49N9O5, molecular weight 639.8, CAS 736992-21-5. It has been studied in clinical trials but is not an approved medicine."
+      },
+      {
+        "question": "What is unusual about its target?",
+        "answer": "Its target is a lipid rather than a protein. Most peptides act at receptors; this one binds cardiolipin with high affinity. Since cardiolipin is largely confined to the inner mitochondrial membrane, targeting it means targeting a location as much as a molecule: the peptide concentrates where cardiolipin is."
+      },
+      {
+        "question": "How does it reach mitochondria?",
+        "answer": "Through charge and affinity together. The peptide is cationic and the mitochondrial inner membrane carries a substantial negative electrochemical potential, so a positively charged molecule accumulates there. Combined with high-affinity binding to a lipid unique to that compartment, that gives reasonably specific delivery without needing a receptor."
+      },
+      {
+        "question": "Does membrane potential affect experiments?",
+        "answer": "Yes, and it is a genuine confound worth planning for. Because accumulation depends on membrane potential, any condition that depolarises mitochondria may alter the peptide's distribution. That is awkward precisely because models of mitochondrial dysfunction are the setting the compound is studied in."
+      },
+      {
+        "question": "What does it do to cytochrome c?",
+        "answer": "It inhibits its peroxidase activity by protecting the heme iron (PMID 23813215). Cytochrome c normally carries electrons, but when associated with cardiolipin in certain conditions it can act as a peroxidase and oxidise cardiolipin itself. Shielding the heme iron interrupts that reaction."
+      },
+      {
+        "question": "Why is interrupting that reaction significant?",
+        "answer": "Because it is a self-amplifying loop: oxidised cardiolipin destabilises the membrane, which releases more cytochrome c, which oxidises more cardiolipin. Interrupting it addresses a specific identified failure mode rather than acting as a generic antioxidant, and that distinction is the difference between a targeted intervention and broad scavenging."
+      },
+      {
+        "question": "What did the interaction mapping study show?",
+        "answer": "That the proteins SS-31 physically contacts in mitochondria are predominantly known cardiolipin binders involved in oxidative phosphorylation and 2-oxoglutarate metabolism (PMID 32554501), determined by chemical cross-linking mass spectrometry."
+      },
+      {
+        "question": "Why is that strong confirmation?",
+        "answer": "Because cross-linking mass spectrometry asks what a molecule is physically near without presupposing an answer, and it could easily have returned something unrelated. Convergence between a targeted binding study and an unbiased interaction map is the kind of agreement that makes a mechanism credible rather than merely asserted."
+      },
+      {
+        "question": "Is there clinical outcome evidence?",
+        "answer": "No trial result appears among the references compiled for this page, and the compound is not approved. So the position is a well-supported mechanism and an unestablished clinical effect. A clear mechanism makes a compound worth studying; it does not predict whether intervening produces benefit in a disease."
+      },
+      {
+        "question": "Why does salt form matter particularly here?",
+        "answer": "For two reinforcing reasons. The peptide is small at 639.8 daltons, so a counter-ion is a proportionally large share of any weighed mass. And it is cationic, which is central to its mechanism, so it must be supplied as a salt. An assumed counter-ion can therefore put a molar calculation out by a substantial margin."
+      }
+    ]
+  }
+}

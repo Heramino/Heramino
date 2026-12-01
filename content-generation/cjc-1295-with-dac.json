@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "cjc-1295-with-dac",
+    "qc": {
+      "main_content_words": 2059,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Prohibited in sport.",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "76.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "CJC-1295 with DAC 5mg.png",
+        "upload_as": "amino-cjc-1295-with-dac-5mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 91971820 (PUG REST, verified 2026-11-09): C165H269N47O46, MW 3647.2; CAS 446262-90-4",
+      "PMID 19243281 doi:10.1517/13543780802707658 - Expert Opin Investig Drugs - GRF analogue development rationale vs recombinant hGH",
+      "PMID 22298602 doi:10.1345/aph.1Q629 - Ann Pharmacother - tesamorelin, the approved GRF analogue, for comparison",
+      "FDA Drugs@FDA / FDA Pharmacy Compounding Advisory Committee briefing material - Geref Diagnostic and Geref Pediatric NDA withdrawals (2008 and 2006 respectively); statement that no growth hormone secretagogue is approved for treating adult- or childhood-onset GH deficiency"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what the DAC modification does and how this differs from the non-DAC version and from sermorelin.",
+    "primary_keyword": "CJC-1295 with DAC",
+    "secondary_keywords": [
+      "CJC-1295 DAC",
+      "Drug Affinity Complex peptide",
+      "long-acting GHRH analogue",
+      "CJC-1295 molecular weight",
+      "albumin binding peptide",
+      "GRF analogue"
+    ],
+    "long_tail_keywords": [
+      "what is CJC-1295 with DAC",
+      "what does DAC mean in CJC-1295",
+      "CJC-1295 with DAC vs without DAC",
+      "CJC-1295 vs sermorelin",
+      "CJC-1295 molecular formula C165H269N47O46",
+      "CJC-1295 CAS 446262-90-4",
+      "how does drug affinity complex work",
+      "covalent vs reversible albumin binding",
+      "is CJC-1295 approved",
+      "CJC-1295 DAC half life mechanism"
+    ],
+    "semantic_terms": [
+      "Drug Affinity Complex",
+      "albumin conjugation",
+      "covalent bond",
+      "GHRH receptor",
+      "GRF 1-29",
+      "pulsatile secretion",
+      "receptor desensitisation",
+      "receptor internalisation",
+      "plasma protein binding",
+      "intact mass",
+      "reverse-phase HPLC"
+    ],
+    "name_variations": [
+      "CJC-1295 with DAC",
+      "CJC-1295 DAC",
+      "DAC:GRF",
+      "CJC-1295",
+      "drug affinity complex GRF analogue"
+    ],
+    "informational_queries": [
+      "what is CJC-1295 DAC",
+      "CJC-1295 with or without DAC",
+      "how does DAC work",
+      "CJC-1295 vs sermorelin",
+      "is CJC-1295 approved"
+    ],
+    "commercial_queries": [
+      "buy CJC-1295 with DAC",
+      "CJC-1295 DAC 5mg",
+      "CJC-1295 certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns the DAC / covalent-albumin-binding intent. /product/cjc-1295-no-dac owns modified GRF 1-29; /product/sermorelin owns GRF 1-29; /product/tesamorelin owns the approved analogue. Disambiguation content appears on each but framed from that product’s side.",
+    "h1": "Driven by CMS name field; renders as \"CJC-1295 with DAC\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/cjc-1295-no-dac",
+        "anchor": "CJC-1295 No DAC",
+        "rationale": "The other product sold under this name; disambiguation is the top user need.",
+        "verified": true
+      },
+      {
+        "route": "/product/sermorelin",
+        "anchor": "Sermorelin",
+        "rationale": "The unmodified parent fragment; short-acting comparator.",
+        "verified": true
+      },
+      {
+        "route": "/product/tesamorelin",
+        "anchor": "Tesamorelin",
+        "rationale": "Alternative stabilisation strategy at the same receptor.",
+        "verified": true
+      },
+      {
+        "route": "/product/cjc-1295-ipamorelin",
+        "anchor": "CJC-1295 / Ipamorelin",
+        "rationale": "The blend pairing a GHRH analogue with a GHS-R1a agonist.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "CJC-1295 with DAC | Albumin-Binding GRF Analogue | Heramino",
+    "seoDescription": "CJC-1295 with DAC is a GRF analogue with an albumin-binding modification, CAS 446262-90-4, MW 3647.2. No approved secretagogue exists for GH deficiency.",
+    "description": "CJC-1295 with DAC is a growth hormone releasing factor analogue bearing a drug affinity complex modification that binds reversibly to serum albumin. PubChem records it as CID 91971820, formula C165H269N47O46, molecular weight 3647.2, CAS 446262-90-4. Supplied as a solid for laboratory research use only. It is not approved in any jurisdiction and is prohibited in sport.",
+    "productDetailsTitle": "The Albumin-Binding Modification and What It Is For",
+    "productDetailsDescription": "CJC-1295 with DAC is a growth hormone releasing factor analogue with a specific engineering feature. PubChem records it as CID 91971820, formula C165H269N47O46, molecular weight 3647.2, CAS 446262-90-4. Unlike the version sold without DAC, this compound has a proper chemical record, which makes it the better-characterised of the pair by a considerable margin.\n\nDAC stands for drug affinity complex. It is a modification that allows the peptide to form a reversible covalent link with serum albumin after administration. Albumin is the most abundant protein in plasma and has a long residence time, so a molecule that attaches to it inherits something of that longevity. The purpose is pharmacokinetic: a peptide that would otherwise be cleared or degraded within minutes persists for far longer.\n\nThat sits in an interesting tension with the rationale for the whole class. The argument for GRF analogues over recombinant growth hormone, set out in Expert Opinion on Investigational Drugs (PMID 19243281), rests partly on the pulsatile, feedback-regulated nature of endogenous release as against the flat exposure of administered hormone. A long-acting releasing factor produces sustained stimulation of the pituitary rather than pulses. Whether that preserves the advantage the class was built on, or converts a pulsatile strategy into a continuous one, is a real pharmacological question and not one this page can settle. It is, though, the question a researcher comparing the DAC and non-DAC versions should be designing around.\n\nThe formula contains no sulfur, so there are no cysteine residues and no disulfide bridge, which removes a common source of analytical ambiguity. The compound is nonetheless a large modified peptide, and a molecule of this size and complexity admits many closely related impurities, which is why a purity figure matters here and why its absence matters too.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Class With One Approval, Two Withdrawals and No Approved Secretagogue",
+    "researchFocusDescription": "The regulatory history of this compound class is more informative than the thin literature on this specific molecule, and it is worth setting out because it is rarely mentioned.\n\nFDA records and Pharmacy Compounding Advisory Committee briefing material document two withdrawals: the new drug applications for Geref Diagnostic and Geref Pediatric were withdrawn in 2008 and 2006 respectively. Those were sermorelin products, the plain GRF (1-29) peptide, approved and then taken off the market. The same material states that no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency.\n\nThat combination deserves attention. Products in this family reached approval, were marketed, and were withdrawn; and as things stand no secretagogue holds an approval for the deficiency indications these compounds are most often discussed in connection with. A withdrawal can follow from commercial decisions, from manufacturing issues, or from safety or efficacy concerns, and the records available here do not distinguish between those. What they do establish is that the regulatory path for this class has been tried and has not ended in a standing approval for growth hormone deficiency.\n\nThere is one approval in the broader family. Tesamorelin, reviewed in Annals of Pharmacotherapy (PMID 22298602), is an approved GRF analogue with phase 3 evidence behind it, for a defined indication. It demonstrates that the molecular approach can satisfy a regulator. It does not extend to this compound, which has not been through that process.\n\nFor this specific molecule, no human trial result appears among the references compiled for this page. The available sources are the class rationale review (PMID 19243281), the tesamorelin comparison, and the regulatory record. Claims about growth hormone elevation, body composition or recovery in humans attributable to this compound do not have a published trial to cite, and a reader meeting such a claim should ask which one it rests on.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nThis product is better placed than its non-DAC counterpart in one important respect: its chemical identity is established, with a formula, a molecular weight of 3647.2 and a CAS number from a public database record. That means a mass measurement has something definite to confirm against, and that a molar quantity becomes calculable once salt form and peptide content are known. The remaining gaps are lot-specific rather than fundamental.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass and reverse-phase HPLC with UV detection gives a purity profile. Both are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only, and Prohibition in Sport",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nCJC-1295 with DAC is not approved as a medicine in any jurisdiction, for any indication. More broadly, no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency, and the sermorelin products that once held approvals in this family had their applications withdrawn in 2006 and 2008. There is no approved labelling for this compound, no established dosing and no post-marketing surveillance.\n\nIt is also prohibited in sport. Athletes subject to anti-doping rules should treat growth hormone secretagogues and releasing factors as restricted substances, with sanctions available under the applicable anti-doping code independently of any other legal position.\n\nGrowth hormone deficiency is a diagnosable endocrine condition requiring clinical assessment and management, and approved treatments for it exist. Nothing on this page should be read as suggesting that this material is an alternative to them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published literature and regulatory records; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is CJC-1295 with DAC?",
+        "answer": "A growth hormone releasing factor analogue carrying a drug affinity complex modification. PubChem records it as CID 91971820, formula C165H269N47O46, molecular weight 3647.2, CAS 446262-90-4. It is not approved in any jurisdiction and is prohibited in sport."
+      },
+      {
+        "question": "What does the DAC modification do?",
+        "answer": "It allows the peptide to form a reversible covalent link with serum albumin after administration. Albumin is the most abundant plasma protein and has a long residence time, so a molecule that attaches to it persists far longer than a peptide which would otherwise be cleared or degraded within minutes. The purpose is purely pharmacokinetic."
+      },
+      {
+        "question": "How does it differ from the version without DAC?",
+        "answer": "In two ways that matter. Pharmacologically, this one is long-acting and produces sustained stimulation where the non-DAC version produces a brief pulse. Analytically, this one has an established chemical record with a formula, mass and CAS number, while the non-DAC version has none and a name search for it returns sermorelin instead."
+      },
+      {
+        "question": "Does a long-acting releasing factor still have the advantage of the class?",
+        "answer": "That is a genuine open question rather than a settled point. The rationale for GRF analogues rests partly on pulsatile, feedback-regulated release as against the flat exposure of administered hormone (PMID 19243281). Sustained stimulation converts a pulsatile strategy into a continuous one, and whether the original advantage survives that is what a comparison of the two versions would address."
+      },
+      {
+        "question": "Is any growth hormone secretagogue approved for GH deficiency?",
+        "answer": "No. FDA Pharmacy Compounding Advisory Committee briefing material states that no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency. Growth hormone deficiency is a diagnosable endocrine condition with approved treatments, and this material is not one of them."
+      },
+      {
+        "question": "What happened to the Geref products?",
+        "answer": "Their new drug applications were withdrawn: Geref Diagnostic in 2008 and Geref Pediatric in 2006. Those were sermorelin products, the plain GRF (1-29) peptide, approved and then removed from the market. A withdrawal can follow commercial, manufacturing, safety or efficacy reasons, and the available records do not distinguish between them."
+      },
+      {
+        "question": "Is there a trial result for this compound?",
+        "answer": "No human trial result for it appears among the references compiled for this page. The available sources are the class rationale review, the tesamorelin comparison and the regulatory record. Claims about growth hormone elevation, body composition or recovery attributable to this compound have no published trial behind them in these sources."
+      },
+      {
+        "question": "What is tesamorelin and why is it mentioned?",
+        "answer": "It is the one approved GRF analogue, reviewed in Annals of Pharmacotherapy (PMID 22298602) with phase 3 evidence behind it for a defined indication. It is cited as a reference point: it shows the molecular approach can satisfy a regulator. It does not extend to this compound, which has not been through that process."
+      },
+      {
+        "question": "Does this peptide have a disulfide bridge?",
+        "answer": "No. The formula C165H269N47O46 contains no sulfur, so there are no cysteine residues and no disulfide bridge. That removes one common analytical complication, since there is no reduced versus oxidised form to distinguish and no small mass shift to resolve."
+      },
+      {
+        "question": "What do the 5 mg and 10 mg figures mean?",
+        "answer": "The mass of material in the vial. They are not statements of peptide content, and no data on peptide content against fill mass is provided. Because this compound does have an established molecular weight of 3647.2, a molar quantity becomes calculable once salt form and peptide content are determined for the lot."
+      }
+    ]
+  }
+}

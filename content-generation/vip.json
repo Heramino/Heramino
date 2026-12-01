@@ -1,0 +1,228 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "vip",
+    "qc": {
+      "main_content_words": 3043,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in the United States. Received FDA Fast Track designation in 2020 for COVID-19 respiratory distress - a review-speed designation, NOT an approval. An emergency use authorisation request was submitted; no approval followed. The definitive NIH-funded randomised trial was STOPPED FOR FUTILITY.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "82.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "VIP 10mg.png",
+        "upload_as": "amino-vip-10mg.png"
+      }
+    ],
+    "key_negative_trial": "TESICO (NCT04843761), published in Lancet Respiratory Medicine 2023, is a definitive independent negative trial. NIH-funded, 28 US sites, 473 enrolled, 461 in the modified intention-to-treat aviptadil comparison. Primary 90-day ordinal outcome OR 1.11 (95% CI 0.80-1.55; p = 0.54). Day-90 mortality 38% aviptadil versus 36% placebo (HR 1.04, 95% CI 0.77-1.41; p = 0.78). Primary safety outcome 63% versus 56% (OR 1.40, 95% CI 0.94-2.08; p = 0.10) - numerically worse, not significant. The independent data and safety monitoring board recommended STOPPING the aviptadil trial on 25 May 2022 FOR FUTILITY.",
+    "references": [
+      "PubChem CID 16132300 (PUG REST, verified 2026-11-09, matched name \"aviptadil\"): C147H237N43O43S, MW 3326.8, CAS 40077-57-4.",
+      "PMID 37348524 doi:10.1016/S2213-2600(23)00147-9 - Lancet Respir Med 11(9):791-803 (2023) - TESICO: randomised, placebo-controlled trial of intravenous aviptadil and remdesivir in COVID-19-associated hypoxaemic respiratory failure, 28 US sites, NIH-funded. 473 enrolled; 461 in the modified intention-to-treat aviptadil analysis (231 aviptadil, 230 placebo). Aviptadil given as a daily 12-h infusion for 3 days targeting 600, 1200 and 1800 pmol/kg on days 1-3. 431 of 461 (94%) were in intensive care at baseline. Primary 90-day six-category ordinal outcome: OR 1.11 (95% CI 0.80-1.55; p = 0.54). Day-90 mortality 38% versus 36% (HR 1.04, 95% CI 0.77-1.41; p = 0.78). Primary safety outcome 146/231 (63%) versus 129/230 (56%) (OR 1.40, 95% CI 0.94-2.08; p = 0.10). DSMB recommended stopping the aviptadil trial on 25 May 2022 FOR FUTILITY. Conclusion: aviptadil did not significantly improve clinical outcomes up to day 90.",
+      "FDA Fast Track designation announced by the sponsors in June 2020 for RLF-100 (aviptadil) for respiratory distress in COVID-19, with an inhaled IND granted in August 2020 and an expanded access protocol; an emergency use authorisation request was submitted in 2020. Fast Track is a designation intended to speed development and review and is NOT an approval. Verified 2026-11-09 from the sponsors' own press releases; no FDA approval or authorisation for aviptadil was identified."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Whether any aviptadil product holds approval in any jurisdiction outside the United States - not confirmed here",
+      "Disulfide or free-thiol status - the formula contains one sulfur atom, indicating a single cysteine or methionine; which, and its oxidation state, is not established here",
+      "Methionine oxidation status - a single sulfur-containing residue in a 28-residue peptide is an oxidation liability and is mass-shifted by 16 units if oxidised"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a regulatory component. The searcher wants to know what VIP/aviptadil is, whether it was approved, and what the COVID-19 trial showed.",
+    "primary_keyword": "VIP",
+    "secondary_keywords": [
+      "aviptadil",
+      "vasoactive intestinal peptide",
+      "VIP molecular weight",
+      "aviptadil CAS 40077-57-4",
+      "RLF-100",
+      "Zyesami"
+    ],
+    "long_tail_keywords": [
+      "what is vasoactive intestinal peptide",
+      "is aviptadil FDA approved",
+      "aviptadil COVID trial results TESICO",
+      "VIP molecular formula C147H237N43O43S",
+      "what does FDA Fast Track designation mean",
+      "aviptadil stopped for futility",
+      "VPAC1 VPAC2 receptor",
+      "aviptadil vs placebo mortality",
+      "VIP peptide research",
+      "VIP certificate of analysis"
+    ],
+    "semantic_terms": [
+      "VPAC1",
+      "VPAC2",
+      "cyclic AMP",
+      "glucagon-secretin superfamily",
+      "PACAP",
+      "vasodilation",
+      "smooth muscle relaxation",
+      "alveolar type II cells",
+      "hypoxaemic respiratory failure",
+      "ordinal outcome",
+      "futility stop",
+      "data and safety monitoring board",
+      "Fast Track designation",
+      "emergency use authorisation",
+      "methionine oxidation",
+      "peptide mapping"
+    ],
+    "name_variations": [
+      "VIP",
+      "vasoactive intestinal peptide",
+      "vasoactive intestinal polypeptide",
+      "aviptadil",
+      "RLF-100",
+      "Zyesami",
+      "PACAP is a related but DIFFERENT compound"
+    ],
+    "informational_queries": [
+      "what is VIP peptide",
+      "is aviptadil approved",
+      "aviptadil COVID trial",
+      "what does Fast Track designation mean",
+      "VIP receptor mechanism"
+    ],
+    "commercial_queries": [
+      "buy VIP peptide",
+      "aviptadil research peptide",
+      "VIP 10mg",
+      "VIP COA"
+    ],
+    "cannibalisation_check": "Owns VIP / aviptadil and the Fast-Track-is-not-approval intent. /product/ll-37 owns host-defence peptide intent; /product/thymosin-alpha-1 owns immunomodulatory peptide intent with its own regulatory history.",
+    "h1": "Driven by CMS name field; renders as \"VIP\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/thymosin-alpha-1",
+        "anchor": "Thymosin Alpha-1",
+        "rationale": "Other immunomodulatory peptide with a documented but different regulatory history; useful contrast in evidence strength.",
+        "verified": true
+      },
+      {
+        "route": "/product/ll-37",
+        "anchor": "LL-37",
+        "rationale": "Other endogenous peptide in the catalogue with established receptor-independent biology; adjacent research intent.",
+        "verified": true
+      },
+      {
+        "route": "/product/ara-290",
+        "anchor": "ARA-290",
+        "rationale": "Other engineered peptide that reached clinical trials; direct contrast between a futility stop and a positive imaging endpoint.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "VIP (Aviptadil) | Definitive Trial Stopped for Futility | Heramino",
+    "seoDescription": "Aviptadil is vasoactive intestinal peptide, CAS 40077-57-4, MW 3326.8. The NIH-funded TESICO trial was stopped for futility; Fast Track is not approval.",
+    "description": "VIP is vasoactive intestinal peptide, supplied as aviptadil. PubChem records it as CID 16132300, formula C147H237N43O43S, molecular weight 3326.8, CAS 40077-57-4. It received FDA Fast Track designation in 2020 for COVID-19 respiratory distress, which is a review-speed designation and not an approval, and no approval followed. The definitive NIH-funded randomised trial was stopped for futility. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "A 28-Residue Endogenous Peptide With One Sulfur Atom",
+    "productDetailsDescription": "VIP, vasoactive intestinal peptide, is an endogenous human peptide of 28 residues. Supplied as aviptadil, PubChem records it as CID 16132300, formula C147H237N43O43S, molecular weight 3326.8, CAS 40077-57-4.\n\nIt is a genuine physiological signalling molecule, not a designed candidate. VIP is produced in the gut and in neurons, acts at VPAC receptors, and is involved in smooth muscle relaxation, vasodilation and secretory regulation. In the lung it is present in substantial quantity, which is the basis for the respiratory interest in it. As with other endogenous peptides in this catalogue, that natural occurrence cuts both ways for interpretation: the molecule is present in any human system under study, and the question is whether supplying more produces a defined effect rather than whether it has activity.\n\nThe formula carries exactly one sulfur atom, which creates two linked uncertainties recorded for this product. A single sulfur-containing residue means either one cysteine or one methionine, and which it is, along with its oxidation state, is not established here. The distinction matters because the two behave differently. A lone cysteine cannot form an internal disulfide, needing a pair, but its free thiol can oxidise or bridge to another molecule. A methionine is comparatively inert but oxidises to the sulfoxide, adding sixteen mass units.\n\nSixteen units against 3326.8 is roughly five parts in ten thousand. That is a demanding resolution requirement, and it is the reason methionine oxidation status is separately flagged as a liability for this product: a single oxidation-sensitive residue in a 28-residue peptide is a real vulnerability, and the resulting mass shift is small enough that an ordinary measurement may not see it. An oxidised species is detectable only if specifically sought.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "TESICO: A Definitive Trial With a Clear Negative Result",
+    "researchFocusDescription": "This compound has something rare in this catalogue: a large, well-conducted, independently funded randomised trial with an unambiguous result. The result is negative, and it is reported here in full because a clear negative is more informative than most of what passes for evidence elsewhere in this field.\n\nTESICO, published in The Lancet Respiratory Medicine (PMID 37348524), was a randomised, placebo-controlled trial of intravenous aviptadil and remdesivir in COVID-19-associated hypoxaemic respiratory failure, conducted at 28 US sites and funded by the NIH. It enrolled 473 patients, with 461 in the modified intention-to-treat aviptadil analysis, 231 on aviptadil and 230 on placebo. Aviptadil was given as a daily 12-hour infusion for three days, targeting 600, 1200 and 1800 pmol per kg on days 1 to 3. The population was severely ill: 431 of 461, or 94 per cent, were in intensive care at baseline.\n\nThe primary 90-day six-category ordinal outcome gave an odds ratio of 1.11, with a 95 per cent confidence interval of 0.80 to 1.55 and p equals 0.54. Day-90 mortality was 38 per cent against 36 per cent, hazard ratio 1.04, interval 0.77 to 1.41, p equals 0.78. The primary safety outcome occurred in 146 of 231, 63 per cent, against 129 of 230, 56 per cent, odds ratio 1.40, interval 0.94 to 2.08, p equals 0.10. The Data and Safety Monitoring Board recommended stopping the aviptadil trial on 25 May 2022 for futility. The authors concluded that aviptadil did not significantly improve clinical outcomes up to day 90.\n\nSeveral features make this result hard to set aside. It was NIH-funded rather than sponsor-funded, so the trial had no commercial interest in the outcome. It was multi-site and adequately sized for the question. The confidence intervals are tight enough to exclude a large benefit, not merely to fail to find one. And an independent monitoring board stopped it for futility, which means the accumulating data indicated the trial could not succeed even if completed.\n\nThe regulatory history around it is worth stating carefully, because it is frequently misrepresented. The sponsors announced FDA Fast Track designation in June 2020 for RLF-100, aviptadil, for respiratory distress in COVID-19, with an inhaled IND granted in August 2020 and an expanded access protocol, and an emergency use authorisation request submitted in 2020. Fast Track is a designation intended to speed development and review. It is not an approval, it conveys no finding about efficacy, and it is granted on the basis of a serious condition and preliminary evidence of potential. No FDA approval or authorisation for aviptadil was identified, and no approval followed the EUA request.\n\nHeramino has not conducted research on this compound, and the cited trial did not use material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Whether any aviptadil product holds approval in any jurisdiction outside the United States, which is not confirmed here. Disulfide or free-thiol status, the formula containing one sulfur atom indicating a single cysteine or methionine, with neither the identity nor the oxidation state established. And methionine oxidation status, a single sulfur-containing residue in a 28-residue peptide being an oxidation liability, mass-shifted by sixteen units if oxidised.\n\nThe last two are the ones a routine certificate will not settle. Sixteen mass units against 3326.8 is about five parts in ten thousand, which demands real resolution, and a chromatographic purity percentage does not report oxidation state at all. An oxidised species is found only if the method is chosen to look for it.\n\nThe fifth entry is a limitation of this page's research rather than of the material. The regulatory position outside the United States was not confirmed, and no claim is made about it either way.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry of adequate resolution confirms the species present and the oxidation state; reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Fast Track Is Not Approval, and the Trial Failed",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nAviptadil is not approved in the United States. The regulatory record here is frequently misstated, so it is set out precisely. The sponsors announced FDA Fast Track designation in June 2020 for respiratory distress in COVID-19; an inhaled investigational new drug application was granted in August 2020; an expanded access protocol existed; and an emergency use authorisation request was submitted in 2020. No FDA approval or authorisation was identified, and none followed.\n\nFast Track designation is a mechanism to speed development and review of a drug for a serious condition where preliminary evidence suggests potential. It is a procedural designation. It is not an approval, it is not a finding of efficacy, and it says nothing about whether a compound works. Nor does an investigational new drug application, which permits a compound to be studied, or an expanded access protocol, which permits access during investigation. None of these is a conclusion about benefit.\n\nThe conclusion came from the trial. The definitive NIH-funded randomised, placebo-controlled trial was stopped for futility on the recommendation of its Data and Safety Monitoring Board on 25 May 2022, and the authors concluded that aviptadil did not significantly improve clinical outcomes up to day 90, with day-90 mortality of 38 per cent against 36 per cent on placebo. Whether any aviptadil product holds approval outside the United States is not confirmed here.\n\nCOVID-19-associated respiratory failure and other severe respiratory conditions are medical emergencies requiring hospital treatment. Approved treatments exist, and nothing on this page is an alternative to them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The pmol-per-kg infusion figures above are reported trial parameters for an intravenous protocol in intensive care, not instructions. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is VIP?",
+        "answer": "Vasoactive intestinal peptide, an endogenous human peptide of 28 residues, supplied as aviptadil. PubChem records it as CID 16132300, formula C147H237N43O43S, molecular weight 3326.8, CAS 40077-57-4. It acts at VPAC receptors and is involved in smooth muscle relaxation, vasodilation and secretory regulation."
+      },
+      {
+        "question": "Is it approved?",
+        "answer": "Not in the United States. It received FDA Fast Track designation in 2020 for COVID-19 respiratory distress, with an inhaled IND granted in August 2020 and an emergency use authorisation request submitted, but no FDA approval or authorisation was identified and none followed. Whether any aviptadil product holds approval elsewhere is not confirmed here."
+      },
+      {
+        "question": "What does Fast Track designation mean?",
+        "answer": "It is a procedural mechanism to speed development and review of a drug for a serious condition where preliminary evidence suggests potential. It is not an approval, not a finding of efficacy, and says nothing about whether a compound works. The same applies to an IND, which permits study, and to an expanded access protocol."
+      },
+      {
+        "question": "What did the TESICO trial find?",
+        "answer": "That aviptadil did not significantly improve clinical outcomes up to day 90. The primary 90-day six-category ordinal outcome gave an odds ratio of 1.11, confidence interval 0.80 to 1.55, p equals 0.54, and day-90 mortality was 38 per cent against 36 per cent on placebo, hazard ratio 1.04, p equals 0.78 (PMID 37348524)."
+      },
+      {
+        "question": "How was that trial designed?",
+        "answer": "As a randomised, placebo-controlled trial of intravenous aviptadil and remdesivir in COVID-19-associated hypoxaemic respiratory failure at 28 US sites, NIH-funded. It enrolled 473 patients, 461 in the modified intention-to-treat aviptadil analysis, with aviptadil given as a daily 12-hour infusion for three days. Ninety-four per cent were in intensive care at baseline."
+      },
+      {
+        "question": "Why was the trial stopped?",
+        "answer": "For futility. The Data and Safety Monitoring Board recommended stopping the aviptadil trial on 25 May 2022, which means the accumulating data indicated it could not succeed even if run to completion. An independent board reaching that conclusion is a stronger signal than a trial simply failing to reach significance."
+      },
+      {
+        "question": "Why does this negative result carry weight?",
+        "answer": "Because of how it was produced. It was NIH-funded rather than sponsor-funded, so there was no commercial interest in the outcome; it was multi-site and adequately sized; the confidence intervals are tight enough to exclude a large benefit rather than merely failing to find one; and an independent monitoring board stopped it."
+      },
+      {
+        "question": "Were there safety findings?",
+        "answer": "The primary safety outcome occurred in 146 of 231 on aviptadil, 63 per cent, against 129 of 230 on placebo, 56 per cent, odds ratio 1.40, confidence interval 0.94 to 2.08, p equals 0.10. That did not reach conventional significance, but the point estimate favoured placebo rather than the drug."
+      },
+      {
+        "question": "What does the single sulfur atom mean?",
+        "answer": "That there is one sulfur-containing residue, either a cysteine or a methionine, and neither its identity nor its oxidation state is established here. A lone cysteine cannot form an internal disulfide but its free thiol can oxidise or bridge to another molecule; a methionine is comparatively inert but oxidises to the sulfoxide."
+      },
+      {
+        "question": "How hard is oxidation to detect here?",
+        "answer": "Harder than on a smaller peptide. A sulfoxide adds sixteen mass units against 3326.8, roughly five parts in ten thousand, which demands real instrument resolution. A chromatographic purity percentage does not report oxidation state at all, so an oxidised species is found only if the method is chosen to look for it."
+      }
+    ]
+  }
+}

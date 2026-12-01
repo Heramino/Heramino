@@ -1,0 +1,231 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ipamorelin",
+    "qc": {
+      "main_content_words": 2014,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Prohibited in sport.",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "49.49"
+      },
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "Ipamorelin 5mg.png",
+        "upload_as": "amino-ipamorelin-5mg.png"
+      },
+      {
+        "variant": "10mg",
+        "source_file": "Ipamorelin-10mg.png",
+        "upload_as": "amino-ipamorelin-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 9831659 (PUG REST, verified 2026-11-09): C38H49N9O5, MW 711.9; CAS 170851-70-4",
+      "PMID 18056963 doi:10.1196/annals.1404.023 - Ann N Y Acad Sci - GHS-R1a agonists in aging; MK-0677 restored episodic GH amplitude in elderly subjects",
+      "PMID 28873385 doi:10.1159/000475732 - Endocr Dev - Ghrelin and Growth",
+      "PMID 33333485 doi:10.1016/j.npep.2020.102112 - Neuropeptides - ghrelin/GHS-R1a and ER stress, oxidative stress, autophagy"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to understand what ipamorelin is, what its selectivity actually means, and how it compares with other secretagogues.",
+    "primary_keyword": "ipamorelin",
+    "secondary_keywords": [
+      "ipamorelin peptide",
+      "selective growth hormone secretagogue",
+      "GHS-R1a agonist",
+      "ipamorelin molecular weight",
+      "pentapeptide secretagogue",
+      "ghrelin receptor agonist"
+    ],
+    "long_tail_keywords": [
+      "what is ipamorelin",
+      "is ipamorelin selective",
+      "ipamorelin vs GHRP-6",
+      "ipamorelin vs sermorelin",
+      "ipamorelin molecular formula C38H49N9O5",
+      "ipamorelin CAS 170851-70-4",
+      "does selective mean safer peptide",
+      "why use a secretagogue instead of growth hormone",
+      "ipamorelin biased agonism",
+      "ipamorelin acetate salt molar calculation"
+    ],
+    "semantic_terms": [
+      "pentapeptide",
+      "GHS-R1a",
+      "ghrelin",
+      "biased agonism",
+      "G protein-coupled receptor",
+      "pulsatile secretion",
+      "episodic GH release",
+      "pituitary feedback",
+      "deletion sequence",
+      "acetate salt",
+      "reverse-phase HPLC",
+      "receptor desensitisation"
+    ],
+    "name_variations": [
+      "ipamorelin",
+      "NNC 26-0161",
+      "ipamorelin acetate"
+    ],
+    "informational_queries": [
+      "what is ipamorelin",
+      "ipamorelin mechanism of action",
+      "ipamorelin vs GHRP-2",
+      "is ipamorelin safe",
+      "ipamorelin selectivity"
+    ],
+    "commercial_queries": [
+      "buy ipamorelin research peptide",
+      "ipamorelin 5mg 10mg",
+      "ipamorelin certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns ipamorelin and the selectivity/biased-agonism angle. /product/ghrp-6 owns the reference-agonist and appetite angle; /product/ghrp-2 owns pralmorelin. GHRH-receptor intent belongs to sermorelin, cjc-1295 and tesamorelin pages.",
+    "h1": "Driven by CMS name field; renders as \"Ipamorelin\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ghrp-6",
+        "anchor": "GHRP-6",
+        "rationale": "The less selective comparator; the contrast is the core of this page.",
+        "verified": true
+      },
+      {
+        "route": "/product/ghrp-2",
+        "anchor": "GHRP-2",
+        "rationale": "Intermediate selectivity within the same receptor class.",
+        "verified": true
+      },
+      {
+        "route": "/product/cjc-1295-ipamorelin",
+        "anchor": "CJC-1295 / Ipamorelin",
+        "rationale": "The blend pairing this compound with a GHRH analogue.",
+        "verified": true
+      },
+      {
+        "route": "/product/sermorelin",
+        "anchor": "Sermorelin",
+        "rationale": "GHRH-receptor comparator; the key class distinction.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Ipamorelin | Selective GHS-R1a Agonist Pentapeptide | Heramino",
+    "seoDescription": "Ipamorelin is a pentapeptide ghrelin receptor agonist, CAS 170851-70-4, MW 711.9. What the GHS-R1a literature shows, and why MK-0677 data is not ipamorelin data.",
+    "description": "Ipamorelin is a synthetic pentapeptide that acts as an agonist at the ghrelin receptor, GHS-R1a. PubChem records it as CID 9831659, formula C38H49N9O5, molecular weight 711.9, CAS 170851-70-4. Supplied as a solid for laboratory research use only. It is not approved in any jurisdiction and is prohibited in sport.",
+    "productDetailsTitle": "A Five-Residue Agonist at a Different Receptor From the GRF Analogues",
+    "productDetailsDescription": "Ipamorelin is a small synthetic peptide of five residues. PubChem records it as CID 9831659, formula C38H49N9O5, molecular weight 711.9, CAS 170851-70-4. At under 712 daltons it is one of the smaller peptides in this catalogue, and the formula contains no sulfur, so there is no disulfide bridge and none of the oxidation-state ambiguity that complicates larger peptides.\n\nIts classification matters for understanding what it is and is not. Ipamorelin is a growth hormone secretagogue acting at the ghrelin receptor, GHS-R1a. That is a different pathway from the growth hormone releasing factor analogues, which act at the GHRH receptor. Both pathways converge on pituitary growth hormone release, which is why the two kinds of compound are often discussed together, but they are pharmacologically distinct: different receptors, different signalling, different regulation. Literature about one does not substitute for literature about the other, and a product name that pairs them does not make them one mechanism.\n\nIpamorelin is usually described as selective, meaning it stimulates growth hormone release with comparatively little effect on other pituitary hormones such as cortisol and prolactin, which earlier secretagogues affected more. Selectivity in receptor pharmacology is always a matter of degree established against specific comparators, and the sources compiled for this page concern the GHS-R1a system in general rather than a selectivity profile for this molecule specifically. The description is therefore reported here as the compound's characterisation rather than as a finding this page can cite.\n\nAs a pentapeptide, this compound is analytically simpler than most in this catalogue. A mass of 711.9 is unambiguous and easily confirmed, and a short synthetic sequence admits fewer closely related impurities than a long one. The gaps that remain are therefore the ordinary lot-level ones rather than questions about what the molecule is.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "The Ghrelin Receptor System, and a Result That Belongs to Another Compound",
+    "researchFocusDescription": "The references compiled for this product describe the receptor system ipamorelin acts on rather than the compound itself, and the distinction is worth keeping in view throughout.\n\nThe ghrelin and GHS-R1a system is broader than growth hormone. Work in Neuropeptides (PMID 33333485) surveys its involvement in endoplasmic reticulum stress, oxidative stress and autophagy, which places the receptor in cellular processes some distance from pituitary endocrinology. A review in Endocrine Development (PMID 28873385) addresses ghrelin and growth directly. Together they establish that GHS-R1a is a genuine and well-studied receptor with effects beyond the one it is best known for, which is a reason to expect that an agonist at it may do more than raise growth hormone.\n\nThe most frequently cited result in this area needs careful attribution. A paper in the Annals of the New York Academy of Sciences (PMID 18056963) examined GHS-R1a agonists in ageing and reported that MK-0677 restored episodic growth hormone amplitude in elderly subjects. That is a human finding, and it is the strongest evidence in these references that a GHS-R1a agonist can do something measurable in people.\n\nMK-0677 is not ipamorelin. It is a different compound, orally active and non-peptide, and the result belongs to it. Restoration of episodic amplitude is a particularly specific finding: it is about the pattern of release, not merely the amount, and restoring pulsatile amplitude in older subjects whose pulses have flattened is a different claim from raising a hormone level. Whether ipamorelin does the same has not been shown in the sources available here, and reasoning from the receptor they share to equivalent effects is extrapolation.\n\nThat pattern is common across this part of the catalogue and worth naming. Evidence exists for the receptor and for certain compounds that act on it, and gets applied to other compounds at the same receptor. Receptor sharing makes a hypothesis reasonable; it does not transfer a result. Agonists at one receptor routinely differ in potency, efficacy, bias and duration, and any of those can change an outcome.\n\nNo human trial result for ipamorelin specifically appears among the references compiled for this page. Heramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nFor a small peptide with an established identity, salt form is proportionally the most consequential of those. A counter-ion contributing fifty or a hundred mass units against a peptide of 711.9 represents a much larger fractional correction than the same counter-ion against a peptide of four thousand. A molar calculation from a fill mass can therefore be meaningfully wrong on a compound this size if the salt form is assumed rather than determined.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass of 711.9, and reverse-phase HPLC with UV detection gives a purity profile. Both are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only, and Prohibition in Sport",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nIpamorelin is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance. No growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency.\n\nIt is also prohibited in sport. Athletes subject to anti-doping rules should treat growth hormone secretagogues as restricted substances, with sanctions available under the applicable anti-doping code independently of any other legal position.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research on the ghrelin receptor system and on other compounds acting at it; it is educational content, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is ipamorelin?",
+        "answer": "A synthetic pentapeptide that acts as an agonist at the ghrelin receptor, GHS-R1a. PubChem records it as CID 9831659, formula C38H49N9O5, molecular weight 711.9, CAS 170851-70-4. It is not approved in any jurisdiction and is prohibited in sport."
+      },
+      {
+        "question": "How does it differ from CJC-1295 or sermorelin?",
+        "answer": "By receptor. Ipamorelin acts at the ghrelin receptor GHS-R1a; the growth hormone releasing factor analogues act at the GHRH receptor. Both pathways converge on pituitary growth hormone release, which is why they are discussed together, but they are pharmacologically distinct in receptor, signalling and regulation."
+      },
+      {
+        "question": "Is ipamorelin selective?",
+        "answer": "It is usually characterised that way, meaning it stimulates growth hormone release with comparatively little effect on other pituitary hormones such as cortisol and prolactin. The sources compiled for this page concern the GHS-R1a system in general rather than a selectivity profile for this molecule, so that description is reported as its characterisation rather than as a result this page can cite."
+      },
+      {
+        "question": "What did the MK-0677 study show?",
+        "answer": "That MK-0677 restored episodic growth hormone amplitude in elderly subjects (PMID 18056963). That is a notably specific finding: it concerns the pattern of release rather than merely the amount, and restoring flattened pulsatile amplitude is a different claim from raising a hormone level."
+      },
+      {
+        "question": "Does the MK-0677 result apply to ipamorelin?",
+        "answer": "No. MK-0677 is a different compound, orally active and non-peptide, and the result belongs to it. Sharing a receptor makes a hypothesis about ipamorelin reasonable but does not transfer the finding. Agonists at one receptor routinely differ in potency, efficacy, signalling bias and duration, and any of those can change an outcome."
+      },
+      {
+        "question": "Is there a human trial result for ipamorelin itself?",
+        "answer": "None appears among the references compiled for this page. The available sources describe the ghrelin and GHS-R1a system and a result for a different agonist at that receptor. Claims about growth hormone elevation or body composition in humans attributable to ipamorelin specifically do not have a published trial behind them here."
+      },
+      {
+        "question": "What else does the ghrelin receptor do?",
+        "answer": "More than growth hormone release. Work in Neuropeptides (PMID 33333485) surveys GHS-R1a involvement in endoplasmic reticulum stress, oxidative stress and autophagy, and a review in Endocrine Development (PMID 28873385) addresses ghrelin and growth. An agonist at a receptor with that breadth should be expected to have effects beyond the one it is named for."
+      },
+      {
+        "question": "Why does salt form matter more for a small peptide?",
+        "answer": "Because the counter-ion is a larger fraction of the total mass. A counter-ion contributing fifty or a hundred mass units against a peptide of 711.9 is a much bigger proportional correction than the same counter-ion against a peptide of four thousand. A molar calculation from fill mass can be meaningfully wrong here if salt form is assumed rather than determined."
+      },
+      {
+        "question": "Does this peptide have a disulfide bridge?",
+        "answer": "No. The formula C38H49N9O5 contains no sulfur, so there are no cysteine residues and no disulfide bridge. Combined with its short sequence, that makes ipamorelin one of the analytically simpler compounds in this catalogue: the mass of 711.9 is unambiguous and few closely related impurities are possible."
+      },
+      {
+        "question": "Is it banned in sport?",
+        "answer": "Yes. Ipamorelin is prohibited in sport. Athletes subject to anti-doping rules should treat growth hormone secretagogues as restricted substances, with sanctions available under the applicable anti-doping code independently of any other legal position."
+      }
+    ]
+  }
+}

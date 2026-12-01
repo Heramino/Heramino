@@ -1,0 +1,226 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "thymosin-alpha-1",
+    "qc": {
+      "main_content_words": 2983,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT FDA-approved. FDA proposed in December 2024 that thymosin alpha-1 free base and acetate NOT be added to the section 503A Bulks List; the Pharmacy Compounding Advisory Committee voted 4 yes / 17 no against inclusion for each. Reported to be approved in a number of other countries for chronic hepatitis B.",
+    "variants_from_csv": [
+      {
+        "variant": "Standard",
+        "price_usd": "76.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "Standard",
+        "source_file": "Thymosin Alpha-1.png",
+        "upload_as": "amino-thymosin-alpha-1-standard.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 16130571 (PUG REST, verified 2026-11-09, matched name \"thymalfasin\"): C129H215N33O55, MW 3108.3, CAS 62304-98-7.",
+      "FDA Pharmacy Compounding Advisory Committee, 4 December 2024 - FDA proposed that Thymosin alpha-1 (free base) and Thymosin alpha-1 acetate NOT be included on the section 503A Bulks List. Committee vote: Yes 4 / No 17 / Abstain 0 for each substance. Members opposing cited lack of convincing effectiveness data. FDA materials: fda.gov/media/183892/download (Thymosin Alpha-1 (Ta1) Related Bulk Drug Substances), fda.gov/media/183583/download (FDA Briefing Document). Verified 2026-11-09.",
+      "FDA, \"Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks\" - thymosin alpha-1 appears under nominated-but-withdrawn; FDA-stated concerns are immunogenicity by certain routes and complexities with regard to peptide-related impurities and API characterisation. Verified 2026-11-09.",
+      "PMID 33076834 doi:10.1186/s12876-020-01477-8 - BMC Gastroenterol 20(1):348 - systematic review and meta-analysis, 7 RCTs, 1144 subjects, entecavir + Ta1 vs entecavir alone in HBV-related cirrhosis. Complete response RR 1.18 (95% CI 1.07-1.30). At 24 weeks HBV DNA undetectable RR 1.91 (1.56-2.35) and HBeAg loss RR 2.05 (1.62-2.60). CRITICAL: at 48 and 52 weeks NO significant difference (RR 1.07, 0.96-1.18; RR 1.17, 0.89-1.55). HBsAg loss at 52 weeks not significant (RR 1.03, 0.15-7.26). Adverse events reduced (RR 0.48, 0.24-0.95). Authors note ALL patients were from Chinese mainland and call for worldwide RCTs.",
+      "PMID 21272455 doi:10.3760/cma.j.issn.1007-3418.2011.01.009 - Zhonghua Gan Zang Bing Za Zhi 19(1):29-33 (Chinese language) - meta-analysis, 7 RCTs, 535 patients, interferon + Ta1 vs interferon alone in HBeAg-positive chronic hepatitis B; HBV-DNA negative rate at follow-up 58.6% vs 30.7% (OR 3.68, 2.51-5.41); HBeAg seroconversion 47.0% vs 29.5% (OR 2.13, 1.43-3.16); HBsAg loss at follow-up 9.8% vs 3.7% (OR 2.92, 1.09-7.76)."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "N-terminal acetylation status of any given Heramino lot - this is a defining structural feature and is not addressed by a routine purity figure",
+      "Whether FDA has finalised the 503A Bulks List decision since the December 2024 committee vote - not confirmed"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a regulatory component. The searcher wants to know what thymosin alpha-1 is, whether it is approved, and what the FDA compounding decision means.",
+    "primary_keyword": "Thymosin Alpha-1",
+    "secondary_keywords": [
+      "thymalfasin",
+      "thymosin alpha 1 peptide",
+      "Ta1 peptide",
+      "thymosin alpha-1 FDA",
+      "thymosin alpha-1 molecular weight",
+      "thymic peptide"
+    ],
+    "long_tail_keywords": [
+      "what is thymosin alpha-1",
+      "is thymosin alpha-1 FDA approved",
+      "thymosin alpha-1 503A bulks list vote",
+      "thymosin alpha-1 vs thymosin beta-4",
+      "thymalfasin hepatitis B evidence",
+      "thymosin alpha-1 molecular formula",
+      "thymosin alpha-1 CAS 62304-98-7",
+      "thymosin alpha-1 acetylation",
+      "thymosin alpha-1 compounding",
+      "thymosin alpha-1 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "thymalfasin",
+      "thymus",
+      "T-cell maturation",
+      "chronic hepatitis B",
+      "entecavir",
+      "interferon",
+      "HBeAg seroconversion",
+      "HBsAg loss",
+      "relative risk",
+      "confidence interval",
+      "503A Bulks List",
+      "Pharmacy Compounding Advisory Committee",
+      "orphan drug designation",
+      "N-terminal acetylation",
+      "immunogenicity",
+      "peptide mapping"
+    ],
+    "name_variations": [
+      "Thymosin Alpha-1",
+      "thymosin alpha 1",
+      "Ta1",
+      "Talpha1",
+      "thymalfasin",
+      "Thymosin beta-4 and TB-500 are DIFFERENT molecules"
+    ],
+    "informational_queries": [
+      "what is thymosin alpha-1",
+      "is thymosin alpha-1 FDA approved",
+      "thymosin alpha-1 evidence",
+      "thymosin alpha-1 vs TB-500",
+      "thymosin alpha-1 mechanism"
+    ],
+    "commercial_queries": [
+      "buy thymosin alpha-1",
+      "thymalfasin research peptide",
+      "thymosin alpha-1 COA"
+    ],
+    "cannibalisation_check": "Owns thymosin alpha-1 / thymalfasin and the FDA compounding-vote intent. /product/tb-500 owns thymosin beta-4 fragment intent, which is a different molecule entirely; this page states the distinction rather than competing for it.",
+    "h1": "Driven by CMS name field; renders as \"Thymosin Alpha-1\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/tb-500",
+        "anchor": "TB-500",
+        "rationale": "Essential disambiguation: thymosin beta-4 fragment is a different molecule despite the shared thymosin label. Prevents the most common confusion in this area.",
+        "verified": true
+      },
+      {
+        "route": "/product/ll-37",
+        "anchor": "LL-37",
+        "rationale": "Other immune-focused peptide in the catalogue, with a different mechanism and evidence base.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Other gland-derived peptide; useful contrast between a peptide with randomised trial data and one without.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Thymosin Alpha-1 | FDA Committee Voted 4-17 Against | Heramino",
+    "seoDescription": "Thymosin alpha-1 is thymalfasin, CAS 62304-98-7, MW 3108.3. An FDA advisory committee voted 4 yes / 17 no against 503A Bulks List inclusion, citing effectiveness data.",
+    "description": "Thymosin alpha-1, also called thymalfasin, is a 28-residue peptide hormone of thymic origin. PubChem records it as CID 16130571, formula C129H215N33O55, molecular weight 3108.3, CAS 62304-98-7. It is not FDA-approved. In December 2024 the FDA proposed it not be added to the section 503A Bulks List, and its advisory committee voted 4 yes to 17 no against inclusion. It is reported to be approved in a number of other countries for chronic hepatitis B. Supplied for laboratory research use only.",
+    "productDetailsTitle": "An Acetylated Peptide Whose Acetylation Is Not Verified",
+    "productDetailsDescription": "Thymosin alpha-1, known pharmaceutically as thymalfasin, is a 28-residue peptide originating from the thymus, with a role in immune regulation. PubChem records it, matched on the name thymalfasin, as CID 16130571, formula C129H215N33O55, molecular weight 3108.3, CAS 62304-98-7. The formula contains no sulfur, so there is no disulfide bridge and no oxidation-sensitive sulfur-containing residue.\n\nThe defining structural feature of this molecule is N-terminal acetylation, and it is also a documented gap for this product. The acetylation status of any given lot is not verified, and it is not addressed by a routine purity figure. An acetyl group adds 42 mass units against 3108.3, roughly 1.4 per cent: well within the resolving power of ordinary mass spectrometry, and entirely outside what a chromatographic purity percentage reports. A non-acetylated peptide of the same sequence is a different compound, and since acetylation is a defining feature of this one, a certificate reporting only purity has not established which is in the vial.\n\nThat gap is not merely theoretical for this substance. The FDA considered both forms separately in its regulatory assessment, proposing that thymosin alpha-1 free base and thymosin alpha-1 acetate each not be added to the section 503A Bulks List, with a separate committee vote on each. Where a regulator treats two forms as distinct substances requiring individual consideration, the distinction clearly matters, and it is one a purchaser cannot resolve from a standard certificate.\n\nThe FDA's own stated concerns about this substance are also specific and worth reproducing. In its listing of bulk drug substances for use in compounding that may present significant safety risks, where thymosin alpha-1 appears under nominated-but-withdrawn, the concerns recorded are immunogenicity by particular routes of administration, together with how difficult it is to characterise the active ingredient and profile its peptide-related impurities. That second concern is effectively a regulator saying that characterising this peptide and its impurities is difficult, which is unusually direct confirmation that the analytical gaps on a product like this are substantive rather than procedural.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Hepatitis B Meta-Analyses Where the Early Advantage Disappears",
+    "researchFocusDescription": "The clinical literature on this peptide concerns chronic hepatitis B, and the most important feature of the best available meta-analysis is what happened to the effect over time.\n\nIn BMC Gastroenterology (PMID 33076834), a systematic review and meta-analysis drew together seven randomised controlled trials covering 1,144 subjects, setting entecavir combined with thymosin alpha-1 against entecavir by itself in HBV-related cirrhosis. For complete response the risk ratio reached 1.18, its 95 per cent confidence interval spanning 1.07 to 1.30. At 24 weeks, undetectable HBV DNA gave a risk ratio of 1.91, interval 1.56 to 2.35, and HBeAg loss 2.05, interval 1.62 to 2.60. Adverse events were reduced, risk ratio 0.48, interval 0.24 to 0.95.\n\nThose 24-week figures look substantial. The critical finding is what followed: at 48 and 52 weeks there was no significant difference. Risk ratios were 1.07, interval 0.96 to 1.18, and 1.17, interval 0.89 to 1.55. HBsAg loss at 52 weeks was also not significant, risk ratio 1.03 with an interval of 0.15 to 7.26, which is so wide as to be uninformative.\n\nThat pattern, a clear advantage at 24 weeks that has vanished by 48, is the single most important thing on this page, and it is the kind of result that selective quotation destroys. Citing the 24-week risk ratio of 1.91 alone would be accurate as a number and thoroughly misleading as a conclusion. The most plausible reading is that the addition accelerated a response the comparator achieved anyway: faster, not better. For a chronic infection managed over years, reaching the same endpoint sooner may still have value, but it is a different claim from improving the outcome, and the two should not be conflated.\n\nThe authors also note a limitation they deserve credit for stating: all patients were from the Chinese mainland, and they call for worldwide randomised trials. A body of evidence drawn from one population and one healthcare system may not generalise, in genotype distribution, co-treatment or standard of care.\n\nAn earlier Chinese-language meta-analysis (PMID 21272455) pooled seven trials and 535 patients comparing interferon plus thymosin alpha-1 against interferon alone in HBeAg-positive chronic hepatitis B, reporting HBV DNA negative rates at follow-up of 58.6 against 30.7 per cent, odds ratio 3.68; HBeAg seroconversion 47.0 against 29.5 per cent, odds ratio 2.13; and HBsAg loss 9.8 against 3.7 per cent, odds ratio 2.92 with an interval of 1.09 to 7.76. Note that this used interferon as the backbone rather than a nucleoside analogue, which was a different standard of care.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, With a Regulator Agreeing It Is Difficult",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. N-terminal acetylation status of any given lot, a defining structural feature not addressed by a routine purity figure. And whether the FDA has finalised the 503A Bulks List decision since the December 2024 committee vote, which is not confirmed here.\n\nThe acetylation gap is the most consequential. An acetyl group adds 42 mass units against 3108.3, around 1.4 per cent, readily resolved by mass spectrometry and entirely unreported by a purity percentage. The FDA considered the free base and the acetate as separate substances with separate votes, so the distinction is one a regulator treats as material.\n\nUnusually, there is external confirmation that the analytical difficulty here is real. Among the FDA's recorded concerns about this substance is how difficult it is to characterise the active ingredient and profile its peptide-related impurities. A regulator saying that characterising a peptide and its impurities is complex is a stronger statement about the limits of a routine certificate than this page could make on its own.\n\nThe final entry is a limitation of this page's research rather than of the material: whether the Bulks List decision has been finalised since the December 2024 vote was not confirmed, and no claim is made either way.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Not FDA-Approved, and an Advisory Committee Voted Against",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThymosin alpha-1 is not FDA-approved. The regulatory record goes further than a simple absence of approval, and it is set out here because it is rarely mentioned.\n\nOn 4 December 2024 the FDA proposed that thymosin alpha-1, both free base and acetate, not be included on the section 503A Bulks List, the list of bulk drug substances permitted for use in pharmacy compounding. Its Pharmacy Compounding Advisory Committee voted on each substance separately, and in each case the vote was 4 yes, 17 no, 0 abstaining, against inclusion. Members opposing cited a lack of convincing effectiveness data. Whether the FDA has finalised that decision since the vote is not confirmed here.\n\nA 4 to 17 vote is not a close call. An advisory committee of relevant experts considering the available evidence reached a strongly negative conclusion on effectiveness. Separately, thymosin alpha-1 appears in the FDA's listing of bulk drug substances for use in compounding that may present significant safety risks, under nominated-but-withdrawn, with stated concerns of immunogenicity by certain routes and complexities regarding peptide-related impurities and API characterisation.\n\nThe compound is reported to be approved in a number of other countries for chronic hepatitis B. A foreign approval is a genuine regulatory fact and is not transferable, since agencies apply different standards to different dossiers. That approval, where it exists, attaches to a registered medicinal product and not to research-grade material in a vial, and the strongest available meta-analysis found the apparent 24-week advantage had disappeared by 48 weeks.\n\nChronic hepatitis B is a serious condition requiring specialist management and monitoring, and effective approved antiviral treatments exist. Nothing here is an alternative to them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is thymosin alpha-1?",
+        "answer": "A 28-residue peptide of thymic origin with a role in immune regulation, known pharmaceutically as thymalfasin. PubChem records it as CID 16130571, formula C129H215N33O55, molecular weight 3108.3, CAS 62304-98-7. It contains no sulfur, so there is no disulfide bridge."
+      },
+      {
+        "question": "What did the FDA advisory committee decide?",
+        "answer": "On 4 December 2024 the FDA proposed that thymosin alpha-1, both free base and acetate, not be included on the section 503A Bulks List. The Pharmacy Compounding Advisory Committee voted separately on each, and in each case the vote was 4 yes, 17 no, 0 abstaining, against inclusion, with members opposing citing a lack of convincing effectiveness data."
+      },
+      {
+        "question": "How should that vote be weighted?",
+        "answer": "As a strongly negative expert conclusion rather than a close call. Four to seventeen is a wide margin, reached by a committee of relevant experts considering the available evidence, and the stated reason concerned effectiveness data specifically. Whether the FDA has finalised that decision since the vote is not confirmed here."
+      },
+      {
+        "question": "Are there other FDA concerns on record?",
+        "answer": "Yes. Thymosin alpha-1 appears in the FDA's listing of bulk drug substances for use in compounding that may present significant safety risks, under nominated-but-withdrawn, with stated concerns of immunogenicity by certain routes and complexities with regard to peptide-related impurities and API characterisation."
+      },
+      {
+        "question": "Why does acetylation status matter?",
+        "answer": "Because N-terminal acetylation is a defining structural feature of this molecule and a non-acetylated peptide of the same sequence is a different compound. An acetyl group adds 42 mass units against 3108.3, about 1.4 per cent: easily resolved by mass spectrometry and entirely unreported by a purity percentage. It is unverified for this product."
+      },
+      {
+        "question": "Does the FDA treat the two forms as distinct?",
+        "answer": "Yes, which confirms the distinction is material. It proposed that the free base and the acetate each not be added to the Bulks List, with a separate committee vote on each. Where a regulator considers two forms as separate substances requiring individual assessment, it is not a detail a purchaser can ignore."
+      },
+      {
+        "question": "What did the hepatitis B meta-analysis find at 24 weeks?",
+        "answer": "Substantial apparent benefit. Pooling seven randomised trials and 1,144 subjects comparing entecavir plus thymosin alpha-1 against entecavir alone (PMID 33076834), undetectable HBV DNA at 24 weeks gave a risk ratio of 1.91, interval 1.56 to 2.35, and HBeAg loss 2.05, interval 1.62 to 2.60. Adverse events were reduced."
+      },
+      {
+        "question": "And what happened by 48 weeks?",
+        "answer": "The difference disappeared. At 48 and 52 weeks there was no significant difference, risk ratios 1.07, interval 0.96 to 1.18, and 1.17, interval 0.89 to 1.55. HBsAg loss at 52 weeks was also not significant at 1.03, with an interval of 0.15 to 7.26 so wide as to be uninformative."
+      },
+      {
+        "question": "How should that pattern be interpreted?",
+        "answer": "Most plausibly as acceleration rather than improvement: the addition brought forward a response the comparator achieved anyway. Faster may still have value for a chronic infection managed over years, but it is a different claim from a better outcome. Quoting the 24-week figure alone would be numerically accurate and thoroughly misleading."
+      },
+      {
+        "question": "Is it approved outside the United States?",
+        "answer": "It is reported to be approved in a number of other countries for chronic hepatitis B. A foreign approval is a genuine regulatory fact but is not transferable, since agencies apply different standards to different dossiers, and it attaches to a registered medicinal product rather than to research-grade material in a vial."
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "epitalon",
+    "qc": {
+      "main_content_words": 2732,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "49.49"
+      },
+      {
+        "variant": "50mg",
+        "price_usd": "87.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Epitalon 10mg.png",
+        "upload_as": "amino-epitalon-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "50mg",
+        "source_file": "Epitalon 50mg.png",
+        "upload_as": "amino-epitalon-50mg.png"
+      }
+    ],
+    "evidence_concentration_flag": "The large majority of primary research on this tetrapeptide originates from a single institution, the St Petersburg Institute of Bioregulation and Gerontology, and substantially from one investigator group (Khavinson and colleagues). This is a material independent-replication concern and the page states it plainly.",
+    "references": [
+      "PubChem CID 219042 (PUG REST, verified 2026-11-09): C14H22N4O9, MW 390.35, CAS 307297-39-8.",
+      "PMID 40141333 doi:10.3390/ijms26062691 - Int J Mol Sci 26(6):2691 (2025) - review, Medical University of Warsaw; 25 years of study; lists antioxidant, neuroprotective and antimutagenic effects, influence on melatonin synthesis, IL-2 mRNA levels, murine thymocyte mitogenic activity, and enhanced AChE, BuChE and telomerase activity; states explicitly that it REMAINS UNCERTAIN whether these are the sole mechanisms, and that physico-chemical and structural investigation of this peptide REMAINS QUITE LIMITED.",
+      "PMID 35413689 doi:10.18632/aging.204007 - Aging (Albany NY) 14(7):3191-3202 - INDEPENDENT of the Khavinson group (Shanxi Medical University / Chinese Academy of Sciences); 0.1 mM in culture medium; reduced intracellular ROS, decreased spindle defects and abnormal cortical granule distribution at 12h and 24h, increased mitochondrial membrane potential and mtDNA copy number, decreased apoptosis by 24h in post-ovulatory aging mouse oocytes.",
+      "PMID 29124531 doi:10.1007/s10517-017-3922-8 - Bull Exp Biol Med 164(1):41-43 - Khavinson group; AEDG detected among the tetrapeptides of the epiphysis polypeptide complex by selective reaction monitoring; complex composition by MS/HPLC reported as free amino acids 3.26%, dipeptides 23.19%, tripeptides 50.72%, tetrapeptides 22.10%, pentapeptides 0.72%.",
+      "PMID 30791821 doi:10.1177/2058738419828613 - Int J Immunopathol Pharmacol 33:2058738419828613 - hPDLSC neuronal differentiation; IMPORTANT NUANCE: increased GAP43 and Nestin expression was attributed to the compound of all peptides and to KED alone, NOT to AEDG alone. Co-authored with the Khavinson group.",
+      "PMID 33342107 - Adv Gerontol 33(4):741-747 (2020), Russian language, NO DOI - AEDG increased MitoTracker Red mitochondrial staining area 1.5-fold and decreased ribosomal protein L7A expression by 22% in senescing human pineal gland cell cultures. Khavinson institute."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Crystal structure and solid-state characterisation - the 2025 review states structural investigation of this peptide remains quite limited",
+      "Any controlled human trial outcome - none identified in the indexed literature"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what Epitalon is, whether the telomerase and anti-ageing claims are supported, and what the evidence actually shows.",
+    "primary_keyword": "Epitalon",
+    "secondary_keywords": [
+      "Epithalon",
+      "AEDG peptide",
+      "Ala-Glu-Asp-Gly",
+      "Epitalon molecular weight",
+      "pineal tetrapeptide",
+      "Epitalon telomerase"
+    ],
+    "long_tail_keywords": [
+      "what is Epitalon",
+      "does Epitalon lengthen telomeres",
+      "Epitalon vs Epithalamin",
+      "Epitalon molecular formula C14H22N4O9",
+      "Epitalon CAS 307297-39-8",
+      "is Epitalon FDA approved",
+      "Epitalon human studies",
+      "Epitalon AEDG mechanism",
+      "Epitalon 50mg",
+      "Epitalon certificate of analysis"
+    ],
+    "semantic_terms": [
+      "pineal gland",
+      "Epithalamin",
+      "telomerase",
+      "melatonin synthesis",
+      "geroprotective",
+      "antioxidant",
+      "reactive oxygen species",
+      "mitochondrial membrane potential",
+      "mtDNA copy number",
+      "interleukin-2",
+      "isoaspartate",
+      "counter-ion",
+      "sequence isomer"
+    ],
+    "name_variations": [
+      "Epitalon",
+      "Epithalon",
+      "Epithalone",
+      "AEDG",
+      "Ala-Glu-Asp-Gly",
+      "alanyl-glutamyl-aspartyl-glycine",
+      "Epithalamin (parent extract, distinct substance)"
+    ],
+    "informational_queries": [
+      "what is Epitalon",
+      "Epitalon telomerase",
+      "does Epitalon work",
+      "Epitalon anti-aging evidence",
+      "Epitalon mechanism"
+    ],
+    "commercial_queries": [
+      "buy Epitalon",
+      "Epitalon 10mg",
+      "Epitalon 50mg",
+      "Epitalon COA"
+    ],
+    "cannibalisation_check": "Owns Epitalon and the AEDG / pineal tetrapeptide intent. /product/nad owns the NAD+ and cellular-metabolism longevity intent; /product/thymosin-alpha-1 owns thymic peptide intent. This page does not restate those.",
+    "h1": "Driven by CMS name field; renders as \"Epitalon\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/nad",
+        "anchor": "NAD+",
+        "rationale": "Adjacent cellular-ageing and mitochondrial research intent, with a substantially different and better-characterised evidence base.",
+        "verified": true
+      },
+      {
+        "route": "/product/thymosin-alpha-1",
+        "anchor": "Thymosin Alpha-1",
+        "rationale": "Other gland-derived peptide in the catalogue; useful contrast between an approved-elsewhere peptide and an unapproved one.",
+        "verified": true
+      },
+      {
+        "route": "/product/ghk-cu",
+        "anchor": "GHK-Cu",
+        "rationale": "Another short peptide where promotional gene-expression claims outrun the evidence; parallel caution applies.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Epitalon (AEDG) | Ala-Glu-Asp-Gly Tetrapeptide | Heramino",
+    "seoDescription": "Epitalon is the tetrapeptide Ala-Glu-Asp-Gly, CAS 307297-39-8. Verified identity, what the published work shows, and why the evidence base needs careful reading.",
+    "description": "Epitalon is the synthetic tetrapeptide alanyl-glutamyl-aspartyl-glycine, abbreviated AEDG. PubChem records it as CID 219042, formula C14H22N4O9, molecular weight 390.35, CAS 307297-39-8. It is associated with research on the pineal gland and cellular ageing. Supplied as a solid for laboratory research use only. No controlled human trial outcome is identified among the references compiled for this page.",
+    "productDetailsTitle": "A Four-Residue Peptide and a Literature Dominated by One Group",
+    "productDetailsDescription": "Epitalon is a short synthetic peptide of four residues: alanine, glutamic acid, aspartic acid, glycine, giving the abbreviation AEDG. PubChem records it as CID 219042, formula C14H22N4O9, molecular weight 390.35, CAS 307297-39-8. Two of its four residues carry acidic side chains, making it strongly anionic at physiological pH, a property that bears on solubility and on how it behaves in buffer.\n\nIts origin is unusual and relevant to how the literature reads. The peptide emerged from Russian work on pineal gland extracts, and a 2017 paper in the Bulletin of Experimental Biology and Medicine (PMID 29124531) reports AEDG being detected among the tetrapeptides of an epiphysis polypeptide complex by selective reaction monitoring. That is a finding about the composition of a biological extract, and it is the basis for describing AEDG as a naturally occurring sequence rather than a purely designed one. It is worth noting that the same research group originated both the extract work and much of the subsequent peptide research.\n\nStructural characterisation of the molecule is less complete than its circulation might suggest. A 2025 review in the International Journal of Molecular Sciences (PMID 40141333), from the Medical University of Warsaw, surveys roughly twenty-five years of study and notes that structural investigation of this peptide remains quite limited. For a compound this widely discussed, the absence of thorough solid-state characterisation is a genuine gap, and it is recorded against this product.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10 mg and 50 mg quantities. That figure is a fill mass. Short acidic peptides are commonly isolated as salts and the counter-ion contributes mass, so the relationship between what the balance reads and the molar quantity of AEDG depends on a salt form that is not characterised here. The solid is hygroscopic; let a sealed vial reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Provenance, Independent Replication and the Telomerase Question",
+    "researchFocusDescription": "The AEDG literature has a structural feature a reader should know about before weighing any individual result: a large share of it originates from a single research group, and independent replication is comparatively sparse. That is not an accusation of error. It is a reason to weight independent work heavily when it appears.\n\nOne such independent study is available among the references here. Published in Aging (PMID 35413689) by investigators at Shanxi Medical University and the Chinese Academy of Sciences, and explicitly not from the originating group, it reports that AEDG at 0.1 mM in culture medium reduced intracellular reactive oxygen species. That is a cell-culture result at a defined concentration from an unaffiliated laboratory, which makes it among the more useful data points available on this compound.\n\nThe 2025 Warsaw review (PMID 40141333) catalogues the range of effects attributed to AEDG across twenty-five years, including antioxidant, neuroprotective and antimutagenic activity and influence on melatonin synthesis. A review of this kind maps what has been claimed and by whom; it is a guide to the literature rather than independent confirmation of each entry in it.\n\nOne frequently cited result deserves a specific caution. A study of neuronal differentiation in human periodontal ligament stem cells (PMID 30791821) reported increased GAP43 and Nestin expression, and that result is often attributed to AEDG alone. The paper attributes it to a compound of several peptides rather than to AEDG in isolation. Anyone citing it for AEDG specifically is overstating what was shown. A further Russian-language study in Advances in Gerontology (PMID 33342107, no DOI) reports a 1.5-fold increase in MitoTracker Red mitochondrial staining area and a 22 per cent decrease in ribosomal protein L7A expression in senescing human pineal cells.\n\nOn telomerase: claims that Epitalon extends telomeres or activates telomerase circulate widely. No controlled human trial outcome supporting such a claim is identified among the references compiled for this page, and this page does not make one. Cell-culture observations about oxidative stress or mitochondrial staining are not telomere-length findings, and the two should not be merged.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "What Is and Is Not Documented for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it is published on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a number means no result is being claimed.\n\nSix properties are unverified for this product. Salt form and counter-ion content are not established, which matters for a peptide with two acidic side chains, since the counter-ion contributes materially to the mass weighed. Peptide content against fill mass is not established. No product-specific stability, shelf-life or reconstituted-stability study has been performed. Crystal structure and solid-state characterisation remain limited, a gap the 2025 review itself identifies. And no controlled human trial outcome has been identified in the indexed literature.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. For work where identity is load-bearing, mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile against the main peak. Those are methods a researcher might apply, not methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nEpitalon is not approved as a medicine in any jurisdiction, for any indication. There is no regulator-reviewed labelling for it, no approved indication, and no post-marketing surveillance. Material described as Epitalon is supplied outside any medicinal regulatory framework, and claims about longevity, telomeres or ageing that circulate in connection with it have not been evaluated by any regulator.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is Epitalon?",
+        "answer": "A synthetic tetrapeptide with the sequence alanine-glutamic acid-aspartic acid-glycine, abbreviated AEDG. PubChem records it as CID 219042, formula C14H22N4O9, molecular weight 390.35, CAS 307297-39-8. It is associated with research on the pineal gland and on cellular ageing, and it is not an approved medicine anywhere."
+      },
+      {
+        "question": "Where did the sequence come from?",
+        "answer": "It emerged from Russian research on pineal gland extracts. A 2017 paper in the Bulletin of Experimental Biology and Medicine (PMID 29124531) reports AEDG being detected among the tetrapeptides of an epiphysis polypeptide complex using selective reaction monitoring, which is the basis for describing the sequence as naturally occurring rather than purely designed."
+      },
+      {
+        "question": "Does Epitalon lengthen telomeres?",
+        "answer": "No controlled human trial outcome supporting that claim is identified among the references compiled for this page, and this page makes no such claim. The telomerase and telomere-length assertions that circulate about this compound are not established by the cell-culture work available here, and observations about oxidative stress or mitochondrial staining are not telomere measurements."
+      },
+      {
+        "question": "Is any of the research independent of the originating group?",
+        "answer": "Yes, and it is worth weighting accordingly. A study in Aging (PMID 35413689) from Shanxi Medical University and the Chinese Academy of Sciences, explicitly unaffiliated with the originating group, reported reduced intracellular reactive oxygen species with AEDG at 0.1 mM in culture medium. Independent replication is comparatively sparse for this compound, which makes that result notable."
+      },
+      {
+        "question": "What does the 2025 review conclude?",
+        "answer": "The review in the International Journal of Molecular Sciences (PMID 40141333), from the Medical University of Warsaw, surveys around twenty-five years of work and catalogues antioxidant, neuroprotective and antimutagenic effects and influence on melatonin synthesis. It also notes that structural investigation of the peptide remains quite limited. A review maps claims; it does not independently confirm each one."
+      },
+      {
+        "question": "Is the stem cell differentiation result about AEDG alone?",
+        "answer": "No, and this is a common misreading. The study of neuronal differentiation in human periodontal ligament stem cells (PMID 30791821) reported increased GAP43 and Nestin expression but attributed the effect to a compound of several peptides rather than to AEDG in isolation. Citing it as an AEDG-specific finding overstates what the paper shows."
+      },
+      {
+        "question": "Why does solubility behaviour matter for this peptide?",
+        "answer": "Two of the four residues, glutamic acid and aspartic acid, carry acidic side chains, so the peptide is strongly anionic at physiological pH. That affects solubility, buffer choice and how the material behaves in solution, and it is one reason the counter-ion in any given lot is worth knowing before a molar quantity is calculated."
+      },
+      {
+        "question": "What is unverified about this specific material?",
+        "answer": "Salt form and counter-ion content, peptide content against fill mass, and product-specific stability are all unverified, and no lot certificate is supplied with this listing, so no purity figure is stated. Beyond the product itself, the published record lacks thorough solid-state characterisation and any controlled human trial outcome."
+      },
+      {
+        "question": "How should I confirm identity in the laboratory?",
+        "answer": "Mass spectrometry is the direct route: at a molecular weight of 390.35 the expected mass is unambiguous and confirms the species present. Reverse-phase HPLC with UV detection gives a purity profile against the main peak. Neither method has been applied to this lot by Heramino; they are what a researcher would run to establish identity independently."
+      },
+      {
+        "question": "Is Epitalon approved anywhere?",
+        "answer": "No. It is not approved by any regulatory authority, for any indication, in any jurisdiction. There is no approved labelling, no established dosing and no post-marketing surveillance, and material supplied under this name sits entirely outside any medicinal regulatory framework. It is supplied here for laboratory research use only and is not for human or veterinary use."
+      }
+    ]
+  }
+}

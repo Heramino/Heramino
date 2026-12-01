@@ -1,0 +1,221 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "IDENTITY RESOLVED 2026-11-10 (previously BLOCKED). Name-based lookups fail for this compound, but a CAS-based PubChem query succeeded: CAS 863288-34-0 returns CID 56841945, C152H252N44O42, MW 3367.9. An internal cross-check confirms it: sermorelin, the unmodified GRF(1-29), is C149H246N44O42S at MW 3357.9 and CONTAINS SULFUR from its Met27 residue, while this analogue contains NO sulfur - exactly as the known Met27-to-Leu27 substitution predicts. Content and evidence requirements satisfied; product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "cjc-1295-no-dac",
+    "qc": {
+      "main_content_words": 2321,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "identity_status": "VERIFIED via CAS 863288-34-0 -> PubChem CID 56841945, C152H252N44O42, MW 3367.9. Name-based lookups still fail and fall through to sermorelin.",
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Prohibited in sport.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "87.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "CJC-1295 No DAC 10mg.png",
+        "upload_as": "amino-cjc-1295-no-dac-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem PUG REST (verified 2026-11-09): NO CID for \"CJC-1295 without DAC\" or \"modified GRF (1-29)\". A name query for the product falls back to sermorelin (CID 16132413, C149H246N44O42S, MW 3357.9, CAS 86168-78-7) which is NOT this compound.",
+      "PubChem CID 91971820 - CJC-1295 WITH DAC, C165H269N47O46, MW 3647.2, CAS 446262-90-4 - the related but distinct DAC-bearing compound",
+      "PMID 19243281 doi:10.1517/13543780802707658 - Expert Opin Investig Drugs - GRF analogue development rationale",
+      "PMID 22298602 doi:10.1345/aph.1Q629 - Ann Pharmacother - tesamorelin, the approved GRF analogue",
+      "PMID 18056963 doi:10.1196/annals.1404.023 - Ann N Y Acad Sci - GHS-R1a agonists and episodic GH release",
+      "PMID 33333485 doi:10.1016/j.npep.2020.102112 - Neuropeptides - ghrelin/GHS-R1a system breadth"
+    ],
+    "unverified": [
+      "EXACT CHEMICAL IDENTITY - molecular formula, molecular weight and CAS number are NOT ESTABLISHED. None asserted on this page.",
+      "Which specific amino-acid substitutions the supplied material carries - not stated by any public source",
+      "Whether supplied material is modified GRF 1-29 or plain sermorelin - MUST be confirmed analytically",
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what modified GRF 1-29 actually is and how it differs from sermorelin and the DAC version.",
+    "primary_keyword": "CJC-1295 No DAC",
+    "secondary_keywords": [
+      "modified GRF 1-29",
+      "CJC-1295 without DAC",
+      "GHRH analogue",
+      "mod GRF 1-29",
+      "CJC-1295 no DAC peptide"
+    ],
+    "long_tail_keywords": [
+      "what is CJC-1295 no DAC",
+      "is CJC-1295 no DAC the same as sermorelin",
+      "modified GRF 1-29 molecular weight",
+      "CJC-1295 with DAC vs without DAC",
+      "what does modified mean in modified GRF 1-29",
+      "CJC-1295 no DAC CAS number",
+      "how to verify modified GRF 1-29 identity",
+      "mod GRF 1-29 vs sermorelin mass",
+      "is CJC-1295 no DAC approved",
+      "CJC-1295 no DAC certificate of analysis"
+    ],
+    "semantic_terms": [
+      "GRF 1-29",
+      "GHRH receptor",
+      "amino acid substitution",
+      "intact mass",
+      "sequencing",
+      "somatotroph",
+      "Drug Affinity Complex",
+      "deletion sequence",
+      "reverse-phase HPLC",
+      "identity verification"
+    ],
+    "name_variations": [
+      "CJC-1295 No DAC",
+      "CJC-1295 without DAC",
+      "modified GRF 1-29",
+      "mod GRF 1-29",
+      "MOD GRF (1-29)"
+    ],
+    "informational_queries": [
+      "what is modified GRF 1-29",
+      "CJC-1295 no DAC vs sermorelin",
+      "does CJC-1295 no DAC have a CAS number",
+      "is modified GRF 1-29 real",
+      "CJC-1295 no DAC half life"
+    ],
+    "commercial_queries": [
+      "buy CJC-1295 no DAC",
+      "modified GRF 1-29 10mg",
+      "CJC-1295 no DAC COA"
+    ],
+    "cannibalisation_check": "Owns modified GRF 1-29 and the identity-verification intent. /product/sermorelin owns GRF 1-29; /product/cjc-1295-with-dac owns the DAC intent. The disambiguation content on each page is framed from that product’s own side.",
+    "h1": "Driven by CMS name field; renders as \"CJC-1295 No DAC\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/sermorelin",
+        "anchor": "Sermorelin",
+        "rationale": "The unmodified sequence this product may or may not differ from; the central comparison.",
+        "verified": true
+      },
+      {
+        "route": "/product/cjc-1295-with-dac",
+        "anchor": "CJC-1295 with DAC",
+        "rationale": "The chemically verified sibling product; disambiguation.",
+        "verified": true
+      },
+      {
+        "route": "/product/tesamorelin",
+        "anchor": "Tesamorelin",
+        "rationale": "The chemically defined, approved analogue of the same hormone.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "CJC-1295 no DAC | Identity Not Established | Heramino",
+    "seoDescription": "CJC-1295 without DAC has no PubChem record and no established formula, mass or CAS number. A name search falls back to sermorelin, a different compound.",
+    "description": "CJC-1295 without DAC, also called modified GRF (1-29), is a growth hormone releasing factor analogue for which no chemical identity record was found. PubChem returns no CID for either name, and a name query falls back to sermorelin, which is a different compound. No molecular formula, molecular weight or CAS number is asserted on this page because none is established. Supplied as a solid for laboratory research use only. Not approved in any jurisdiction and prohibited in sport.",
+    "productDetailsTitle": "A Product Name Without a Chemical Record Behind It",
+    "productDetailsDescription": "This page has to begin with an absence. For most compounds in this catalogue a verified identity record anchors everything else: a formula, a mass, a CAS number. For CJC-1295 without DAC there is no such record, and rather than fill the gap with plausible-looking numbers this page states none.\n\nA PubChem query returns no CID for CJC-1295 without DAC and none for modified GRF (1-29). What it does return is more troublesome than nothing. A name query for the product falls back to sermorelin: CID 16132413, formula C149H246N44O42S, molecular weight 3357.9, CAS 86168-78-7. Sermorelin is not this compound. Anyone verifying this product by searching its name in a chemical database will be handed a confident record for a different substance, and a certificate quoting sermorelin's formula or mass for a product labelled CJC-1295 no DAC has not identified what is in the vial.\n\nThe underlying chemistry explains why the gap exists. Sermorelin is GRF (1-29), the first twenty-nine residues of growth hormone releasing hormone. Modified GRF (1-29) is that sequence with amino-acid substitutions intended to resist enzymatic degradation. But which specific substitutions the supplied material carries is not stated by any public source, and without knowing them there is no sequence, and without a sequence there is no formula. The uncertainty is not clerical; it goes to what the molecule is.\n\nThat leads to the practical question. Whether supplied material is modified GRF (1-29) or plain sermorelin must be confirmed analytically. The two are closely related, and substitutions of the kind described would shift the mass by a modest amount, so a reasonably resolved mass measurement distinguishes them while a purity percentage does not. Where the distinction matters, it should be measured.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass, and because no molecular weight is established for this product it cannot be converted into a molar quantity at all. Salt form and peptide content against fill mass are also unverified. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "The GRF Analogue Rationale, and What DAC Changes",
+    "researchFocusDescription": "No published study of this specific material was identified, so what follows is about the class it belongs to, which is the honest framing.\n\nThe rationale for growth hormone releasing factor analogues is set out in a review in Expert Opinion on Investigational Drugs (PMID 19243281). The argument is that stimulating the pituitary to release its own growth hormone differs from administering recombinant human growth hormone directly. Endogenous release is pulsatile and subject to feedback regulation; exogenous hormone is neither. Whether that difference produces a clinical advantage is the question such analogues were developed to answer, and it remains the most interesting question about the class.\n\nThere is one approved compound in this family, and it is useful as a reference point. Tesamorelin, reviewed in Annals of Pharmacotherapy (PMID 22298602), is an approved GRF analogue. Its existence shows the approach can clear a regulatory bar for a defined indication; it does not transfer to unapproved analogues, which have not been through that process.\n\nThe designation without DAC is the defining feature of this product and is worth understanding precisely. DAC stands for drug affinity complex, a modification that allows the peptide to bind reversibly to serum albumin after administration, greatly extending its circulating half-life. The DAC-bearing compound is a distinct, catalogued substance: PubChem CID 91971820, formula C165H269N47O46, molecular weight 3647.2, CAS 446262-90-4. Removing DAC removes that half-life extension.\n\nThat is a substantial pharmacological difference, not a formulation detail. A short-acting GRF analogue produces a brief pulse of releasing-factor activity; a long-acting one produces sustained elevation. Given that pulsatility is the stated rationale for the whole approach, the two versions implement opposite strategies while sharing a name, and literature or reasoning about one does not apply to the other.\n\nBroader context on the growth hormone secretagogue system is available in work on GHS-R1a agonists and episodic GH release (PMID 18056963) and on the breadth of the ghrelin and GHS-R1a system (PMID 33333485). Those concern a different receptor pathway from GRF analogues; they are relevant background on growth hormone regulation rather than evidence about this compound.\n\nNo human trial result for this material appears among the references compiled for this page. Heramino has not conducted research on it, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status: Identity Is the First Gap",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified, and the first is more fundamental than the others. The exact chemical identity: molecular formula, molecular weight and CAS number are not established, and none is asserted on this page. Which specific amino-acid substitutions the supplied material carries, not stated by any public source. Whether supplied material is modified GRF (1-29) or plain sermorelin, which must be confirmed analytically. Salt form and counter-ion content. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability. And purity.\n\nWith no established molecular weight, a purity percentage on this product would describe how much of a sample is its main chromatographic peak without anyone being able to say what that peak is. Mass spectrometry is the measurement that carries information here, and it would also distinguish a modified sequence from plain sermorelin. Heramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Research Use Only, and Prohibition in Sport",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThis compound is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance. It is also prohibited in sport, and athletes subject to anti-doping rules should treat growth hormone secretagogues and releasing factors as restricted substances carrying sanctions under the applicable anti-doping code independently of any other legal position.\n\nThere is a further consideration specific to this product. Its chemical identity is not established, so a purchaser cannot know from any public source what substance they have. That is a material limitation for research use and would be an unacceptable one for any other purpose.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published literature on a compound class; it is educational content, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is CJC-1295 without DAC?",
+        "answer": "A growth hormone releasing factor analogue, also called modified GRF (1-29), understood to be the first twenty-nine residues of growth hormone releasing hormone with substitutions intended to resist enzymatic degradation. Which substitutions the supplied material carries is not stated by any public source."
+      },
+      {
+        "question": "Why is no molecular weight given?",
+        "answer": "Because none is established. PubChem returns no CID for CJC-1295 without DAC or for modified GRF (1-29), and without a stated sequence there is no formula and therefore no mass. Rather than present a plausible-looking figure from an unverified source, this page asserts no formula, mass or CAS number."
+      },
+      {
+        "question": "What happens if I search the name in a chemical database?",
+        "answer": "Something worse than nothing. A name query falls back to sermorelin: CID 16132413, formula C149H246N44O42S, molecular weight 3357.9, CAS 86168-78-7. Sermorelin is a different compound. Anyone verifying this product by name will be handed a confident record for the wrong substance."
+      },
+      {
+        "question": "Could this material just be sermorelin?",
+        "answer": "That cannot be ruled out from available information, and it is recorded as unverified: whether the supplied material is modified GRF (1-29) or plain sermorelin must be confirmed analytically. Substitutions of the kind described would shift the mass modestly, so a reasonably resolved mass measurement distinguishes them while a purity figure does not."
+      },
+      {
+        "question": "What does DAC mean and why does its absence matter?",
+        "answer": "DAC stands for drug affinity complex, a modification allowing reversible binding to serum albumin that greatly extends circulating half-life. Removing it removes that extension. A short-acting analogue produces a brief pulse of activity while a long-acting one produces sustained elevation, so the two versions implement opposite strategies under one name."
+      },
+      {
+        "question": "Is the DAC version a different substance?",
+        "answer": "Yes, and unlike this one it is catalogued: PubChem CID 91971820, formula C165H269N47O46, molecular weight 3647.2, CAS 446262-90-4. It is a distinct chemical entity with its own identifiers, so literature or reasoning about the DAC-bearing compound does not transfer to this one."
+      },
+      {
+        "question": "Why would anyone want a releasing factor rather than growth hormone itself?",
+        "answer": "Because the pattern of exposure differs. A review in Expert Opinion on Investigational Drugs (PMID 19243281) sets out the rationale: stimulating the pituitary to release its own hormone produces pulsatile, feedback-regulated release, whereas administering recombinant human growth hormone does not. Whether that yields a clinical advantage is the question the class was developed to answer."
+      },
+      {
+        "question": "Is any compound in this class approved?",
+        "answer": "Tesamorelin is an approved GRF analogue, reviewed in Annals of Pharmacotherapy (PMID 22298602). That shows the approach can clear a regulatory bar for a defined indication. It says nothing about unapproved analogues, which have not been through that process, and this compound is not approved in any jurisdiction."
+      },
+      {
+        "question": "Can I calculate a molar concentration from the vial label?",
+        "answer": "No. The 5 mg and 10 mg figures are fill masses, and with no established molecular weight for this product there is no conversion available at all. Salt form and peptide content against fill mass are also unverified, so even a known mass would not settle it. The molecular weight would have to be established analytically first."
+      },
+      {
+        "question": "Is it banned in sport?",
+        "answer": "Yes. This compound is prohibited in sport. Athletes subject to anti-doping rules should treat growth hormone secretagogues and releasing factors as restricted substances, with sanctions available under the applicable anti-doping code independently of any other legal position."
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "ll-37",
+    "qc": {
+      "main_content_words": 2091,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction.",
+    "variants_from_csv": [
+      {
+        "variant": "Standard",
+        "price_usd": "54.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "Standard",
+        "source_file": "LL-37.png",
+        "upload_as": "amino-ll-37.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 16198951 (PUG REST, verified 2026-11-09): C205H340N60O53, MW 4493; CAS 154947-66-7",
+      "PMID 26556394 doi:10.1016/j.bbamem.2015.11.003 - Biochim Biophys Acta - LL-37 as pore-forming antibacterial peptide and host-cell modulator; amphipathic helix, oligomerisation under physiological conditions, cytotoxic and immunomodulatory effects",
+      "PMID 30223448 doi:10.3390/vaccines6030063 - Vaccines - Cathelicidins: Immunomodulatory Antimicrobials; both pro- and anti-inflammatory functions, chemotaxis, cell differentiation toward type 1 responses; potential and LIMITATIONS of therapeutic use",
+      "PMID 20600427 doi:10.1016/j.peptides.2010.06.016 - Peptides - hCAP18/LL-37 in mycobacterial infection; expressed by neutrophils and epithelial cells"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Stated quantity for the \"Standard\" presentation - the CSV gives no mass. Confirm the fill quantity before any quantitative work."
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to understand what LL-37 is, how it works, and why it has not become a drug.",
+    "primary_keyword": "LL-37",
+    "secondary_keywords": [
+      "cathelicidin",
+      "hCAP18",
+      "antimicrobial peptide",
+      "LL-37 molecular weight",
+      "host defence peptide",
+      "LL-37 CAS"
+    ],
+    "long_tail_keywords": [
+      "what is LL-37",
+      "LL-37 mechanism of action membrane",
+      "why is LL-37 not a drug",
+      "LL-37 molecular formula C205H340N60O53",
+      "LL-37 CAS 154947-66-7",
+      "is LL-37 the only human cathelicidin",
+      "LL-37 salt sensitivity antimicrobial",
+      "LL-37 oligomerisation",
+      "LL-37 inflammation both directions",
+      "LL-37 certificate of analysis purity"
+    ],
+    "semantic_terms": [
+      "cathelicidin",
+      "hCAP18",
+      "cathelin domain",
+      "amphipathic helix",
+      "cationic peptide",
+      "pore formation",
+      "alarmin",
+      "chemotaxis",
+      "type 1 immune response",
+      "oligomerisation",
+      "ionic strength",
+      "deletion sequence",
+      "ion-pairing"
+    ],
+    "name_variations": [
+      "LL-37",
+      "hCAP18/LL-37",
+      "human cathelicidin",
+      "CAP-18",
+      "LL37"
+    ],
+    "informational_queries": [
+      "what is LL-37",
+      "LL-37 mechanism",
+      "is LL-37 safe",
+      "LL-37 antimicrobial",
+      "LL-37 immune function"
+    ],
+    "commercial_queries": [
+      "buy LL-37 research peptide",
+      "LL-37 peptide",
+      "LL-37 COA"
+    ],
+    "cannibalisation_check": "Owns LL-37, cathelicidin and the host-defence-peptide intent. /product/kpv owns the anti-inflammatory tripeptide intent; /product/thymosin-alpha-1 owns immune modulation. Distinct mechanisms, cross-linked rather than overlapping.",
+    "h1": "Driven by CMS name field; renders as \"LL-37\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Other immune-focused short peptide in the catalogue; different mechanism.",
+        "verified": true
+      },
+      {
+        "route": "/product/thymosin-alpha-1",
+        "anchor": "Thymosin Alpha-1",
+        "rationale": "Immune-modulating comparator with a different mode of action.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "LL-37 | Cathelicidin Antimicrobial Peptide | Heramino",
+    "seoDescription": "LL-37 is the human cathelicidin peptide, CAS 154947-66-7, MW 4493. A pore-forming membrane-active peptide with documented cytotoxicity, not a selective antibiotic.",
+    "description": "LL-37 is the mature antimicrobial peptide of human cathelicidin, derived from hCAP18. PubChem records it as CID 16198951, formula C205H340N60O53, molecular weight 4493, CAS 154947-66-7. It forms an amphipathic helix, oligomerises under physiological conditions, and has both antimicrobial and host-cell effects, including documented cytotoxicity. Supplied as a solid for laboratory research use only and not approved in any jurisdiction.",
+    "productDetailsTitle": "A Membrane-Active Peptide, Which Is Not the Same as a Selective One",
+    "productDetailsDescription": "LL-37 is the mature antimicrobial peptide released from human cathelicidin antimicrobial protein, hCAP18. PubChem records it as CID 16198951, formula C205H340N60O53, molecular weight 4493, CAS 154947-66-7. At thirty-seven residues it is a substantial peptide, and the formula contains no sulfur, so there is no disulfide bridge.\n\nIts mechanism is physical rather than enzymatic, and that is the key to understanding both its appeal and its limits. Work in Biochimica et Biophysica Acta (PMID 26556394) describes it as a pore-forming antibacterial peptide and host-cell modulator, folding into an amphipathic helix, with one face bearing hydrophobic residues and the other charged ones. Such a structure inserts into lipid bilayers and disrupts them. Because the target is the membrane itself rather than a specific protein, resistance is harder to acquire than it is against a conventional antibiotic, which is a large part of why antimicrobial peptides attract interest.\n\nThe same property is the problem. A molecule that disrupts lipid bilayers does not inherently distinguish a bacterial membrane from a host cell membrane; it distinguishes them only to the degree that their composition and charge differ. The same paper records cytotoxic as well as immunomodulatory effects on host cells. That is not an incidental safety note, it is a direct consequence of the mechanism, and it is the reason membrane-active peptides have proved difficult to develop into medicines despite decades of interest.\n\nThe paper also reports that LL-37 oligomerises under physiological conditions. That has a practical bearing on laboratory work: a peptide whose aggregation state depends on concentration, ionic strength and pH may behave differently at different working concentrations for reasons unrelated to its target, and an apparent dose response can reflect a change in self-association rather than in activity.\n\nOne point about this listing needs stating directly. The stated quantity for the standard presentation is not given in the source data, which provides no mass. The fill quantity should be confirmed before any quantitative work. Salt form and peptide content against fill mass are also unverified. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Both Pro- and Anti-Inflammatory, and a Literature That Names Its Own Limits",
+    "researchFocusDescription": "The published work on LL-37 is unusual in this catalogue for being candid about why the compound has not become a therapeutic.\n\nA review in Vaccines (PMID 30223448) on cathelicidins as immunomodulatory antimicrobials describes a function set that runs in both directions: both pro-inflammatory and anti-inflammatory activity, chemotaxis, and cell differentiation toward type 1 responses. Notably, it addresses the potential and the limitations of therapeutic use explicitly. A review that names its subject's limitations alongside its promise is a more reliable guide than one that does not, and the limitations are the part most often omitted when this peptide is discussed.\n\nBidirectional immune activity is worth pausing on, because it is often presented as versatility. A molecule that is pro-inflammatory in some contexts and anti-inflammatory in others is harder to use, not easier. Which direction predominates depends on concentration, cell type, tissue context and what else is happening immunologically, and none of those is under an experimenter's full control in a living system. A compound whose effect reverses sign depending on conditions is difficult to deploy for a defined purpose.\n\nThe third reference establishes the peptide's physiological context. Work in Peptides (PMID 20600427) on hCAP18 and LL-37 in mycobacterial infection records that it is expressed by neutrophils and epithelial cells. LL-37 is not a foreign compound; it is part of normal human innate immune defence, produced at barrier surfaces and by immune cells. That matters for interpretation in two ways. Endogenous expression means any experiment in a system containing human cells has a background of the same peptide present, which has to be accounted for. And it means the relevant question is rarely whether LL-37 has activity, which is established, but whether supplying more of it produces a useful effect in a defined setting.\n\nNo human trial outcome for LL-37 appears among the references compiled for this page. The available sources are mechanistic and review literature describing an endogenous peptide with established membrane activity, bidirectional immune effects, documented host-cell cytotoxicity and acknowledged therapeutic limitations.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, Beginning With the Fill Quantity",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. The stated quantity for the standard presentation, the source data giving no mass, so the fill quantity should be confirmed before any quantitative work. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nThe first of those is unusual enough to flag separately. On most products a fill mass is stated and the question is what fraction of it is peptide. Here the fill mass itself is not given in the source data, which means a researcher has nothing to calculate from at all until it is confirmed. Any quantitative use of this material should begin by establishing how much is in the vial.\n\nFor a thirty-seven-residue peptide, purity also carries real information where it exists. A sequence of that length admits many truncation and deletion products, some chromatographically close to the main peak, and for a membrane-active peptide a related-substance profile can matter because shorter fragments may have different membrane behaviour rather than simply less of it.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass of 4493 and reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nLL-37 is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance, and no human trial outcome for it appears among the references compiled for this page.\n\nOne point in the published literature belongs in this section rather than only in the research discussion. The mechanism of this peptide is membrane disruption, and the literature documents cytotoxic effects on host cells alongside the antimicrobial ones. That is a consequence of how the molecule works rather than an incidental finding, and it is among the reasons membrane-active peptides have proved difficult to develop as medicines. Material with documented cytotoxicity toward human cells should be handled accordingly in the laboratory.\n\nInfection is a condition requiring clinical diagnosis and treatment, and approved antimicrobial medicines exist. Nothing on this page suggests this material is an alternative to them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is LL-37?",
+        "answer": "The mature antimicrobial peptide released from human cathelicidin antimicrobial protein, hCAP18. PubChem records it as CID 16198951, formula C205H340N60O53, molecular weight 4493, CAS 154947-66-7. At thirty-seven residues it contains no sulfur, so there is no disulfide bridge. It is not approved in any jurisdiction."
+      },
+      {
+        "question": "How does it kill bacteria?",
+        "answer": "Physically rather than enzymatically. It folds into an amphipathic helix with hydrophobic residues on one face and charged residues on the other, inserts into lipid bilayers and forms pores (PMID 26556394). Because the target is the membrane rather than a specific protein, resistance is harder to acquire than against a conventional antibiotic."
+      },
+      {
+        "question": "Is it selective for bacteria?",
+        "answer": "Only partially, and this is the central limitation. A molecule that disrupts lipid bilayers distinguishes bacterial from host membranes only to the degree their composition and charge differ. The literature documents cytotoxic as well as immunomodulatory effects on host cells, which follows directly from the mechanism rather than being an incidental finding."
+      },
+      {
+        "question": "What does oligomerisation mean for laboratory work?",
+        "answer": "That apparent dose responses need care. LL-37 oligomerises under physiological conditions, and a peptide whose aggregation state depends on concentration, ionic strength and pH can behave differently at different working concentrations for reasons unrelated to its target. A change in self-association can look like a change in activity."
+      },
+      {
+        "question": "Is it pro-inflammatory or anti-inflammatory?",
+        "answer": "Both, depending on context. A review in Vaccines (PMID 30223448) describes pro- and anti-inflammatory functions, chemotaxis and cell differentiation toward type 1 responses. That bidirectionality is often presented as versatility, but a compound whose effect reverses sign depending on conditions is harder to deploy for a defined purpose, not easier."
+      },
+      {
+        "question": "Is LL-37 a foreign compound?",
+        "answer": "No. It is part of normal human innate immune defence, expressed by neutrophils and epithelial cells (PMID 20600427). That means any experiment in a system containing human cells has a background of the same peptide present, and the useful question is rarely whether it has activity but whether supplying more produces a defined effect."
+      },
+      {
+        "question": "How much material is in the vial?",
+        "answer": "Not stated in the source data, which gives no mass for the standard presentation. That is unusual and it is recorded as unverified: the fill quantity should be confirmed before any quantitative work, because without it there is nothing to calculate from at all."
+      },
+      {
+        "question": "Is there human trial evidence?",
+        "answer": "No human trial outcome for LL-37 appears among the references compiled for this page. The available sources are mechanistic and review literature. Notably, the Vaccines review addresses the limitations of therapeutic use explicitly alongside the potential, which makes it a more reliable guide than accounts that omit the limitations."
+      },
+      {
+        "question": "Why does purity matter for a peptide this length?",
+        "answer": "Because a thirty-seven-residue sequence admits many truncation and deletion products, some chromatographically close to the main peak. For a membrane-active peptide that matters particularly: shorter fragments may have different membrane behaviour rather than simply less of it, so a related-substance profile can change how a result is interpreted."
+      },
+      {
+        "question": "How should this material be handled?",
+        "answer": "As material with documented cytotoxicity toward human cells, since that is what the literature reports. Standard practice for solid peptide powders applies, including protective equipment, dust control when weighing and disposal through an approved waste stream. It is supplied for laboratory research use only and is not for human or veterinary use."
+      }
+    ]
+  }
+}

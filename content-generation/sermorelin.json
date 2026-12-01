@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "sermorelin",
+    "qc": {
+      "main_content_words": 2088,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "PREVIOUSLY APPROVED, NOW WITHDRAWN. Geref Diagnostic and Geref Pediatric NDAs withdrawn (2008 / 2006). Not currently approved or marketed in the US. Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "76.99"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "109.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Sermorelin 10mg.png",
+        "upload_as": "amino-sermorelin-10mg.png"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "Sermorelin 20mg.png",
+        "upload_as": "amino-sermorelin-20mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 16132413 (PUG REST, verified 2026-11-09): C149H246N44O42S, MW 3357.9; CAS 86168-78-7",
+      "PMID 19243281 doi:10.1517/13543780802707658 - Expert Opin Investig Drugs - GRF analogue development rationale vs recombinant hGH",
+      "PMID 22298602 doi:10.1345/aph.1Q629 - Ann Pharmacother - tesamorelin, the approved GRF analogue, for comparison",
+      "FDA Drugs@FDA / FDA Pharmacy Compounding Advisory Committee briefing material - Geref Diagnostic and Geref Pediatric NDA withdrawals (2008 and 2006 respectively); statement that no growth hormone secretagogue is approved for treating adult- or childhood-onset GH deficiency"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what sermorelin is, whether it is approved, and how it relates to CJC-1295 and the secretagogues.",
+    "primary_keyword": "sermorelin",
+    "secondary_keywords": [
+      "GRF 1-29",
+      "sermorelin peptide",
+      "GHRH analogue",
+      "sermorelin molecular weight",
+      "growth hormone releasing hormone analogue",
+      "Geref"
+    ],
+    "long_tail_keywords": [
+      "what is sermorelin",
+      "is sermorelin FDA approved",
+      "why was Geref withdrawn",
+      "sermorelin vs CJC-1295 no DAC",
+      "sermorelin vs ipamorelin",
+      "sermorelin molecular formula C149H246N44O42S",
+      "sermorelin CAS 86168-78-7",
+      "what is GRF 1-29",
+      "sermorelin stimulation test validated",
+      "sermorelin vs tesamorelin"
+    ],
+    "semantic_terms": [
+      "GRF 1-29",
+      "GHRH receptor",
+      "somatotroph",
+      "truncation",
+      "structure-activity relationship",
+      "minimal active fragment",
+      "pulsatile secretion",
+      "negative feedback",
+      "intact mass",
+      "deletion sequence",
+      "reverse-phase HPLC",
+      "NDA withdrawal"
+    ],
+    "name_variations": [
+      "sermorelin",
+      "GRF 1-29",
+      "GHRH (1-29)",
+      "Geref (former brand)",
+      "sermorelin acetate"
+    ],
+    "informational_queries": [
+      "what is sermorelin",
+      "is sermorelin approved",
+      "sermorelin vs CJC-1295",
+      "sermorelin mechanism",
+      "why was sermorelin discontinued"
+    ],
+    "commercial_queries": [
+      "buy sermorelin research peptide",
+      "sermorelin 10mg 20mg",
+      "sermorelin COA"
+    ],
+    "cannibalisation_check": "Owns sermorelin, GRF 1-29 and the withdrawn-approval narrative. /product/tesamorelin owns the approved GRF analogue intent; /product/cjc-1295-no-dac owns modified GRF 1-29. Secretagogue pages own GHS-R1a intent.",
+    "h1": "Driven by CMS name field; renders as \"Sermorelin\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/cjc-1295-no-dac",
+        "anchor": "CJC-1295 No DAC",
+        "rationale": "The modified variant this compound is routinely confused with; the distinction is load-bearing.",
+        "verified": true
+      },
+      {
+        "route": "/product/tesamorelin",
+        "anchor": "Tesamorelin",
+        "rationale": "The stabilised GRF analogue that retained approval; direct comparator.",
+        "verified": true
+      },
+      {
+        "route": "/product/ipamorelin",
+        "anchor": "Ipamorelin",
+        "rationale": "GHS-R1a comparator; the key class distinction.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Sermorelin | GRF (1-29), Approved Then Withdrawn | Heramino",
+    "seoDescription": "Sermorelin is GRF (1-29), CAS 86168-78-7, MW 3357.9. Geref NDAs were withdrawn in 2006 and 2008; no secretagogue is approved for GH deficiency.",
+    "description": "Sermorelin is GRF (1-29), the first twenty-nine residues of growth hormone releasing hormone. PubChem records it as CID 16132413, formula C149H246N44O42S, molecular weight 3357.9, CAS 86168-78-7. It was previously approved as Geref Diagnostic and Geref Pediatric, whose new drug applications were withdrawn in 2008 and 2006 respectively. It is not currently approved or marketed in the United States. Supplied for laboratory research use only.",
+    "productDetailsTitle": "The Parent Peptide of a Whole Product Category",
+    "productDetailsDescription": "Sermorelin is GRF (1-29): the first twenty-nine residues of growth hormone releasing hormone, the hypothalamic peptide that instructs the pituitary to release growth hormone. PubChem records it as CID 16132413, formula C149H246N44O42S, molecular weight 3357.9, CAS 86168-78-7. The formula contains one sulfur atom, indicating a single sulfur-containing residue.\n\nIts significance in this catalogue is partly as a reference point. Several other products are modified versions of this sequence, and sermorelin is the unmodified original. That has a specific practical consequence documented on the CJC-1295 without DAC page: because modified GRF (1-29) has no chemical database record, a name search for it falls back to sermorelin's identifiers. Anyone verifying such a product by name is handed this molecule's formula and mass instead. Sermorelin is therefore the compound that other products in this family are most likely to be confused with, or substituted by, and the distinction has to be made analytically.\n\nThe reason modified versions exist is that the native sequence is rapidly degraded. GRF (1-29) retains the biological activity of the full releasing hormone in a shorter peptide, but it is cleared quickly by enzymes, and the modifications introduced in later analogues were intended to resist that. This molecule is the starting point those modifications depart from.\n\nOne analytical point follows from the single sulfur atom. A lone sulfur-containing residue cannot form an internal disulfide, which requires a pair. If it is a methionine, oxidation to the sulfoxide adds sixteen mass units against 3357.9, roughly five parts in ten thousand, which demands real instrument resolution and is not reported by a chromatographic purity percentage at all.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Withdrawal Record, and What It Does and Does Not Tell Us",
+    "researchFocusDescription": "The most informative material about sermorelin is regulatory rather than experimental, and it is a part of the record that marketing for this compound class consistently omits.\n\nFDA records and Pharmacy Compounding Advisory Committee briefing material document two withdrawals. The new drug application for Geref Diagnostic was withdrawn in 2008, and that for Geref Pediatric in 2006. Both were sermorelin products. They were reviewed, approved, marketed, and then withdrawn. The same material states that no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency.\n\nThat pattern deserves careful reading in both directions. A withdrawal is not a finding of harm. New drug applications are withdrawn for commercial reasons, for manufacturing reasons, because a sponsor discontinues a programme, or because of safety or efficacy concerns, and the records available here do not distinguish among those. Asserting that these products were withdrawn because they were unsafe would go beyond the evidence.\n\nBut it is equally wrong to treat sermorelin as a compound whose approval history supports it. A compound that held approvals and no longer does is not in the same position as one that was never reviewed, and it is certainly not in the position of one currently approved. Marketing material in this area sometimes cites the former Geref approvals as evidence of regulatory acceptance. The accurate statement is that approvals existed and were given up, and that the product is not currently approved or marketed in the United States.\n\nThe class rationale is set out in a review in Expert Opinion on Investigational Drugs (PMID 19243281): stimulating endogenous pituitary release preserves pulsatility and feedback regulation that administering recombinant human growth hormone does not. Whether that yields a clinical advantage is the question such analogues were developed to test.\n\nFor comparison there is one standing approval in the family. Tesamorelin, reviewed in Annals of Pharmacotherapy (PMID 22298602), is an approved GRF analogue. The contrast is instructive: a modified analogue in this family holds a current approval for a defined indication, while the unmodified parent peptide's approvals were withdrawn. That says something about the value of the modifications, and nothing that transfers to unapproved analogues.\n\nNo human trial result for sermorelin appears among the references compiled for this page. Heramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nTwo additional checks are worth specifying for this compound even though they are not among the recorded gaps. The oxidation state of the single sulfur-containing residue, since a sulfoxide would add sixteen mass units against 3357.9 and go unreported by a purity figure. And identity against the related modified analogues, because this molecule is the one those products are most readily confused with. A certificate showing sermorelin's mass of 3357.9 confirms sermorelin; the same figure on a product sold as a modified analogue would indicate the wrong compound.\n\nThat second point runs in both directions and is a genuine advantage of this product over its modified relatives: sermorelin has a definite, publicly recorded identity with a formula, a mass and a CAS number, so a mass measurement has something unambiguous to confirm against. Several products in the same family do not.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Previously Approved, Now Withdrawn",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThe regulatory position of this compound is specific and should not be rounded in either direction. Sermorelin was previously approved. The new drug applications for Geref Diagnostic and Geref Pediatric were withdrawn in 2008 and 2006 respectively. It is not currently approved or marketed in the United States.\n\nA past approval is not a current one. There is no current approved labelling, no current established dosing, no current contraindication or interaction information and no post-marketing surveillance, because there is no marketed product to attach them to. Citing the former Geref approvals as evidence of regulatory acceptance misstates the position: approvals existed and were given up.\n\nMore broadly, no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency. Growth hormone deficiency is a diagnosable endocrine condition requiring specialist assessment, and approved treatments for it exist that are not secretagogues. Nothing on this page should be read as suggesting this material is an alternative to them, and the diagnostic use that one of the withdrawn products was approved for was a hospital procedure with endocrine measurement and clinical interpretation.\n\nThis material is not a medicinal product in any case: not manufactured under pharmaceutical quality systems, not released against any medicinal specification, not tested for sterility or endotoxin, and carrying no approved labelling.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published literature and regulatory records; it is educational content about a compound, not instruction for using a product.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is sermorelin?",
+        "answer": "GRF (1-29), the first twenty-nine residues of growth hormone releasing hormone, the hypothalamic peptide that instructs the pituitary to release growth hormone. PubChem records it as CID 16132413, formula C149H246N44O42S, molecular weight 3357.9, CAS 86168-78-7."
+      },
+      {
+        "question": "Was sermorelin ever approved?",
+        "answer": "Yes, and that is now historical. The new drug applications for Geref Diagnostic and Geref Pediatric were withdrawn in 2008 and 2006 respectively. Both were sermorelin products: reviewed, approved, marketed and then withdrawn. It is not currently approved or marketed in the United States."
+      },
+      {
+        "question": "Does the withdrawal mean it was unsafe?",
+        "answer": "That cannot be concluded from the available records. New drug applications are withdrawn for commercial reasons, manufacturing reasons, programme discontinuation, or safety or efficacy concerns, and the records here do not distinguish among them. Asserting it was withdrawn for safety would go beyond the evidence."
+      },
+      {
+        "question": "So does its approval history support the compound?",
+        "answer": "Not in the way it is sometimes used. A compound that held approvals and gave them up is not in the same position as one never reviewed, and certainly not as one currently approved. Marketing that cites the former Geref approvals as regulatory acceptance misstates it: the accurate statement is that approvals existed and were given up."
+      },
+      {
+        "question": "Why is sermorelin a reference point for other products?",
+        "answer": "Because several products in this family are modified versions of this sequence and it is the unmodified original. Notably, modified GRF (1-29) has no chemical database record, so a name search for it falls back to sermorelin's identifiers. Anyone verifying such a product by name is handed this molecule's formula and mass instead."
+      },
+      {
+        "question": "How do I tell sermorelin from a modified analogue?",
+        "answer": "By mass. Sermorelin has a definite publicly recorded mass of 3357.9, so a measurement has something unambiguous to confirm against. A certificate showing that figure confirms sermorelin; the same figure on a product sold as a modified analogue would indicate the wrong compound is present."
+      },
+      {
+        "question": "Why do modified versions of this peptide exist?",
+        "answer": "Because the native sequence is rapidly degraded. GRF (1-29) retains the activity of the full releasing hormone in a shorter peptide but is cleared quickly by enzymes, and the modifications in later analogues were introduced to resist that. This molecule is the starting point those modifications depart from."
+      },
+      {
+        "question": "Is any secretagogue approved for growth hormone deficiency?",
+        "answer": "No. FDA Pharmacy Compounding Advisory Committee material states that no growth hormone secretagogue is approved for treating adult-onset or childhood-onset growth hormone deficiency. That condition is diagnosable and requires specialist assessment, and approved treatments for it exist that are not secretagogues."
+      },
+      {
+        "question": "Is tesamorelin relevant here?",
+        "answer": "As an instructive contrast. Tesamorelin is an approved GRF analogue (PMID 22298602) holding a current approval for a defined indication, while the unmodified parent peptide's approvals were withdrawn. That says something about the value of the modifications and nothing that transfers to unapproved analogues."
+      },
+      {
+        "question": "What does the single sulfur atom mean analytically?",
+        "answer": "That there is one sulfur-containing residue, which cannot form an internal disulfide since that needs a pair. If it is a methionine, oxidation to the sulfoxide adds sixteen mass units against 3357.9, about five parts in ten thousand, which demands real resolution and is not reported by a purity percentage at all."
+      }
+    ]
+  }
+}

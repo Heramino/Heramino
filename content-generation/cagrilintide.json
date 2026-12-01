@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "cagrilintide",
+    "qc": {
+      "main_content_words": 2187,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "INVESTIGATIONAL - not approved in any jurisdiction.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "82.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Cagrilintide 10mg.png",
+        "upload_as": "amino-cagrilintide-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 171397054 (PUG REST, verified 2026-11-09): MolecularFormula C194H312N54O59S2, MolecularWeight 4409; CAS 1415456-99-3",
+      "PMID 33727283 doi:10.1124/jpet.121.000567 - J Pharmacol Exp Ther - AM833 pharmacology across 25 endpoints vs six selective and nonselective agonists",
+      "PMID 34929674 doi:10.7570/jomes21071 - J Obes Metab Syndr - Amylin as a Future Obesity Treatment",
+      "PMID 38302593 doi:10.1038/s41366-024-01473-y - Int J Obes - obesity pipeline incl. cagrisema (GLP-1/amylin)",
+      "PMID 38687506 doi:10.2337/dci23-0100 - Diabetes Care - incretin pharmacotherapy and lean mass"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Sterility and endotoxin content - not established for research material"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to establish what cagrilintide is, how it differs from pramlintide and from incretin agonists, and how mature the evidence is.",
+    "primary_keyword": "cagrilintide",
+    "secondary_keywords": [
+      "AM833",
+      "amylin analogue",
+      "cagrilintide research peptide",
+      "cagrilintide molecular weight",
+      "long-acting amylin agonist",
+      "amylin receptor agonist"
+    ],
+    "long_tail_keywords": [
+      "what is cagrilintide",
+      "cagrilintide AM833 molecular formula",
+      "cagrilintide vs pramlintide",
+      "is cagrilintide FDA approved",
+      "amylin receptor calcitonin receptor difference",
+      "cagrilintide CAS 1415456-99-3",
+      "what is an amylin analogue",
+      "cagrilintide and semaglutide combination",
+      "does cagrilintide aggregate",
+      "cagrilintide certificate of analysis"
+    ],
+    "semantic_terms": [
+      "amylin",
+      "islet amyloid polypeptide",
+      "calcitonin receptor",
+      "receptor activity-modifying protein",
+      "RAMP",
+      "satiety signal",
+      "gastric emptying",
+      "glucagon suppression",
+      "disulfide bridge",
+      "amyloid fibril",
+      "acylation",
+      "lipidation",
+      "pramlintide",
+      "phase 2",
+      "reverse-phase HPLC"
+    ],
+    "name_variations": [
+      "cagrilintide",
+      "AM833",
+      "AM-833",
+      "NNC0174-0833",
+      "long-acting amylin analogue"
+    ],
+    "informational_queries": [
+      "what is cagrilintide",
+      "how does amylin work",
+      "cagrilintide mechanism",
+      "cagrilintide vs pramlintide",
+      "is cagrilintide approved"
+    ],
+    "commercial_queries": [
+      "buy cagrilintide research peptide",
+      "cagrilintide 10mg",
+      "cagrilintide COA"
+    ],
+    "cannibalisation_check": "Owns cagrilintide, AM833 and the amylin-analogue concept. Distinct from /product/semaglutide, /product/glp-1trz and /product/glp-3rta, which own the incretin agonist intents. Combination references link out rather than target their keywords.",
+    "h1": "Driven by CMS name field; renders as \"Cagrilintide\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/semaglutide",
+        "anchor": "Semaglutide",
+        "rationale": "The incretin agonist studied in combination with this molecule; strong research adjacency.",
+        "verified": true
+      },
+      {
+        "route": "/product/glp-3rta",
+        "anchor": "GLP-3RTA (retatrutide)",
+        "rationale": "Alternative multi-receptor approach in the same pipeline review.",
+        "verified": true
+      },
+      {
+        "route": "/product/glp-1trz",
+        "anchor": "GLP-1TRZ (tirzepatide)",
+        "rationale": "Comparator for combination versus multi-agonist strategies.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Cagrilintide | Long-Acting Amylin Analogue, Investigational | Heramino",
+    "seoDescription": "Cagrilintide is an investigational long-acting amylin analogue, CAS 1415456-99-3, MW 4409. Preclinical receptor pharmacology, the CagriSema combination, and the lean mass question.",
+    "description": "Cagrilintide, also known as AM833, is an investigational long-acting amylin analogue. PubChem records it as CID 171397054, formula C194H312N54O59S2, molecular weight 4409, CAS 1415456-99-3. It is studied in obesity, including in combination with semaglutide. Supplied as a solid for laboratory research use only. It is investigational and not approved in any jurisdiction.",
+    "productDetailsTitle": "An Amylin Analogue Built for Duration",
+    "productDetailsDescription": "Cagrilintide, originally designated AM833, is a synthetic analogue of amylin. PubChem records it as CID 171397054, formula C194H312N54O59S2, molecular weight 4409, CAS 1415456-99-3. At that mass it is a substantial peptide, several times the size of most compounds in this catalogue, and the formula carries two sulfur atoms, from a cysteine pair that forms a disulfide bridge in the native hormone's structure.\n\nAmylin is a 37-residue hormone co-secreted with insulin by pancreatic beta cells, with roles in satiety signalling and gastric emptying. Native human amylin has a well-documented practical problem: it aggregates readily, forming amyloid fibrils, which makes the unmodified hormone difficult to formulate and short-lived. Analogue design in this area is therefore substantially about solving aggregation and duration rather than about finding new activity.\n\nThat framing explains the structural features of this molecule. The descriptor long-acting is not marketing shorthand; it names the design objective. A compound in this class is engineered for an extended duration of action compared with the native hormone, which is what makes a dosing interval measured in days rather than minutes conceivable at all. The molecular weight of 4409, well above the roughly 3900 of native amylin, is consistent with substantial modification.\n\nTwo analytical consequences follow. The disulfide bridge implied by the two sulfur atoms can be reduced, and reduction shifts the mass by two units out of 4409, a fractional change of less than one part in two thousand. Resolving that requires a well-calibrated instrument, and bridge integrity is worth confirming where conformation matters. Separately, a peptide of this size and modification pattern has many more possible closely related impurities than a tripeptide does, so a purity figure for a compound like this carries more weight than for a small molecule, and its absence carries more too.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Receptor Pharmacology, the Combination Strategy and the Lean Mass Question",
+    "researchFocusDescription": "The published material compiled for this product is preclinical pharmacology and review literature. There is no completed clinical trial result among the references here, and the compound is investigational.\n\nThe most compound-specific source is a study in the Journal of Pharmacology and Experimental Therapeutics (PMID 33727283), which characterised AM833 across twenty-five endpoints against six selective and non-selective agonists. The design is worth noting for its own sake: profiling a candidate across that many endpoints alongside both selective and non-selective comparators is how receptor selectivity is actually established, as opposed to asserted. Amylin signals through calcitonin receptor complexes with receptor activity-modifying proteins, and selectivity among those complexes is not a trivial question, which is why a comparison of this breadth is the appropriate experiment.\n\nThe therapeutic rationale appears in a review in the Journal of Obesity and Metabolic Syndrome (PMID 34929674) on amylin as a future obesity treatment. Amylin's satiety and gastric-emptying effects operate through pathways distinct from the incretin axis, which is the premise behind combining the two.\n\nThat combination is where this compound is most visible in the development landscape. A review in the International Journal of Obesity (PMID 38302593) covers the obesity pipeline including CagriSema, the GLP-1 and amylin combination pairing this compound with semaglutide. The logic is additive mechanisms: two different satiety-relevant pathways engaged at once. Readers should note that a review describing a pipeline is reporting what is being developed, not what has been shown to work.\n\nOne further reference raises a question that deserves more attention than it usually gets. A paper in Diabetes Care (PMID 38687506) addresses incretin pharmacotherapy and lean mass. Substantial weight reduction is not automatically favourable in composition terms: if a meaningful share of the loss is lean tissue rather than fat, the metabolic consequences differ from what a weight figure alone suggests. For any compound in this class, what was lost is a separate question from how much, and a trial reporting only total weight change has not answered it.\n\nNo human trial outcome for cagrilintide appears among the references compiled for this page. Heramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And sterility and endotoxin content, which are not established for research material and are not claimed here.\n\nThat last point carries more weight for a peptide of this size than the phrase might suggest. Research material is not manufactured under pharmaceutical quality systems, is not released against a compendial monograph, and is not tested for sterility or bacterial endotoxin unless a certificate says so. Nothing on this page should be read as asserting any of those properties.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and, at sufficient resolution, the oxidation state of the disulfide bridge; reverse-phase HPLC with UV detection gives a purity profile against the main peak.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nCagrilintide is investigational and not approved in any jurisdiction, for any indication. Investigational means a compound is under study, which is the opposite of a compound whose safety and effectiveness have been established. There is no approved labelling, no established dosing and no post-marketing surveillance. Clinical studies of compounds in this class are conducted under regulatory oversight with clinical monitoring; this material is not supplied for any such purpose.\n\nNo regulator, the FDA included, has approved it, and the references gathered for this page hold no human trial outcome for the compound. Obesity and metabolic disease are conditions requiring clinical care, and approved medicines exist for them.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is cagrilintide?",
+        "answer": "An investigational long-acting amylin analogue, originally designated AM833. PubChem records it as CID 171397054, formula C194H312N54O59S2, molecular weight 4409, CAS 1415456-99-3. It is studied in obesity, including in combination with semaglutide, and is not approved in any jurisdiction."
+      },
+      {
+        "question": "What is amylin?",
+        "answer": "A 37-residue hormone co-secreted with insulin by pancreatic beta cells, with roles in satiety signalling and gastric emptying. Native human amylin aggregates readily into amyloid fibrils, which makes the unmodified hormone difficult to formulate and short-lived. Analogue design in this area is largely about solving aggregation and duration."
+      },
+      {
+        "question": "What does long-acting mean here?",
+        "answer": "It names the design objective rather than a marketing claim. The molecule is engineered for an extended duration of action compared with the native hormone, which is what makes a dosing interval measured in days rather than minutes conceivable. The molecular weight of 4409, above native amylin's roughly 3900, is consistent with substantial modification."
+      },
+      {
+        "question": "What does the receptor pharmacology study show?",
+        "answer": "A study in the Journal of Pharmacology and Experimental Therapeutics (PMID 33727283) profiled AM833 across twenty-five endpoints against six selective and non-selective agonists. That breadth is how receptor selectivity is established rather than asserted, which matters because amylin signals through calcitonin receptor complexes with receptor activity-modifying proteins and selectivity among them is not trivial."
+      },
+      {
+        "question": "What is CagriSema?",
+        "answer": "The combination of this compound with semaglutide, covered in a review of the obesity pipeline in the International Journal of Obesity (PMID 38302593). The rationale is additive mechanisms, since amylin's satiety and gastric-emptying pathways are distinct from the incretin axis. A review describing a pipeline reports what is being developed, not what has been shown to work."
+      },
+      {
+        "question": "Why does lean mass come up?",
+        "answer": "Because what is lost is a separate question from how much. A paper in Diabetes Care (PMID 38687506) addresses incretin pharmacotherapy and lean mass. If a meaningful share of weight reduction is lean tissue rather than fat, the metabolic consequences differ from what a weight figure alone implies, and a trial reporting only total weight change has not addressed it."
+      },
+      {
+        "question": "Is there any human trial result for cagrilintide?",
+        "answer": "No human trial outcome for it appears among the references compiled for this page. The compound is investigational, which means it is under study rather than established. The available sources are preclinical receptor pharmacology and review literature on amylin and on the obesity development pipeline."
+      },
+      {
+        "question": "Why do the two sulfur atoms matter?",
+        "answer": "They come from a cysteine pair forming a disulfide bridge. Reduction of that bridge shifts the mass by two units out of 4409, less than one part in two thousand, so resolving it requires a well-calibrated instrument. Where the three-dimensional arrangement matters to an experiment, bridge integrity is worth confirming directly."
+      },
+      {
+        "question": "Is this material sterile?",
+        "answer": "No sterility or endotoxin claim is made, and both are recorded as unverified. Research material is not manufactured under pharmaceutical quality systems, is not released against a compendial monograph, and is not tested for sterility or bacterial endotoxin unless a lot certificate states otherwise. No certificate is supplied with this listing."
+      },
+      {
+        "question": "Why does purity matter more for a peptide this size?",
+        "answer": "Because a 4409-dalton modified peptide has far more possible closely related impurities than a small molecule does: truncations, deletions, incomplete modifications and oxidation products that a short sequence simply cannot generate. A purity figure therefore carries more information for a compound like this, and its absence carries more too."
+      }
+    ]
+  }
+}

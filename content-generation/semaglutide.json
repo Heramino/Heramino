@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data (see unverified[]).",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "semaglutide",
+    "regulatory_class": "APPROVED HUMAN DRUG - compliance section written specifically; RUO boilerplate does not apply",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "60.49"
+      },
+      {
+        "variant": "10mg",
+        "price_usd": "76.99"
+      },
+      {
+        "variant": "20mg",
+        "price_usd": "104.49"
+      },
+      {
+        "variant": "30mg",
+        "price_usd": "131.99"
+      }
+    ],
+    "note": "Price, SKU, stock, variants and categories are reference only. NOT part of this content payload.",
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "Semaglutide 5mg.png",
+        "upload_as": "amino-semaglutide-5mg.png"
+      },
+      {
+        "variant": "10mg",
+        "source_file": "Semaglutide 10mg.png",
+        "upload_as": "amino-semaglutide-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "20mg",
+        "source_file": "Semaglutide 20mg.png",
+        "upload_as": "amino-semaglutide-20mg.png"
+      },
+      {
+        "variant": "30mg",
+        "source_file": "Semaglutide 30mg.png",
+        "upload_as": "amino-semaglutide-30mg.png"
+      }
+    ],
+    "qc": {
+      "main_content_words": 2144,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and displays only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with bpc-157.json. Compliance section written independently because this molecule is an approved drug.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false,
+      "approved_drug_handled": "Approval status stated factually with brand names, per user decision 2026-11-09; explicit statement that approval does not extend to research material."
+    },
+    "references": [
+      "PMID 33068776 doi:10.1016/j.molmet.2020.101102 - Mol Metab - GLP-1 RAs state-of-the-art; class mechanisms, short vs long acting, tachyphylaxis",
+      "PMID 34305810 doi:10.3389/fendo.2021.645563 - Front Endocrinol - Safety of Semaglutide; SUSTAIN/PIONEER, GI effects, cholelithiasis, retinopathy monitoring",
+      "PMID 36050763 doi:10.1186/s12933-022-01604-7 - Cardiovasc Diabetol - tirzepatide dual GIP/GLP-1; head-to-head vs semaglutide 1.0mg; open GIP mechanism question",
+      "PubChem CID 56843331 - formula C187H291N45O59, MW ~4114 g/mol",
+      "CAS 910463-68-2",
+      "FDA GSRS/GINAS semaglutide record; FDA approval Dec 2017 (T2D), Jun 2021 (chronic weight management); oral formulation approved"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for 5/10/20/30 mg presentations - no data supplied",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset",
+      "Sterility and endotoxin content - not established for research material; explicitly stated as unverified on the page"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to confirm what the molecule is, how it differs from tirzepatide and retatrutide, and what its regulatory status means for research supply.",
+    "primary_keyword": "semaglutide",
+    "secondary_keywords": [
+      "semaglutide research peptide",
+      "GLP-1 receptor agonist",
+      "semaglutide molecular weight",
+      "semaglutide molecular formula",
+      "semaglutide research use only",
+      "GLP-1 analogue peptide"
+    ],
+    "long_tail_keywords": [
+      "what is semaglutide and how does it work",
+      "semaglutide molecular formula C187H291N45O59",
+      "semaglutide molecular weight 4114",
+      "semaglutide vs tirzepatide difference",
+      "semaglutide vs retatrutide receptor targets",
+      "is semaglutide FDA approved",
+      "semaglutide CAS number 910463-68-2",
+      "why is semaglutide long acting albumin binding",
+      "research grade semaglutide purity verification",
+      "difference between research semaglutide and Ozempic"
+    ],
+    "semantic_terms": [
+      "incretin",
+      "GLP-1 receptor",
+      "DPP-4",
+      "acylation",
+      "albumin binding",
+      "C18 diacid",
+      "AIB substitution",
+      "gastric emptying",
+      "glucagon suppression",
+      "glucose-dependent insulin secretion",
+      "SUSTAIN",
+      "PIONEER",
+      "cholelithiasis",
+      "lyophilised",
+      "reverse-phase HPLC",
+      "high-resolution mass spectrometry"
+    ],
+    "name_variations": [
+      "semaglutide",
+      "GLP-1 analogue",
+      "Ozempic (brand)",
+      "Wegovy (brand)",
+      "Rybelsus (brand)",
+      "NN9535"
+    ],
+    "informational_queries": [
+      "how does semaglutide work",
+      "semaglutide mechanism of action",
+      "semaglutide vs tirzepatide",
+      "is semaglutide a peptide or protein",
+      "semaglutide side effects literature"
+    ],
+    "commercial_queries": [
+      "buy semaglutide research peptide",
+      "semaglutide 5mg 10mg 20mg 30mg",
+      "semaglutide certificate of analysis"
+    ],
+    "cannibalisation_check": "Distinct from /product/glp-1trz (tirzepatide, dual GIP/GLP-1) and /product/glp-3rta (retatrutide, triple agonist). This page owns semaglutide identity and the single-target GLP-1 intent. The comparison FAQ here must link out rather than duplicate those pages primary keywords.",
+    "h1": "Driven by CMS name field; renders as \"Semaglutide\" after extractDosageFromName() strips the dosage suffix."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. These are placement recommendations for the page template and editorial reference. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced directly in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/product/glp-1trz",
+        "anchor": "GLP-1TRZ (tirzepatide)",
+        "rationale": "The primary comparison molecule; supports the high-volume semaglutide vs tirzepatide query.",
+        "verified": true
+      },
+      {
+        "route": "/product/glp-3rta",
+        "anchor": "GLP-3RTA (retatrutide)",
+        "rationale": "Completes the single/dual/triple agonist comparison set.",
+        "verified": true
+      },
+      {
+        "route": "/product/cagrilintide",
+        "anchor": "Cagrilintide",
+        "rationale": "Amylin analogue studied in combination with semaglutide; a genuine research adjacency.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Directly useful given the fill-mass vs peptide-content discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement, important for an approved-drug molecule.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries the general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Commercial promotion unrelated to the research intent of this page; inappropriate adjacency for an approved-drug molecule."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Semaglutide | GLP-1 Agonist, Approved Medicines Exist | Heramino",
+    "seoDescription": "Semaglutide is a GLP-1 receptor agonist, CAS 910463-68-2, MW ~4114. Approved since 2017; this research material is not an approved product.",
+    "description": "Semaglutide is a long-acting GLP-1 receptor agonist. PubChem records it as CID 56843331, formula C187H291N45O59, molecular weight approximately 4114, CAS 910463-68-2. It was approved by the FDA in December 2017 for type 2 diabetes and in June 2021 for chronic weight management, with an oral formulation also approved. The material supplied here is research-grade and is not an approved product. Supplied for laboratory research use only.",
+    "productDetailsTitle": "A Long-Acting Analogue, and What That Engineering Buys",
+    "productDetailsDescription": "Semaglutide is a modified analogue of glucagon-like peptide-1, engineered for an extended duration of action. PubChem records it as CID 56843331, formula C187H291N45O59, molecular weight approximately 4114, CAS 910463-68-2. The formula contains no sulfur, so there is no disulfide bridge to reduce.\n\nNative GLP-1 has a half-life of a couple of minutes, because the enzyme dipeptidyl peptidase-4 cleaves it almost immediately. Any useful GLP-1 agonist therefore has to solve that problem first, and the distinction between short-acting and long-acting agents in this class is a central theme of its pharmacology. A review in Molecular Metabolism (PMID 33068776) covers GLP-1 receptor agonist mechanisms, the difference between short- and long-acting agents, and tachyphylaxis.\n\nThat last term is worth drawing out, because it is the part of the class pharmacology most often left out of summaries. Tachyphylaxis is a diminishing response to continued exposure. For GLP-1 agonists it applies particularly to the gastric-emptying effect: slowed gastric emptying contributes to early satiety and to nausea, and with sustained exposure that component attenuates while others persist. So the effects of a long-acting agent are not simply a steady version of a short-acting one's; the balance between its mechanisms shifts over time. Short- and long-acting agents in this class are genuinely different pharmacological propositions rather than the same drug at different intervals.\n\nThis product belongs to the small group in this catalogue where approved medicines containing the same active compound already exist. That changes what research-grade material means. For an investigational compound, research material is the only form available. Here a regulator-reviewed product exists, manufactured under pharmaceutical quality systems with established labelling, and this material is not it.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10, 20 and 30 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here. Sterility and endotoxin content are not established for research material and are explicitly unverified. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "The Safety Literature, Including the Parts That Require Monitoring",
+    "researchFocusDescription": "Semaglutide has one of the largest clinical evidence bases of any compound discussed in this catalogue. The useful thing to report is not its efficacy, which is well established and widely summarised, but the safety findings that accompany it, because those are routinely omitted.\n\nA review in Frontiers in Endocrinology (PMID 34305810) on the safety of semaglutide draws on the SUSTAIN and PIONEER programmes and identifies several specific areas. Gastrointestinal effects are the most common, which follows directly from the gastric-emptying mechanism. Cholelithiasis appears as a concern, consistent with what is seen generally where substantial and rapid weight reduction occurs. And retinopathy monitoring is identified as a consideration.\n\nThe retinopathy point deserves particular attention because it is counterintuitive and therefore easy to dismiss. A rapid improvement in glycaemic control can be associated with worsening of existing diabetic retinopathy, which means that an intervention working well on its primary endpoint can transiently worsen a complication. That is why monitoring rather than reassurance is the recommendation. It is also a good illustration of why an efficacy headline and a safety profile have to be read together: the mechanism producing the benefit is implicated in the risk.\n\nFor comparative context, a review in Cardiovascular Diabetology (PMID 36050763) covers tirzepatide as a dual GIP and GLP-1 co-agonist and includes a head-to-head comparison against semaglutide 1.0 mg, with the contribution of the GIP component noted as an open mechanistic question. A head-to-head trial is the strongest form of comparison, and it is worth noting that the comparator dose matters: results against semaglutide 1.0 mg do not automatically describe how the two compare at other doses.\n\nThe regulatory history is itself informative about the evidence. FDA approval came in December 2017 for type 2 diabetes and in June 2021 for chronic weight management, with an oral formulation also approved. Three and a half years separate the two indications, and that interval represents the additional trial programme required to support the second. Approval for one indication does not carry across to another, and an oral formulation required its own review because bioavailability for a peptide of this size by that route is a substantial pharmaceutical problem in its own right.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Research Material Against an Approved Standard",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And sterility and endotoxin content, which are not established for research material and are explicitly stated as unverified here.\n\nThose gaps carry particular weight because a benchmark exists. The active ingredient in an approved semaglutide product is released against a pharmaceutical specification covering identity, assay, related substances, sterility and endotoxin, under a quality system subject to regulatory inspection. Research-grade material is not. The difference is not how carefully the same thing was made; it is the difference between material with a documented specification and material without one. Nothing on this page asserts equivalence to an approved product.\n\nRelated-substance control is also a substantial undertaking for a modified peptide of this size. A molecule of around 4114 daltons admits far more closely related impurities than a short peptide does, including truncations, deletions and incomplete modifications, and some of them elute close to the main peak. That is why an approved product's specification addresses them explicitly and why the absence of any purity figure here is a meaningful gap rather than a formality.\n\nHeramino has not performed independent laboratory testing or manufacturing validation on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Approved Medicines Exist, and This Is Not One of Them",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nSemaglutide is an approved human medicine. The FDA approved it in December 2017 for type 2 diabetes and in June 2021 for chronic weight management, and an oral formulation is also approved. Approved products have regulator-reviewed labelling, established dosing and titration schedules, a characterised adverse-effect profile, contraindications, interaction information, monitoring requirements and ongoing post-marketing surveillance.\n\nThe material supplied here is not an approved product and is not a substitute for one. It has not been manufactured under pharmaceutical quality systems, has not been released against a regulatory specification, has not been tested for sterility or bacterial endotoxin, and carries no approved labelling. The existence of approved medicines containing the same active compound transfers none of those assurances to this material. Someone who needs semaglutide needs an approved product, obtained on prescription through a regulated supply chain, with the clinical oversight that accompanies it.\n\nThat oversight is not a formality for this class. The published safety literature identifies gastrointestinal effects, cholelithiasis and the need for retinopathy monitoring, the last because rapid glycaemic improvement can transiently worsen existing diabetic retinopathy. Approved products carry specific titration schedules partly to manage tolerability. None of that labelling information is reproduced here, and this page is not a source for it.\n\nType 2 diabetes and obesity are serious conditions requiring clinical management, and approved treatments for both exist.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The 1.0 mg figure in the research description above is a reported comparator dose from a trial, and the vial quantities are fill masses; neither is a dose.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician.",
+    "faqs": [
+      {
+        "question": "What is semaglutide?",
+        "answer": "A modified long-acting analogue of glucagon-like peptide-1 acting as a GLP-1 receptor agonist. PubChem records it as CID 56843331, formula C187H291N45O59, molecular weight approximately 4114, CAS 910463-68-2. It is an approved human medicine, and the material supplied here is research-grade rather than an approved product."
+      },
+      {
+        "question": "Why does a GLP-1 analogue need modifying?",
+        "answer": "Because native GLP-1 has a half-life of a couple of minutes: dipeptidyl peptidase-4 cleaves it almost immediately. Any useful agonist in this class has to solve that first, which is why the distinction between short-acting and long-acting agents is central to the class pharmacology."
+      },
+      {
+        "question": "What is tachyphylaxis and why does it matter?",
+        "answer": "A diminishing response to continued exposure. For GLP-1 agonists it applies particularly to slowed gastric emptying, which contributes to early satiety and nausea and attenuates with sustained exposure while other effects persist. So a long-acting agent is not a steady version of a short-acting one; the balance between its mechanisms shifts over time."
+      },
+      {
+        "question": "What safety findings are documented?",
+        "answer": "A review in Frontiers in Endocrinology (PMID 34305810) drawing on SUSTAIN and PIONEER identifies gastrointestinal effects as most common, which follows from the gastric-emptying mechanism, alongside cholelithiasis and the need for retinopathy monitoring."
+      },
+      {
+        "question": "Why is retinopathy monitoring recommended?",
+        "answer": "Because rapid improvement in glycaemic control can be associated with worsening of existing diabetic retinopathy. That makes it counterintuitive and easy to dismiss: an intervention succeeding on its primary endpoint can transiently worsen a complication, which is why monitoring rather than reassurance is the recommendation."
+      },
+      {
+        "question": "How does it compare with tirzepatide?",
+        "answer": "A review in Cardiovascular Diabetology (PMID 36050763) covers tirzepatide as a dual GIP and GLP-1 co-agonist and includes a head-to-head against semaglutide 1.0 mg. The comparator dose matters: results against 1.0 mg do not automatically describe how the two compare at other doses."
+      },
+      {
+        "question": "Why were there two separate approvals?",
+        "answer": "Because an approval covers an indication, not a molecule. December 2017 was for type 2 diabetes and June 2021 for chronic weight management, and the three and a half years between them represent the additional trial programme required for the second. The oral formulation also needed its own review."
+      },
+      {
+        "question": "Is this material the same as the approved medicine?",
+        "answer": "No. It has not been manufactured under pharmaceutical quality systems, has not been released against a regulatory specification, has not been tested for sterility or endotoxin, and carries no approved labelling. The existence of approved products containing the same compound transfers none of those assurances to this material."
+      },
+      {
+        "question": "Why does purity matter for a peptide this size?",
+        "answer": "Because a modified peptide of around 4114 daltons admits far more closely related impurities than a short one: truncations, deletions and incomplete modifications, some eluting close to the main peak. An approved product's specification addresses those explicitly, which is why the absence of any purity figure here is a meaningful gap."
+      },
+      {
+        "question": "What do the vial quantities mean?",
+        "answer": "Fill masses, not statements of peptide content and not doses. Salt form and counter-ion content are unverified and both affect molar calculations, so a molar quantity should be derived from analysis of the lot. Sterility and endotoxin content are also explicitly unverified."
+      }
+    ]
+  }
+}

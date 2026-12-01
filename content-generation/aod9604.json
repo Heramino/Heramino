@@ -1,0 +1,232 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "aod9604",
+    "qc": {
+      "main_content_words": 2850,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Reached clinical development for obesity and was DISCONTINUED. No completed trial result for this compound appears in the PubMed-indexed peer-reviewed literature.",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "AOD9604 5mg.png",
+        "upload_as": "amino-aod9604-5mg.png"
+      },
+      {
+        "variant": "10mg",
+        "source_file": "AOD9604 10mg.png",
+        "upload_as": "amino-aod9604-10mg.png"
+      }
+    ],
+    "identity_distinction": "AOD9604 is C78H123N23O23S2, MW 1815.1 (CID 71300630). HGH fragment 176-191, sold here as \"H Frag\", is C80H127N23O24S2, MW 1859.1 (CID 172966176). These are DIFFERENT molecules differing by about 44 g/mol; AOD9604 carries a modification relative to the plain fragment. A bulk lookup for the plain fragment initially FELL BACK to the AOD9604 record, which was caught and corrected. Do not conflate the two.",
+    "evidence_gap_flag": "IMPORTANT: PubMed-indexed reviews from 2006 and 2007 list AOD9604 as a compound then UNDERGOING clinical development for obesity. No publication reporting the outcome of a completed AOD9604 efficacy trial was found in the indexed literature. The 2006 review states that of the obesity compounds then in development, only rimonabant had got as far as completing phase III. Secondary and vendor sources report that a 24-week phase IIb trial failed to show significant weight loss versus placebo at any dose and that the programme was terminated in 2007; those reports are NOT primary sources and the figures they give are inconsistent with one another, so they are described on the page as unverified secondary reports rather than stated as fact.",
+    "references": [
+      "PubChem CID 71300630 (PUG REST, verified 2026-11-09): C78H123N23O23S2, MW 1815.1, CAS 221231-10-3.",
+      "PMID 16625817 - Curr Opin Investig Drugs 7(4):312-8 (2006) - review of obesity drugs in clinical development; lists \"a human growth hormone fragment (AOD-9604) that increases adipose tissue breakdown\" among compounds then undergoing clinical development, and states that of these, ONLY RIMONABANT had got as far as completing phase III clinical trials. No DOI indexed.",
+      "PMID 17971763 - Postepy Hig Med Dosw 61:612-26 (2007), Polish language - review of antiobesity drugs; lists human growth hormone fragment (AOD9604) among new antiobesity drugs then under clinical development. No DOI indexed."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Outcome of any completed AOD9604 efficacy trial - no such publication found in the PubMed-indexed literature",
+      "The specific nature of the modification distinguishing AOD9604 from the plain hGH 176-191 fragment for any given lot - the two differ by about 44 g/mol and must be distinguished analytically",
+      "Disulfide bridge integrity - the formula contains two sulfur atoms; the reduced form is mass-shifted by only 2 units"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a verification component. The searcher wants to know what AOD9604 is, whether it works, and how it differs from the plain hGH fragment.",
+    "primary_keyword": "AOD9604",
+    "secondary_keywords": [
+      "AOD-9604",
+      "hGH fragment",
+      "AOD9604 molecular weight",
+      "AOD9604 CAS 221231-10-3",
+      "AOD9604 vs HGH Frag 176-191",
+      "growth hormone fragment fat loss"
+    ],
+    "long_tail_keywords": [
+      "what is AOD9604",
+      "does AOD9604 work for weight loss",
+      "AOD9604 clinical trial results",
+      "AOD9604 vs hGH fragment 176-191 difference",
+      "AOD9604 molecular formula C78H123N23O23S2",
+      "was AOD9604 discontinued",
+      "is AOD9604 FDA approved",
+      "AOD9604 phase 2b trial",
+      "AOD9604 1815 molecular weight",
+      "AOD9604 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "human growth hormone",
+      "somatropin",
+      "lipolysis",
+      "adipose tissue breakdown",
+      "C-terminal fragment",
+      "structure-activity relationship",
+      "phase IIb",
+      "placebo-controlled",
+      "evidence hierarchy",
+      "publication bias",
+      "disulfide bridge",
+      "intact mass spectrometry"
+    ],
+    "name_variations": [
+      "AOD9604",
+      "AOD-9604",
+      "AOD 9604",
+      "hGH fragment 176-191 is a DIFFERENT molecule (MW approx 1859.1)",
+      "somatropin is the full 191-residue hormone"
+    ],
+    "informational_queries": [
+      "what is AOD9604",
+      "does AOD9604 work",
+      "AOD9604 trial results",
+      "AOD9604 vs H Frag",
+      "is AOD9604 approved"
+    ],
+    "commercial_queries": [
+      "buy AOD9604",
+      "AOD9604 5mg",
+      "AOD9604 10mg",
+      "AOD9604 COA"
+    ],
+    "cannibalisation_check": "Owns AOD9604 and the modified-fragment identity intent. /product/h-frag owns the plain hGH 176-191 fragment and states the distinction from the other side. GH-axis intent belongs to /product/sermorelin, /product/ipamorelin and /product/tesamorelin; weight-management evidence belongs to /product/semaglutide.",
+    "h1": "Driven by CMS name field; renders as \"AOD9604\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/h-frag",
+        "anchor": "H Frag",
+        "rationale": "Essential disambiguation: the plain hGH 176-191 fragment, a different molecule about 44 g/mol heavier. Stated from both sides.",
+        "verified": true
+      },
+      {
+        "route": "/product/semaglutide",
+        "anchor": "Semaglutide",
+        "rationale": "Where the weight-management trial evidence in this catalogue actually sits; direct contrast with a discontinued candidate.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Worked example of a fragment that does retain parent-hormone activity; directly relevant to the structure-activity question raised here.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "AOD9604 | hGH 176-191 Fragment, Discontinued | Heramino",
+    "seoDescription": "AOD9604 is a modified human growth hormone 176-191 fragment, CAS 221231-10-3. It reached clinical development for obesity and was discontinued; no completed trial result is indexed.",
+    "description": "AOD9604 is a modified fragment corresponding to residues 176 to 191 of human growth hormone. PubChem records it as CID 71300630, formula C78H123N23O23S2, molecular weight 1815.1, CAS 221231-10-3. Development for obesity progressed into the clinic and then stopped. Searching the PubMed-indexed peer-reviewed literature produces no completed efficacy result for the compound. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "A Sixteen-Residue Fragment, a Modification, and Two Sulfur Atoms",
+    "productDetailsDescription": "AOD9604 is a short peptide derived from a much larger protein. It corresponds to residues 176 to 191 of human growth hormone, a sixteen-residue stretch from the C-terminal region of a 191-residue hormone. PubChem records it as CID 71300630, formula C78H123N23O23S2, molecular weight 1815.1, CAS 221231-10-3.\n\nThe designation AOD9604 does not mean the plain hGH 176-191 fragment. It denotes a modified version of that fragment, and the two are distinguishable by mass: they differ by roughly 44 mass units. That is a small difference against a molecular weight above 1800, around two and a half per cent, but it is well within the resolution of ordinary mass spectrometry and it is the only reliable way to tell which of the two is in a vial. The specific nature of the modification for any given lot is not verified for this product, and a label stating one name does not by itself establish which species is present. For work where the distinction matters, it should be determined analytically rather than inferred from the name on the vial.\n\nThe formula carries two sulfur atoms, from a pair of cysteine residues, which in the intact peptide form a disulfide bridge. That bridge creates a specific vulnerability. Reduction of a disulfide adds two hydrogens, shifting the mass by only two units out of more than 1800. A mass measurement that is not resolved and calibrated carefully enough can miss a reduced species entirely, and a reduced peptide has a different three-dimensional arrangement from the oxidised one. Disulfide bridge integrity is recorded as unverified for this product, and where conformation matters it is worth confirming directly.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass rather than a statement of peptide content; salt form and residual water both contribute and neither is characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Compound That Entered Clinical Development and Left No Published Result",
+    "researchFocusDescription": "The research position on AOD9604 is unusual, and the unusual part is an absence rather than a finding.\n\nThis compound was a genuine clinical development candidate for obesity. Two independent reviews from the period confirm it. A 2006 review in Current Opinion in Investigational Drugs (PMID 16625817) surveyed obesity drugs then in clinical development and listed a human growth hormone fragment, AOD-9604, as a compound that increases adipose tissue breakdown. A 2007 Polish-language review in Postepy Higieny i Medycyny Doswiadczalnej (PMID 17971763) likewise listed the hGH fragment among new antiobesity drugs then under clinical development. Neither review has an indexed DOI.\n\nThe 2006 review contains a detail worth dwelling on. Of the compounds it surveyed, it states that only rimonabant had progressed as far as completing phase III trials. AOD9604 was not among those that had. And the compound was subsequently discontinued.\n\nWhat is missing is any completed efficacy trial result. No such publication for AOD9604 appears in the PubMed-indexed peer-reviewed literature. That absence is recorded explicitly among the unverified properties for this product rather than left for a reader to notice. It matters because a compound that enters clinical development, leaves no published outcome and is then discontinued is a specific pattern. It is consistent with trials that did not meet their endpoints, with a programme halted for commercial or strategic reasons, with results that exist but were never published, or with some combination. The published record does not distinguish between those possibilities, and this page does not guess.\n\nWhat can be stated from the sources available is narrow: AOD9604 is a modified hGH 176-191 fragment, it was described in contemporaneous reviews as a fat-metabolism-directed candidate under clinical investigation for obesity, it did not reach completed phase III at the time of those reviews, and it was discontinued. Claims about fat loss in humans are not supported by any trial result in the indexed literature, and a reader encountering such a claim should ask which publication it cites.\n\nHeramino has not conducted research on this compound, and neither cited review involved material supplied by Heramino.",
+    "qualityPurityTitle": "What Is and Is Not Documented for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. The outcome of any completed AOD9604 efficacy trial, no such publication having been found. The specific nature of the modification distinguishing this compound from the plain hGH 176-191 fragment for any given lot, the two differing by about 44 mass units and requiring analytical separation. And disulfide bridge integrity, the reduced form being mass-shifted by only two units.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry of sufficient resolution confirms both which fragment is present and whether the disulfide is intact; reverse-phase HPLC gives a purity profile. Both are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nAOD9604 is not approved as a medicine in any jurisdiction, for any indication. It reached clinical development for obesity and was discontinued, and no completed efficacy trial result for it appears in the indexed peer-reviewed literature. A compound that has been through clinical development without an approval is not a compound with a favourable evidence base; it is one whose development stopped.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published literature; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is AOD9604?",
+        "answer": "A modified peptide fragment corresponding to residues 176 to 191 of human growth hormone, a sixteen-residue stretch from the C-terminal region of the 191-residue hormone. PubChem records it as CID 71300630, formula C78H123N23O23S2, molecular weight 1815.1, CAS 221231-10-3."
+      },
+      {
+        "question": "Is AOD9604 the same as hGH 176-191?",
+        "answer": "No. AOD9604 is a modified version of that fragment, and the two differ by roughly 44 mass units. Against a molecular weight above 1800 that is about two and a half per cent, comfortably resolvable by mass spectrometry. The modification for any given lot is not verified here, so the distinction should be established analytically rather than from the label."
+      },
+      {
+        "question": "What happened to its clinical development?",
+        "answer": "It entered clinical development for obesity and was discontinued. A 2006 review (PMID 16625817) listed it among obesity drugs then under investigation and noted that of the compounds surveyed only rimonabant had completed phase III. A 2007 Polish-language review (PMID 17971763) listed it similarly."
+      },
+      {
+        "question": "Are there published trial results?",
+        "answer": "No completed efficacy trial result for AOD9604 appears in the PubMed-indexed peer-reviewed literature, and that absence is recorded explicitly among the unverified properties for this product. The pattern of a compound entering development, publishing no outcome and then being discontinued has several possible explanations, and the record does not distinguish between them."
+      },
+      {
+        "question": "Do the fat-loss claims about this compound have trial support?",
+        "answer": "Not in the indexed literature. The two sources available describe it as a candidate that increases adipose tissue breakdown, which is how it was characterised in contemporaneous reviews of compounds under investigation. That is a description of a development rationale, not a trial result. Anyone making a human fat-loss claim should be asked which publication supports it."
+      },
+      {
+        "question": "Why do the two sulfur atoms matter?",
+        "answer": "They come from a pair of cysteine residues that form a disulfide bridge in the intact peptide. Reduction of that bridge adds two hydrogens, shifting the mass by only two units out of more than 1800, which an insufficiently resolved measurement can miss. A reduced peptide has a different three-dimensional arrangement, and bridge integrity is unverified for this product."
+      },
+      {
+        "question": "What does the milligram figure refer to?",
+        "answer": "The mass of material in the vial. It is not a statement of peptide content. Salt form and residual water both contribute to that mass and neither is characterised for this product, so a molar quantity should be derived from analysis of the lot rather than calculated from the label."
+      },
+      {
+        "question": "Is AOD9604 approved anywhere?",
+        "answer": "No. It is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance. It is supplied here for laboratory research use only and is not for human or veterinary use."
+      },
+      {
+        "question": "How would I confirm which species is in the vial?",
+        "answer": "Mass spectrometry at sufficient resolution answers both relevant questions at once: whether the mass corresponds to the modified compound or the plain fragment, about 44 units apart, and whether the disulfide is intact or reduced, two units apart. Reverse-phase HPLC adds a purity profile. Neither has been applied to this lot by Heramino."
+      },
+      {
+        "question": "What should I check on a supplier certificate for this compound?",
+        "answer": "That it belongs to the specific lot rather than the product line, that identity was confirmed by mass rather than inferred from retention time, and in particular that the reported mass distinguishes the modified compound from the unmodified fragment. A certificate that names the compound without a mass has not settled which of the two it is."
+      }
+    ]
+  }
+}

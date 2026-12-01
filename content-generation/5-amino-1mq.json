@@ -1,0 +1,225 @@
+{
+  "_meta": {
+    "status": "BLOCKED",
+    "status_reason": "THIN PRECLINICAL LITERATURE AND AN UNRESOLVED COUNTER-ION. A PubMed search for 5-amino-1-methylquinolinium returns THREE indexed records (re-verified 2026-11-11), all preclinical — two mouse studies and one cell-line study — and no human clinical trial. The blocking issue is composition, not the literature: the verified PubChem record is for a CATION (C10H11N2+, 159.21). A cation cannot be supplied alone; it must be paired with a counter-anion whose identity is not stated. Because the counter-anion can be a large fraction of the vial mass, neither the molar content of the 150 mg presentation nor the identity of the supplied salt can be determined from available information.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "5-amino-1mq",
+    "qc": {
+      "main_content_words": 3209,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. No human clinical trial of this compound was identified.",
+    "variants_from_csv": [
+      {
+        "variant": "150mg",
+        "price_usd": "84.70"
+      }
+    ],
+    "images": [
+      {
+        "variant": "150mg",
+        "source_file": "5-Amino-1MQ 150mg.png",
+        "upload_as": "amino-5-amino-1mq-150mg.png"
+      }
+    ],
+    "counter_ion_arithmetic": "The verified species is the CATION C10H11N2+ at 159.21. If the supplied salt is the iodide - a common form for quaternary quinolinium compounds - the salt formula weight would be approximately 159.21 + 126.90 = 286.1, meaning the active cation is only about 56 per cent of the supplied mass. On that interpretation a nominal 150 mg of salt contains roughly 83 mg of cation. This is ARITHMETIC from the verified cation formula plus the atomic weight of iodine, offered to illustrate the scale of the problem; the actual counter-anion for this product is NOT stated and is NOT verified. No specific salt is asserted.",
+    "references": [
+      "PubChem CID 950107 (PUG REST, verified 2026-11-09, matched name \"5-amino-1-methylquinolinium\"): C10H11N2+, MW 159.21, CAS 685079-15-6. Note the trailing \"+\" - this record is a CATION.",
+      "Direct PubMed search for \"5-amino-1-methylquinolinium\" returns THREE indexed records (re-verified 2026-11-11); the same three are returned when combined with NNMT, adipocyte or obesity terms. All three are preclinical: PMID 35013352 doi:10.1038/s41598-021-03670-5 (Sci Rep 2022 — cecal microbiome of diet-induced obese mice; adiposity and weight loss with 5-amino-1-methylquinolinium plus low-fat diet stated in the abstract opening as background); PMID 39067875 doi:10.1136/jitc-2024-009281 (J Immunother Cancer 2024 — 5-amino-1-methylquinolinium IODIDE reduced tumour growth and enhanced anti-PD-L1 apoptotic effect in mouse urothelial bladder cancer models); PMID 33645410 doi:10.1080/01443615.2020.1854696 (J Obstet Gynaecol 2021 — in vitro; 5MQ inhibited HeLa proliferation, reduced phospho-Akt and SIRT1). No human clinical trial identified. Assessed from PubMed records and abstracts; full texts NOT read. CORRECTION: an earlier version of this entry stated the search returned ZERO records. That was inaccurate.",
+      "PMID 34704059 doi:10.1039/d1cb00134e - RSC Chem Biol 2(5):1546-1555 - on NNMT as a target: \"The complexity of the role of NNMT in healthy and disease states is slowly being elucidated and provides an indication that NNMT may be an interesting therapeutic target for a variety of diseases including cancer, diabetes, and obesity.\" Notes that most NNMT inhibitors described to date are structurally related to one or both of its substrates. Reports macrocyclic peptide inhibitors with IC50 values as low as 229 nM that are NONCOMPETITIVE with either SAM or nicotinamide, indicating possible allosteric inhibition.",
+      "PMID 36622754 doi:10.1158/1535-7163.MCT-22-0278 - Mol Cancer Ther 22(3):393-405 - NNMT identified as an FTO target linked to platinum response in ovarian cancer; treatment with an NNMT inhibitor or NNMT knockdown RESTORED SENSITIVITY to platinum in FTO-overexpressing cells. Demonstrates NNMT inhibition as a real pharmacological tool and that NNMT has cancer-relevant roles."
+    ],
+    "unverified": [
+      "COUNTER-ANION IDENTITY - the verified record is a cation; the supplied salt form is not stated. This determines what fraction of the 150 mg is active species and is the primary blocking issue.",
+      "Molar content of the 150 mg presentation - cannot be calculated without the counter-anion",
+      "Any human clinical trial outcome - none identified",
+      "Whether the three published preclinical findings apply to the material supplied here - two of the three indexed papers state no salt form and the third used the iodide; this product's salt form is not stated",
+      "Purity and organic-impurity profile - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Product-specific stability - no study supplied, none claimed"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a verification component. The searcher wants to know what 5-Amino-1MQ is, whether any evidence exists for it, and what NNMT inhibition means.",
+    "primary_keyword": "5-Amino-1MQ",
+    "secondary_keywords": [
+      "5-amino-1-methylquinolinium",
+      "NNMT inhibitor",
+      "5-Amino-1MQ molecular weight",
+      "5-Amino-1MQ CAS 685079-15-6",
+      "nicotinamide N-methyltransferase",
+      "5-Amino-1MQ salt form"
+    ],
+    "long_tail_keywords": [
+      "what is 5-Amino-1MQ",
+      "are there any 5-Amino-1MQ studies",
+      "5-Amino-1MQ molecular formula C10H11N2+",
+      "is 5-Amino-1MQ a cation or salt",
+      "5-Amino-1MQ iodide molecular weight",
+      "does 5-Amino-1MQ work",
+      "what does NNMT do",
+      "5-Amino-1MQ human trials",
+      "5-Amino-1MQ 150mg",
+      "5-Amino-1MQ certificate of analysis"
+    ],
+    "semantic_terms": [
+      "nicotinamide N-methyltransferase",
+      "NNMT",
+      "1-methylnicotinamide",
+      "S-adenosyl-L-methionine",
+      "NAD+ salvage pathway",
+      "methyl donor",
+      "quaternary ammonium cation",
+      "counter-anion",
+      "salt form",
+      "regioisomer",
+      "allosteric inhibitor",
+      "IC50",
+      "membrane permeability",
+      "transporter-mediated uptake",
+      "ion chromatography",
+      "elemental analysis"
+    ],
+    "name_variations": [
+      "5-Amino-1MQ",
+      "5-amino-1-methylquinolinium",
+      "5-Amino-1MQ iodide (one possible salt; not verified)",
+      "nicotinamide and 1-methylnicotinamide are the enzyme substrate and product, not this compound"
+    ],
+    "informational_queries": [
+      "what is 5-Amino-1MQ",
+      "does 5-Amino-1MQ work",
+      "5-Amino-1MQ studies",
+      "what is NNMT",
+      "5-Amino-1MQ mechanism"
+    ],
+    "commercial_queries": [
+      "buy 5-Amino-1MQ",
+      "5-Amino-1MQ 150mg",
+      "5-Amino-1MQ capsules",
+      "5-Amino-1MQ COA"
+    ],
+    "cannibalisation_check": "Owns 5-Amino-1MQ and the NNMT-inhibition intent, plus the cation-versus-salt verification intent. /product/nad owns NAD+ and salvage-pathway intent and is linked for the metabolic connection rather than restated; /product/semaglutide owns weight-management evidence.",
+    "h1": "Driven by CMS name field; renders as \"5-Amino-1MQ\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/nad",
+        "anchor": "NAD+",
+        "rationale": "The metabolic pathway this compound’s target feeds into; also the closest parallel for the charged-molecule membrane-permeability problem.",
+        "verified": true
+      },
+      {
+        "route": "/product/semaglutide",
+        "anchor": "Semaglutide",
+        "rationale": "Where the weight-management trial evidence in this catalogue actually sits; direct contrast with a compound having no retrievable literature.",
+        "verified": true
+      },
+      {
+        "route": "/product/aod9604",
+        "anchor": "AOD9604",
+        "rationale": "Other metabolic compound in the catalogue whose evidence base is an absence; parallel reasoning about unpublished results.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "5-Amino-1MQ | NNMT Inhibitor, Cation Salt Form Unstated | Heramino",
+    "seoDescription": "5-Amino-1MQ is a small-molecule NNMT inhibitor, CAS 685079-15-6. Three preclinical papers, no human trial, and a counter-anion question that affects every calculation.",
+    "description": "5-Amino-1MQ is a small molecule, not a peptide. PubChem records 5-amino-1-methylquinolinium as CID 950107, formula C10H11N2+, molecular weight 159.21, CAS 685079-15-6. The trailing plus sign is significant: the catalogued record is a cation, and the counter-anion of any supplied material is not stated. It is studied as an inhibitor of nicotinamide N-methyltransferase. Supplied for laboratory research use only. No clinical trial of the compound in humans could be found.",
+    "productDetailsTitle": "A Cation Without a Stated Counter-Anion, and Why That Blocks the Arithmetic",
+    "productDetailsDescription": "5-Amino-1MQ sits apart from most of this catalogue because it is not a peptide at all. It is a quinolinium small molecule: PubChem records 5-amino-1-methylquinolinium as CID 950107, formula C10H11N2+, molecular weight 159.21, CAS 685079-15-6.\n\nThe trailing plus sign on that formula is the most important detail on this page. The catalogued species is a cation, a permanently charged quaternary nitrogen centre, and a cation cannot be isolated on its own. Whatever is in a vial is a salt: the cation paired with some anion, which might be iodide, chloride, bromide or something else. The identity of that anion is not stated for this product, and it determines what fraction of the labelled mass is the active species.\n\nThe arithmetic makes the point. The cation itself is 159.21. An iodide pairs it with roughly 127 additional mass units, which would mean a little over half of a weighed sample is the species of interest. A chloride adds about 35, and the fraction rises above eighty per cent. Those two cases differ by a factor approaching 1.8 in molar content from the same mass on the same balance. Without the anion identity, a 150 mg figure cannot be converted into a molar quantity at all, and this is recorded as the primary blocking gap for this product rather than a footnote.\n\nThe gap also reaches the literature. Of the three indexed preclinical papers on this compound, two state no salt form and the third used the iodide specifically. Whether a published finding transfers to material of a different or unstated salt form is therefore an open question, not an assumption to make quietly.\n\nThis product ships as a solid sealed into a glass vial, at a nominal fill of 150 mg. That is a fill mass. Quaternary salts are commonly hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "NNMT as a Target: Three Preclinical Papers and No Human Data",
+    "researchFocusDescription": "Interest in this compound follows from interest in its target. Nicotinamide N-methyltransferase, NNMT, methylates nicotinamide using S-adenosylmethionine, placing it at the intersection of NAD metabolism and methyl-group handling. A review in RSC Chemical Biology (PMID 34704059) puts the case for the target carefully, describing the role of NNMT in healthy and disease states as slowly being elucidated and giving an indication that it may be an interesting therapeutic target in cancer, diabetes and obesity. That is a statement about promise, not about a validated mechanism.\n\nThe same review notes that most NNMT inhibitors described to date are structurally related to one or both of the enzyme's substrates, which is where 5-Amino-1MQ sits. It also reports macrocyclic peptide inhibitors with IC50 values as low as 229 nM that are non-competitive with either SAM or nicotinamide, pointing to possible allosteric inhibition. Those are different chemical tools; the figure belongs to them and not to this compound.\n\nThat NNMT inhibition is a usable pharmacological handle has independent support. Work in Molecular Cancer Therapeutics (PMID 36622754) identified NNMT as an FTO target linked to platinum response in ovarian cancer, and found that either an NNMT inhibitor or NNMT knockdown restored platinum sensitivity in FTO-overexpressing cells. The convergence of a chemical and a genetic approach is the kind of evidence that makes a target credible.\n\nOn the compound itself, a direct PubMed search returns three indexed records, all preclinical. A 2022 study in Scientific Reports (PMID 35013352) examined the cecal microbiome of diet-induced obese mice, with adiposity and weight loss on 5-amino-1-methylquinolinium plus a low-fat diet stated as background in the abstract. A 2024 study in the Journal for ImmunoTherapy of Cancer (PMID 39067875) reported that the iodide salt reduced tumour growth and enhanced the apoptotic effect of anti-PD-L1 in mouse urothelial bladder cancer models. A 2021 in vitro study in the Journal of Obstetrics and Gynaecology (PMID 33645410) found inhibition of HeLa proliferation with reduced phospho-Akt and SIRT1. These were assessed from PubMed records and abstracts; full texts were not read.\n\nNo clinical trial of the compound in humans could be found. The body-composition claims that circulate about it rest on rodent work, and the one indexed obesity-adjacent paper is a microbiome study in which the weight observation is framed as background.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. The counter-anion identity, which is the primary blocking gap and determines what fraction of the labelled mass is the active cation. The molar content of the 150 mg presentation, which cannot be calculated without that anion. Any human clinical trial outcome, none having been identified. Whether the three published preclinical findings apply to material of this salt form, given that two of those papers state no salt form and the third used the iodide. The purity and organic-impurity profile. And product-specific stability, for which no study has been performed.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Methods named here are ones a researcher might apply rather than ones applied to this lot: mass spectrometry to confirm the cation, reverse-phase HPLC for an organic purity profile, and ion chromatography or elemental analysis to establish the anion.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\n5-Amino-1MQ is not approved as a medicine in any jurisdiction, for any indication. No human clinical trial of it was identified, which means there is no human safety dataset: no established tolerability, no characterised adverse-effect profile and no dose-ranging information of any kind. The published work is in rodents and in cell culture.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid chemical powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is 5-Amino-1MQ?",
+        "answer": "A quinolinium small molecule rather than a peptide, studied as an inhibitor of nicotinamide N-methyltransferase. PubChem records 5-amino-1-methylquinolinium as CID 950107, formula C10H11N2+, molecular weight 159.21, CAS 685079-15-6. It is not approved as a medicine in any jurisdiction."
+      },
+      {
+        "question": "Why does the formula end in a plus sign?",
+        "answer": "Because the catalogued species is a cation, with a permanently charged quaternary nitrogen. A cation cannot exist in isolation, so any material in a vial is a salt of it paired with some anion. The identity of that anion is not stated for this product, and it is the single most consequential gap on this page."
+      },
+      {
+        "question": "How much does the counter-anion change the calculation?",
+        "answer": "Substantially. The cation is 159.21. An iodide adds roughly 127 mass units, so a little over half of a weighed sample would be the active species; a chloride adds about 35 and the fraction exceeds eighty per cent. The same mass can therefore differ in molar content by close to a factor of 1.8 depending on the anion."
+      },
+      {
+        "question": "Is there any human trial evidence?",
+        "answer": "No clinical trial of the compound in humans could be found. That means no human safety data, no tolerability information and no dose-ranging data exist for it in the indexed literature. The three published studies are in mice and in cell culture, and the body-composition claims circulating about this compound rest on that rodent work."
+      },
+      {
+        "question": "What do the three published studies actually report?",
+        "answer": "A 2022 Scientific Reports paper (PMID 35013352) studied the cecal microbiome of diet-induced obese mice, with the weight and adiposity observation stated as background. A 2024 paper (PMID 39067875) reported the iodide salt reducing tumour growth and enhancing anti-PD-L1 apoptotic effect in mouse bladder cancer models. A 2021 in vitro study (PMID 33645410) found inhibition of HeLa proliferation with reduced phospho-Akt and SIRT1."
+      },
+      {
+        "question": "Does the published work apply to this material?",
+        "answer": "That cannot be assumed. Two of the three indexed papers state no salt form, and the third used the iodide specifically. Since this product's salt form is not stated, whether a published result transfers to it is an open question. It is recorded among the unverified properties rather than treated as settled."
+      },
+      {
+        "question": "What is NNMT and why is it a target of interest?",
+        "answer": "Nicotinamide N-methyltransferase methylates nicotinamide using S-adenosylmethionine, placing it between NAD metabolism and methyl-group handling. A review in RSC Chemical Biology (PMID 34704059) describes it as a potentially interesting therapeutic target in cancer, diabetes and obesity while noting that its role is still being elucidated."
+      },
+      {
+        "question": "Is NNMT inhibition established as a real pharmacological effect?",
+        "answer": "There is reasonable support for the target, if not for this specific compound. Work in Molecular Cancer Therapeutics (PMID 36622754) found that either an NNMT inhibitor or NNMT knockdown restored platinum sensitivity in FTO-overexpressing ovarian cancer cells. Agreement between a chemical and a genetic approach is the kind of convergence that makes a target credible."
+      },
+      {
+        "question": "Is the 229 nM IC50 figure a figure for this compound?",
+        "answer": "No. That value belongs to macrocyclic peptide inhibitors reported in the RSC Chemical Biology review, which were non-competitive with both SAM and nicotinamide and may act allosterically. They are a different class of chemical tool. No potency figure for 5-Amino-1MQ is stated on this page."
+      },
+      {
+        "question": "How should identity and content be established in the laboratory?",
+        "answer": "Mass spectrometry confirms the cation at 159.21. Reverse-phase HPLC gives an organic purity profile. For the question that actually blocks the arithmetic, the anion, ion chromatography or elemental analysis is the direct route. None of these has been applied to this lot by Heramino."
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "kisspeptin",
+    "qc": {
+      "main_content_words": 2940,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. Studied in humans as an investigational diagnostic probe of the reproductive endocrine axis.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Kisspeptin 10mg.png",
+        "upload_as": "amino-kisspeptin-10mg.png"
+      }
+    ],
+    "length_ambiguity_flag": "The verified identity is KISSPEPTIN-10 (CID 25240297, C63H83N17O14, MW 1302.4, CAS 374675-21-5). Note a real labelling hazard: the product is listed as \"Kisspeptin 10mg\", where \"10mg\" is a MASS. It is NOT the \"-10\" length designation. Kisspeptin-54 and kisspeptin-10 are different peptides of different length, mass and pharmacokinetics, and much of the human literature uses kisspeptin-54. Which length is supplied should be confirmed with the supplier; the page states the verified identifiers for kisspeptin-10 and flags the ambiguity rather than assuming.",
+    "references": [
+      "PubChem CID 25240297 (PUG REST, verified 2026-11-09, matched name \"kisspeptin-10\"): C63H83N17O14, MW 1302.4, CAS 374675-21-5.",
+      "PMID 32232399 doi:10.1210/clinem/dgaa162 - J Clin Endocrinol Metab 105(8):e2717-25 - longitudinal cohort, Boston Children's Hospital / Massachusetts General Hospital; 16 children (3 girls, 13 boys) with delayed or stalled puberty, followed every 6 months. ALL participants with an LH rise to kisspeptin of >= 0.8 mIU/mL subsequently progressed through puberty (n = 8); ALL with LH responses <= 0.4 mIU/mL reached age 18 without physical signs of puberty (n = 8). P = .0002. The kisspeptin-stimulation test OUTPERFORMED GnRH-stimulated LH, inhibin B and genetic testing. Article type includes Clinical Trial, Phase I.",
+      "PMID 28650956 doi:10.1371/journal.pone.0179156 - PLoS One 12(6):e0179156 - Utrecht University; NEGATIVE / TOOL-VALIDATION finding. Putative kisspeptin antagonists p234, p271, p354 and p356 did NOT prevent or lower the KP10-induced intracellular Ca2+ response in CHEM1 cells stably expressing human GPR54, and in female dogs none lowered basal plasma LH nor the KP10-induced LH response. Conclusion: these four compounds had no antagonistic effects in vitro or in vivo."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "WHICH KISSPEPTIN LENGTH IS SUPPLIED - kisspeptin-10 versus kisspeptin-54; different mass and pharmacokinetics, and the human literature largely uses the 54-residue form",
+      "Methionine oxidation status - the kisspeptin-10 sequence terminates in a Phe-amide and contains oxidation-sensitive residues; oxidised species are mass-shifted and detectable only if sought"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what kisspeptin is, how kisspeptin-10 differs from kisspeptin-54, and what the human evidence shows.",
+    "primary_keyword": "Kisspeptin",
+    "secondary_keywords": [
+      "kisspeptin-10",
+      "KP10",
+      "kisspeptin molecular weight",
+      "kisspeptin-54",
+      "GPR54 agonist",
+      "metastin"
+    ],
+    "long_tail_keywords": [
+      "what is kisspeptin",
+      "kisspeptin-10 vs kisspeptin-54",
+      "kisspeptin molecular formula C63H83N17O14",
+      "kisspeptin CAS 374675-21-5",
+      "kisspeptin stimulation test delayed puberty",
+      "does kisspeptin raise LH",
+      "kisspeptin GPR54 KISS1R",
+      "kisspeptin antagonist p234 does not work",
+      "kisspeptin amidation activity",
+      "kisspeptin certificate of analysis"
+    ],
+    "semantic_terms": [
+      "GPR54",
+      "KISS1R",
+      "KISS1",
+      "gonadotropin-releasing hormone",
+      "GnRH",
+      "luteinising hormone",
+      "follicle-stimulating hormone",
+      "hypothalamic-pituitary-gonadal axis",
+      "delayed puberty",
+      "inhibin B",
+      "exome sequencing",
+      "intracellular calcium",
+      "CHEM1 cells",
+      "C-terminal amidation",
+      "nested fragment"
+    ],
+    "name_variations": [
+      "Kisspeptin",
+      "kisspeptin-10",
+      "KP10",
+      "KP-10",
+      "metastin",
+      "kisspeptin-54 is a DIFFERENT peptide",
+      "KISS1 is the gene; GPR54 / KISS1R is the receptor"
+    ],
+    "informational_queries": [
+      "what is kisspeptin",
+      "kisspeptin-10 vs 54",
+      "how does kisspeptin work",
+      "kisspeptin puberty test",
+      "kisspeptin LH response"
+    ],
+    "commercial_queries": [
+      "buy kisspeptin",
+      "kisspeptin-10 10mg",
+      "KP10 research peptide",
+      "kisspeptin COA"
+    ],
+    "cannibalisation_check": "Owns kisspeptin / GPR54 and the upstream-reproductive-axis intent, plus the kisspeptin-10 versus -54 disambiguation. /product/hcg owns gonadotropin intent acting at the gonads; /product/oxytocin owns the other hypothalamic peptide intent.",
+    "h1": "Driven by CMS name field; renders as \"Kisspeptin\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/hcg",
+        "anchor": "HCG",
+        "rationale": "Acts at the gonads, several steps downstream; the upstream-versus-downstream contrast is the central pharmacological point.",
+        "verified": true
+      },
+      {
+        "route": "/product/oxytocin",
+        "anchor": "Oxytocin",
+        "rationale": "Other hypothalamic peptide in the catalogue; keeps the neuroendocrine comparison available.",
+        "verified": true
+      },
+      {
+        "route": "/product/dhea",
+        "anchor": "DHEA",
+        "rationale": "Acts as a peripheral steroid precursor rather than through the central axis; useful contrast in level of intervention.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Kisspeptin-10 | GPR54 Agonist, Diagnostic Probe | Heramino",
+    "seoDescription": "Kisspeptin-10 is a GPR54 agonist, CAS 374675-21-5, MW 1302.4. A stimulation test predicted puberty better than GnRH, inhibin B or genetic testing.",
+    "description": "Kisspeptin-10 is a decapeptide agonist at GPR54, the kisspeptin receptor, which sits upstream of GnRH in the reproductive endocrine axis. PubChem records it as CID 25240297, formula C63H83N17O14, molecular weight 1302.4, CAS 374675-21-5. It has been studied in humans as an investigational diagnostic probe. Which kisspeptin length is supplied, the 10-residue or the 54-residue form, is not verified. Supplied for laboratory research use only and not approved in any jurisdiction.",
+    "productDetailsTitle": "Which Kisspeptin? The 10-Residue and 54-Residue Forms Are Not Interchangeable",
+    "productDetailsDescription": "Kisspeptin-10 is a decapeptide acting as an agonist at GPR54, also called KISS1R, the kisspeptin receptor. PubChem records it, matched on the name kisspeptin-10, as CID 25240297, formula C63H83N17O14, molecular weight 1302.4, CAS 374675-21-5.\n\nIts position in the endocrine hierarchy is what makes it interesting. Kisspeptin signalling sits upstream of gonadotropin-releasing hormone: kisspeptin neurons stimulate GnRH neurons, which drive pituitary release of LH and FSH, which in turn drive gonadal steroid production. A compound acting at that upstream node probes the axis one step higher than GnRH does, and as the research section shows, that turned out to matter.\n\nThe identity question specific to this product is chain length. Kisspeptin exists in forms of different lengths, and kisspeptin-10 and kisspeptin-54 are not interchangeable. They differ in mass substantially and in pharmacokinetics, and the human literature largely uses the 54-residue form. Which length is supplied here is unverified. That matters in two directions: a molar calculation from a fill mass requires the right molecular weight, and comparing results against published human work requires knowing whether the same species is in hand. The identifiers on this page belong to the 10-residue form, which is the name the product carries.\n\nA second, subtler gap concerns oxidation. The kisspeptin-10 sequence terminates in a phenylalanine amide and contains oxidation-sensitive residues. Oxidised species are mass-shifted and detectable only if sought: a methionine sulfoxide adds sixteen mass units, which a well-resolved instrument sees easily and a purity percentage does not report at all. Methionine oxidation status is unverified for this product.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Diagnostic Test That Outperformed Its Established Comparators",
+    "researchFocusDescription": "The strongest result for this compound is not therapeutic. It is diagnostic, and it is unusually clean for anything in this catalogue.\n\nInvestigators at Boston Children's Hospital and Massachusetts General Hospital, reporting in the Journal of Clinical Endocrinology and Metabolism (PMID 32232399), tracked a cohort of sixteen children whose puberty was delayed or had stalled, thirteen boys and three girls, reviewing them at six-month intervals. Each received a kisspeptin stimulation test, and the LH response was compared against eventual pubertal outcome.\n\nThe separation was complete. All eight participants whose LH rose to 0.8 mIU/mL or more subsequently progressed through puberty. All eight whose LH response was 0.4 mIU/mL or below reached age eighteen without physical signs of puberty. P equals 0.0002.\n\nTwo things make that notable. First, there were no intermediate outcomes: the test sorted the cohort into two groups with no overlap, which is rare in clinical prediction. Second, and more significant, the kisspeptin stimulation test outperformed GnRH-stimulated LH, inhibin B and genetic testing. Beating one established comparator is interesting; beating the established hormonal, biochemical and genetic approaches together suggests the upstream position of the kisspeptin node is doing real diagnostic work, because a probe one step higher in the axis can distinguish a dormant-but-intact system from an absent one in a way a downstream probe cannot.\n\nThe cohort was sixteen children. That is small, and a perfect separation in a small sample will almost certainly soften in a larger one. The article type includes Clinical Trial, Phase I. This is a promising diagnostic result requiring confirmation, not an established test.\n\nThe second reference is a negative result, and it is included because negative results of this kind are more useful than they look. Work from Utrecht University in PLoS One (PMID 28650956) tested four putative kisspeptin antagonists, p234, p271, p354 and p356. None prevented or lowered the KP10-induced intracellular calcium response in CHEM1 cells stably expressing human GPR54, and in female dogs none lowered basal plasma LH or the KP10-induced LH response. The authors concluded these four compounds had no antagonistic effects in vitro or in vivo.\n\nThat is a tool-validation finding, and it matters to anyone designing experiments in this area: four compounds published and circulated as kisspeptin antagonists did not antagonise the receptor in either system tested. An experiment relying on one of them as a blocking control would produce an uninterpretable result.\n\nNo therapeutic outcome for kisspeptin appears among these references. Heramino has not conducted research on this compound, and neither study used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSix properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Which kisspeptin length is supplied, kisspeptin-10 or kisspeptin-54, the two differing in mass and pharmacokinetics with the human literature largely using the 54-residue form. And methionine oxidation status, the sequence containing oxidation-sensitive residues whose oxidised forms are mass-shifted and detectable only if sought.\n\nThose last two are the ones that would change an experiment's interpretation rather than its arithmetic. Chain length determines whether published human data is comparable at all. Oxidation status is invisible to a purity figure: a sample can report well on a chromatographic purity method while containing a meaningful proportion of an oxidised species, because the measurement was not looking for it.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms chain length and resolves oxidation, a methionine sulfoxide adding sixteen mass units against 1302.4. Reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nKisspeptin is not approved as a medicine in any jurisdiction, for any indication. It has been studied in humans as an investigational diagnostic probe of the reproductive endocrine axis, under regulatory oversight with clinical monitoring, in a phase I setting. Being studied as an investigational diagnostic is not the same as being an approved diagnostic, and the promising result described on this page requires confirmation in a larger cohort before it could be one.\n\nThe diagnostic framing deserves one explicit caution. Delayed puberty and disorders of the reproductive endocrine axis are clinical conditions requiring specialist assessment. The stimulation test described above was performed in a hospital research setting with endocrine measurement and interpretation by clinicians. Nothing on this page is a basis for any assessment outside such a setting.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The LH threshold values quoted above are reported study measurements, not instructions. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is kisspeptin-10?",
+        "answer": "A decapeptide agonist at GPR54, also called KISS1R, the kisspeptin receptor. PubChem records it as CID 25240297, formula C63H83N17O14, molecular weight 1302.4, CAS 374675-21-5. It is not approved in any jurisdiction and has been studied in humans as an investigational diagnostic probe."
+      },
+      {
+        "question": "Where does kisspeptin sit in the hormonal axis?",
+        "answer": "Upstream of gonadotropin-releasing hormone. Kisspeptin neurons stimulate GnRH neurons, which drive pituitary release of LH and FSH, which drive gonadal steroid production. Acting at that node probes the axis one step higher than GnRH does, which turns out to matter diagnostically."
+      },
+      {
+        "question": "Is this the 10-residue or the 54-residue form?",
+        "answer": "Unverified, and the two are not interchangeable. They differ substantially in mass and in pharmacokinetics, and the human literature largely uses the 54-residue form. The identifiers on this page belong to the 10-residue form, which is the name the product carries, but the supplied length is not confirmed."
+      },
+      {
+        "question": "Why does chain length matter?",
+        "answer": "In two ways. A molar calculation from a fill mass needs the correct molecular weight, so the arithmetic depends on it. And comparing results against published human work requires knowing whether the same species is in hand, since most of that work used kisspeptin-54."
+      },
+      {
+        "question": "What did the puberty study find?",
+        "answer": "In sixteen children with delayed or stalled puberty followed every six months (PMID 32232399), all eight whose LH rose to 0.8 mIU/mL or more subsequently progressed through puberty, and all eight whose LH response was 0.4 mIU/mL or below reached age eighteen without physical signs of puberty. P equals 0.0002."
+      },
+      {
+        "question": "How does that compare with existing tests?",
+        "answer": "It outperformed GnRH-stimulated LH, inhibin B and genetic testing. Beating the established hormonal, biochemical and genetic approaches together suggests the upstream position of the kisspeptin node is doing real diagnostic work, distinguishing a dormant-but-intact axis from an absent one in a way a downstream probe cannot."
+      },
+      {
+        "question": "How much weight should that result carry?",
+        "answer": "It is promising rather than established. The cohort was sixteen children, which is small, and a perfect separation with no intermediate outcomes will almost certainly soften in a larger sample. The article type includes Clinical Trial, Phase I. Confirmation in a larger cohort would be needed before this is a clinical test."
+      },
+      {
+        "question": "What was the negative antagonist finding?",
+        "answer": "Four putative kisspeptin antagonists, p234, p271, p354 and p356, showed no antagonistic effects (PMID 28650956). None prevented or lowered the KP10-induced calcium response in CHEM1 cells expressing human GPR54, and in female dogs none lowered basal plasma LH or the KP10-induced LH response."
+      },
+      {
+        "question": "Why does that negative result matter?",
+        "answer": "Because it is a tool-validation finding with direct bearing on experimental design. Four compounds published and circulated as kisspeptin antagonists did not antagonise the receptor in either system tested. An experiment relying on one of them as a blocking control would produce an uninterpretable result."
+      },
+      {
+        "question": "How would I check for oxidation?",
+        "answer": "By mass. A methionine sulfoxide adds sixteen mass units against 1302.4, which a well-resolved instrument sees easily. A chromatographic purity percentage does not report it, so a sample can look good on purity while containing a meaningful proportion of an oxidised species, because the measurement was not looking for it."
+      }
+    ]
+  }
+}

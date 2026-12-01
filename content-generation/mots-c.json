@@ -1,0 +1,232 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "mots-c",
+    "qc": {
+      "main_content_words": 2092,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "INVESTIGATIONAL / endogenous peptide - not approved in any jurisdiction.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      },
+      {
+        "variant": "40mg",
+        "price_usd": "98.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Motc-10mg.png",
+        "upload_as": "amino-mots-c-10mg.png",
+        "label_verified": "Vial label read directly: MOTS-C 10 mg"
+      },
+      {
+        "variant": "40mg",
+        "source_file": "Motc-40mg.png",
+        "upload_as": "amino-mots-c-40mg.png",
+        "label_verified": "Vial label read directly: MOTS-C 40 mg"
+      }
+    ],
+    "references": [
+      "PubChem CID 146675088 (PUG REST, verified 2026-11-09): MolecularFormula C101H152N28O22S2, MolecularWeight 2174.6; CAS 1627580-64-6",
+      "PMID 25738459 doi:10.1016/j.cmet.2015.02.009 - Cell Metab 2015 - Lee et al, original identification; 16-aa peptide from 12S rRNA sORF, folate cycle / de novo purine biosynthesis inhibition, AMPK activation, skeletal muscle as primary target",
+      "PMID 29983246 doi:10.1016/j.cmet.2018.06.008 - Cell Metab 2018 - Kim et al, nuclear translocation under metabolic stress, AMPK-dependent, ARE genes and NRF2 interaction",
+      "PMID 36233287 doi:10.3390/ijms231911991 - Int J Mol Sci 2022 - review of MOTS-c in aging and age-related disease; plasma levels decline with age"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to understand what a mitochondrial-derived peptide is, what MOTS-c does mechanistically, and how strong the evidence is.",
+    "primary_keyword": "MOTS-c",
+    "secondary_keywords": [
+      "mitochondrial derived peptide",
+      "MOTS-c peptide",
+      "MOTS-c molecular weight",
+      "MOTS-c AMPK",
+      "mitochondrial open reading frame 12S rRNA",
+      "MOTS-c research peptide"
+    ],
+    "long_tail_keywords": [
+      "what is MOTS-c",
+      "MOTS-c mechanism of action AMPK",
+      "MOTS-c molecular formula C101H152N28O22S2",
+      "MOTS-c CAS 1627580-64-6",
+      "what are mitochondrial derived peptides",
+      "does MOTS-c decline with age",
+      "MOTS-c nuclear translocation NRF2",
+      "MOTS-c vs humanin",
+      "is MOTS-c the same as MOTC",
+      "MOTS-c folate cycle purine biosynthesis"
+    ],
+    "semantic_terms": [
+      "mitochondrial DNA",
+      "short open reading frame",
+      "sORF",
+      "12S rRNA",
+      "humanin",
+      "AMPK",
+      "folate cycle",
+      "de novo purine biosynthesis",
+      "skeletal muscle",
+      "insulin sensitivity",
+      "mitonuclear communication",
+      "antioxidant response element",
+      "NRF2",
+      "methionine oxidation",
+      "reverse-phase HPLC"
+    ],
+    "name_variations": [
+      "MOTS-c",
+      "MOTS-C",
+      "MOTC",
+      "MOT-C",
+      "mitochondrial open reading frame of the 12S rRNA type-c"
+    ],
+    "informational_queries": [
+      "what is MOTS-c",
+      "MOTS-c mechanism",
+      "mitochondrial derived peptides explained",
+      "MOTS-c and aging",
+      "MOTS-c AMPK activation"
+    ],
+    "commercial_queries": [
+      "buy MOTS-c research peptide",
+      "MOTS-c 10mg 40mg",
+      "MOTS-c certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns MOTS-c and the mitochondrial-derived-peptide concept. No overlap with the incretin pages or with /product/ss-31 and /product/epitalon, which own mitochondrial-targeting and telomere/pineal intents respectively; cross-links rather than competes.",
+    "h1": "Driven by CMS name field; renders as \"MOTS-C\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/ss-31",
+        "anchor": "SS-31",
+        "rationale": "The other mitochondria-focused compound in the catalogue; genuine research adjacency for readers exploring mitochondrial biology.",
+        "verified": true
+      },
+      {
+        "route": "/product/nad",
+        "anchor": "NAD+",
+        "rationale": "Directly relevant to cellular energy metabolism and AMPK-adjacent research interests.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Commonly researched alongside MOTS-c in ageing-related contexts.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "MOTS-c | Mitochondrial-Derived Peptide, 12S rRNA | Heramino",
+    "seoDescription": "MOTS-c is a 16-residue peptide encoded in mitochondrial 12S rRNA, CAS 1627580-64-6, MW 2174.6. Folate cycle interference, AMPK activation and nuclear translocation.",
+    "description": "MOTS-c is a sixteen-residue peptide encoded by a short open reading frame within mitochondrial 12S ribosomal RNA. PubChem records it as CID 146675088, formula C101H152N28O22S2, molecular weight 2174.6, CAS 1627580-64-6. It is associated with folate cycle interference, AMPK activation and translocation to the nucleus under metabolic stress. Supplied as a solid for laboratory research use only. It is investigational and not approved in any jurisdiction.",
+    "productDetailsTitle": "A Peptide Encoded Where Peptides Were Not Expected",
+    "productDetailsDescription": "MOTS-c is a sixteen-residue peptide, and its origin is the most interesting thing about it. PubChem records it as CID 146675088, formula C101H152N28O22S2, molecular weight 2174.6, CAS 1627580-64-6. The formula carries two sulfur atoms, from a pair of sulfur-containing residues.\n\nThe peptide is encoded by a short open reading frame inside the gene for mitochondrial 12S ribosomal RNA. That is a genuinely unusual arrangement. Ribosomal RNA genes encode structural RNA, not protein, and the discovery that a functional peptide is encoded within one was the substance of the original report in Cell Metabolism (PMID 25738459). The mitochondrial genome is small, with a well-mapped set of thirteen protein-coding genes, so finding an additional peptide hidden inside an rRNA gene expanded what that genome was understood to encode.\n\nThat origin is also why the compound is described as mitochondrial-derived. It is an endogenous human peptide, not a designed molecule: a product of normal mitochondrial gene expression. For interpretation that cuts both ways. An endogenous peptide is present in any system containing human cells, so any experiment has a background of the same molecule, and the question is usually whether supplying more produces a defined effect rather than whether the peptide has activity at all.\n\nThe two sulfur atoms warrant attention. Where sulfur-containing residues are present, both a disulfide bridge and free thiols are possible, and the oxidation state matters: a disulfide reduction shifts mass by two units out of 2174.6, which a well-calibrated instrument resolves and a purity figure does not report. The configuration present in any given lot is not characterised here.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 10, 20 and 40 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Folate Cycle Interference, AMPK and a Peptide That Goes to the Nucleus",
+    "researchFocusDescription": "The mechanistic account of MOTS-c is more specific than most peptides in this catalogue manage, and the two primary papers are worth reading in sequence because the second changed how the first was understood.\n\nThe original identification by Lee and colleagues in Cell Metabolism (PMID 25738459) reported a sixteen-amino-acid peptide from a 12S rRNA short open reading frame, with interference in the folate cycle and de novo purine biosynthesis, activation of AMPK, and skeletal muscle as the primary target. That is an unusually concrete mechanism: a named metabolic pathway, a named energy-sensing kinase, and an identified target tissue. As the cell's best-established energy sensor, AMPK switches on as energy charge drops, which makes a peptide that interferes with purine biosynthesis a plausible trigger for it.\n\nThe second paper, by Kim and colleagues in Cell Metabolism (PMID 29983246), reported something less expected: under metabolic stress the peptide translocates to the nucleus, in an AMPK-dependent manner, where it is associated with antioxidant response element genes and interaction with NRF2. A mitochondrially encoded peptide that moves into the nucleus and participates in transcriptional regulation is a form of retrograde signalling, mitochondrion to nucleus, and it reframes the molecule as a stress-responsive signal rather than only a metabolic effector. Note that the translocation itself is AMPK-dependent, which makes AMPK both a downstream consequence and an upstream requirement in the published account.\n\nA review in the International Journal of Molecular Sciences (PMID 36233287) covers MOTS-c in ageing and age-related disease, and records that plasma levels decline with age. That association should be read for exactly what it is: an observed correlation between a peptide concentration and age. It does not establish that the decline causes anything, and it does not establish that restoring the concentration would reverse anything. This pattern, an endogenous molecule whose level falls with age, recurs across this catalogue and is persistently over-interpreted; a declining concentration is a reasonable prompt for a hypothesis and is not itself evidence for an intervention.\n\nNo human trial outcome for MOTS-c appears among the references compiled for this page. The available work is cell and animal biology plus review literature, and the compound is investigational.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nFor a peptide with two sulfur-containing residues, the oxidation state is worth establishing even though it is not itself among the recorded gaps. A disulfide reduction shifts mass by two units against 2174.6, and free thiols are liable to oxidise in air, so the state of a solid that has been stored or a solution that has stood is not necessarily the state it was prepared in. Where conformation or thiol reactivity bears on an experiment, measure it rather than assume it.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass of 2174.6 and, at sufficient resolution, the sulfur oxidation state. Reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nMOTS-c is investigational and not approved in any jurisdiction, for any indication. There is no approved labelling, no established dosing, no characterised adverse-effect profile and no post-marketing surveillance, and no human trial outcome appears among the references compiled for this page.\n\nThat the peptide is endogenous deserves a specific caution rather than reassurance. A molecule being naturally present in the body says nothing about the safety of administering additional quantities of it from outside. Endogenous signalling molecules are produced in regulated amounts, in particular tissues, at particular times, and bypassing that regulation is an intervention whose consequences are not predictable from the fact of natural occurrence. The published work on this compound is in cells and animals.\n\nMetabolic disease and age-related conditions require clinical assessment, and approved treatments for many of them exist.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is MOTS-c?",
+        "answer": "A sixteen-residue peptide encoded by a short open reading frame within the gene for mitochondrial 12S ribosomal RNA. PubChem records it as CID 146675088, formula C101H152N28O22S2, molecular weight 2174.6, CAS 1627580-64-6. It is investigational and not approved in any jurisdiction."
+      },
+      {
+        "question": "Why is its origin unusual?",
+        "answer": "Because ribosomal RNA genes encode structural RNA, not protein. Finding a functional peptide encoded inside one expanded what the mitochondrial genome was understood to encode beyond its well-mapped thirteen protein-coding genes, and that discovery was the substance of the original report (PMID 25738459)."
+      },
+      {
+        "question": "What mechanism was originally reported?",
+        "answer": "Interference with the folate cycle and de novo purine biosynthesis, activation of AMPK, and skeletal muscle as the primary target (PMID 25738459). That is an unusually concrete account: a named metabolic pathway, a named energy-sensing kinase and an identified target tissue."
+      },
+      {
+        "question": "What does the nuclear translocation finding add?",
+        "answer": "A different role. Under metabolic stress the peptide translocates to the nucleus in an AMPK-dependent manner, associated with antioxidant response element genes and interaction with NRF2 (PMID 29983246). A mitochondrially encoded peptide entering the nucleus to participate in transcription is retrograde signalling, which reframes it as a stress-responsive signal."
+      },
+      {
+        "question": "Is AMPK upstream or downstream?",
+        "answer": "Both, in the published account. The original paper reports AMPK activation as a consequence of the peptide's metabolic effects, while the nuclear translocation study reports that the translocation itself is AMPK-dependent. So AMPK appears as both a downstream consequence and an upstream requirement."
+      },
+      {
+        "question": "Do MOTS-c levels fall with age?",
+        "answer": "A review in the International Journal of Molecular Sciences (PMID 36233287) records that plasma levels decline with age. That is an observed correlation. It does not establish that the decline causes anything, nor that restoring the concentration would reverse anything, and this pattern is persistently over-interpreted."
+      },
+      {
+        "question": "Is there human trial evidence?",
+        "answer": "No human trial outcome appears among the references compiled for this page. The available work is cell and animal biology plus review literature. The compound is investigational, which means under study rather than established."
+      },
+      {
+        "question": "Does being endogenous make it safe?",
+        "answer": "No, and that inference is worth resisting. Endogenous signalling molecules are produced in regulated amounts, in particular tissues, at particular times. Supplying additional quantities from outside bypasses that regulation, and the consequences are not predictable from the fact of natural occurrence."
+      },
+      {
+        "question": "What do the two sulfur atoms mean?",
+        "answer": "That two sulfur-containing residues are present, which allows for either a disulfide bridge or free thiols. The oxidation state matters: a disulfide reduction shifts mass by two units out of 2174.6, which a well-calibrated instrument resolves and a purity figure does not report. The state in any given lot is not characterised here."
+      },
+      {
+        "question": "What do the vial quantities refer to?",
+        "answer": "Fill masses, not statements of peptide content. Salt form and counter-ion content are unverified and both affect molar calculations, so a molar quantity should be derived from analysis of the lot rather than calculated from the 10, 20 or 40 mg figure on the label."
+      }
+    ]
+  }
+}

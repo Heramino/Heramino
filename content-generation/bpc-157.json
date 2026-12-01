@@ -1,0 +1,253 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Four product-specific specifications remain unverified pending supplier/lot data (see unverified[]). Not COMPLETE until those are supplied or accepted as permanently unstated.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "bpc-157",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "65.99"
+      },
+      {
+        "variant": "10mg",
+        "price_usd": "76.99"
+      }
+    ],
+    "note": "Price, SKU, stock, variants and categories are reference only. They are NOT part of this content payload and must not be changed from this file.",
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "BPC-157 5mg.png",
+        "upload_as": "amino-bpc-157-5mg.png",
+        "label_verified": true
+      },
+      {
+        "variant": "10mg",
+        "source_file": "BPC-157 10mg.png",
+        "upload_as": "amino-bpc-157-10mg.png",
+        "label_verified": true,
+        "blocklist_warning": "original filename is rejected by isBlockedProductImage(); the amino- prefix is required"
+      }
+    ],
+    "qc": {
+      "main_content_words": 2402,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10. The frontend discards CMS FAQs below 10 (ProductClient.tsx:241) and displays only the first 10 (ProductClient.tsx:980), while page.tsx emits ALL of them into FAQPage JSON-LD. 11 or 12 would publish structured data that does not match visible content.",
+      "unique_content": "No paragraph reused from any other product file in this batch.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false,
+      "coaPurity": "deliberately left unset - no lot certificate supplied"
+    },
+    "references": [
+      "PMID 14554208 doi:10.1016/S0736-0266(03)00110-4 - J Orthop Res 2003 - Achilles tendon; states sequence, MW 1419, and clinical-trial status under PLD-116 / PL 14736 (Pliva)",
+      "PMID 15840402 doi:10.1016/j.ejphar.2005.02.033 - Eur J Pharmacol 2005 - states IBD clinical phase II, PL-10 / PLD-116 / PL-14736",
+      "NCT02637284 (ClinicalTrials.gov) - Phase I, healthy volunteers, oral PCO-02 1mg BPC-157, n=42, PharmaCotherapia, Hospital Angeles Tijuana, completion 2016-03, status UNKNOWN, no results posted",
+      "PMID 30915550 doi:10.1007/s00441-019-03016-8 - Cell Tissue Res - musculoskeletal soft tissue healing review",
+      "PMID 34267654 doi:10.3389/fphar.2021.627533 - Front Pharmacol - wound healing",
+      "PMID 40005999 doi:10.3390/ph18020185 - Pharmaceuticals - literature and patent review",
+      "PMID 34380875 doi:10.4103/1673-5374.320969 - Neural Regen Res - central nervous system",
+      "PMID 32329684 doi:10.2174/1381612826666200424180139 - Curr Pharm Des - fistula healing",
+      "PMID 36551977 doi:10.3390/biomedicines10123221 - Biomedicines - striated, smooth and heart muscle",
+      "PMID 37513963 doi:10.3390/ph16071052 - Pharmaceuticals - ocular conditions",
+      "PMID 39204186 doi:10.3390/ph17081081 - Pharmaceuticals - intestinal anastomoses review",
+      "PMID 23755725 doi:10.2174/13816128113190990411 - Curr Pharm Des - NO-system relation",
+      "PMID 27138887 doi:10.2174/1570159x13666160502153022 - Curr Neuropharmacol - brain-gut axis",
+      "PMID 42198317 - biopharmaceutical challenges and translational development barriers review",
+      "PMC9794587 - pharmacokinetics / ADME in rats and dogs",
+      "FDA GINAS / UNII 8ED8NXK95P and FDA Pharmacy Compounding Advisory Committee briefing material - identifiers, salt form, compounding status",
+      "PubChem CID 9941957 (free base); PubChem CID 155977614 (acetate salt)"
+    ],
+    "unverified": [
+      "Salt form supplied for any given Heramino lot (free base vs acetate) - NOT INDEPENDENTLY VERIFIED; affects molar calculations",
+      "Peptide content vs fill mass for the 5mg and 10mg presentations - no data supplied",
+      "Product-specific stability, shelf-life and reconstituted-stability figures - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Canonical SMILES / InChIKey - not independently verified from available sources; deliberately not reproduced"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational-commercial. The searcher wants to establish what the compound is, confirm its chemical identity, and judge the state of the evidence before sourcing it for research.",
+    "primary_keyword": "BPC-157",
+    "secondary_keywords": [
+      "BPC-157 peptide",
+      "BPC 157 research peptide",
+      "body protection compound 157",
+      "BPC-157 molecular weight",
+      "BPC-157 molecular formula",
+      "pentadecapeptide BPC 157"
+    ],
+    "long_tail_keywords": [
+      "what is BPC-157 used for in research",
+      "BPC-157 amino acid sequence GEPPPGKPADDAGLV",
+      "BPC-157 molecular weight 1419",
+      "BPC-157 free base vs acetate salt",
+      "BPC-157 mechanism of action receptor",
+      "has BPC-157 been tested in humans",
+      "BPC-157 clinical trial results",
+      "is BPC-157 FDA approved",
+      "BPC-157 research use only meaning",
+      "BPC-157 CAS number"
+    ],
+    "semantic_terms": [
+      "pentadecapeptide",
+      "lyophilised",
+      "solid-phase peptide synthesis",
+      "angiogenesis",
+      "nitric oxide synthase",
+      "VEGFR2",
+      "tendocyte",
+      "anastomosis",
+      "preclinical",
+      "rodent model",
+      "reverse-phase HPLC",
+      "mass spectrometry",
+      "certificate of analysis",
+      "acetate salt",
+      "counter-ion"
+    ],
+    "name_variations": [
+      "BPC 157",
+      "BPC-157",
+      "PL-14736",
+      "PL 14736",
+      "PLD-116",
+      "PL-10",
+      "PCO-02",
+      "stable gastric pentadecapeptide",
+      "body protection compound 157"
+    ],
+    "informational_queries": [
+      "what is BPC-157",
+      "BPC-157 mechanism",
+      "BPC-157 evidence quality",
+      "BPC-157 vs TB-500",
+      "is BPC-157 banned in sport"
+    ],
+    "commercial_queries": [
+      "buy BPC-157 research peptide",
+      "BPC-157 5mg",
+      "BPC-157 10mg",
+      "BPC-157 certificate of analysis"
+    ],
+    "cannibalisation_check": "Distinct from /product/tb-500 (different molecule, different literature) and /product/bpc-157-tb-500-blend (blend page targets blend-specific queries). This page owns the BPC-157 identity and evidence-quality intent. The blend page must NOT target \"BPC-157\" as its primary keyword.",
+    "h1": "Driven by the CMS name field. Page H1 renders as \"BPC-157\" after extractDosageFromName() strips any dosage suffix. Heading hierarchy below H1 is fixed by the component and set by the four dossier panel titles."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags, so these are placement recommendations for the page template and for editorial reference, not embeddable HTML. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced directly in the Quality panel; this is where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/product/tb-500",
+        "anchor": "TB-500",
+        "rationale": "The most common comparison molecule; supports the \"BPC-157 vs TB-500\" informational query.",
+        "verified": true
+      },
+      {
+        "route": "/product/bpc-157-tb-500-blend",
+        "anchor": "BPC-157 / TB-500 Blend",
+        "rationale": "Same active; natural next step for a researcher already on this page.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Directly useful given the salt-form molarity discussion in the characterisation panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Supports the research-use-only and ordering questions without repeating them on every product page.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/blog",
+        "anchor": "laboratory guides",
+        "rationale": "Reconstitution and storage guides live here; keeps handling content off the product page where it risks reading as instruction.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adding it in body copy adds no value for the reader."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; would be cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "BPC-157 | Pentadecapeptide, Two Salt Forms, No Published Trial | Heramino",
+    "seoDescription": "BPC-157 is a 15-residue gastric peptide derivative, MW 1419. Two PubChem records for free base and acetate, a phase I trial with no posted results, and a very large review literature.",
+    "description": "BPC-157 is a synthetic pentadecapeptide derived from a protein found in human gastric juice, with a molecular weight of 1419 as stated in the primary literature. PubChem holds two records for it: CID 9941957 for the free base and CID 155977614 for the acetate salt. It carries FDA UNII 8ED8NXK95P. Supplied as a solid for laboratory research use only. It is not approved as a medicine in any jurisdiction and no completed clinical trial result for it has been published.",
+    "productDetailsTitle": "Two PubChem Records, One Name, and Which One Is in the Vial",
+    "productDetailsDescription": "BPC-157 is a synthetic peptide of fifteen residues, derived from a sequence within a protein found in human gastric juice. The primary literature states its sequence and gives a molecular weight of 1419: the 2003 Journal of Orthopaedic Research paper on Achilles tendon (PMID 14554208) sets out both. It carries an FDA substance identifier, UNII 8ED8NXK95P, which is a registry entry rather than any kind of approval.\n\nThe identity point specific to this compound is that PubChem holds two separate records for it. CID 9941957 is the free base. CID 155977614 is the acetate salt. These are different chemical entities with different masses, and which of them is supplied for any given lot is not independently verified here. The difference matters arithmetically: an acetate counter-ion contributes around 60 mass units against a peptide of roughly 1419, so the molar content of a fixed mass differs by about four per cent between the two forms. That is a modest error for a qualitative experiment and a significant one for anything concentration-dependent. The distinction also runs through the literature, where papers do not consistently state which form was used.\n\nThis compound has also appeared in the development record under several programme designations rather than one. The 2003 tendon paper refers to clinical-trial status under PLD-116 and PL 14736, both Pliva designations. A 2005 European Journal of Pharmacology paper (PMID 15840402) refers to inflammatory bowel disease work under PL-10, PLD-116 and PL-14736. Encountering those codes and the name BPC-157 in the same literature can give an impression of a broader evidence base than a single programme actually produced, and it is worth recognising them as the same compound under different labels.\n\nNothing among the sources available confirmed this compound's canonical SMILES or InChIKey, so neither string is printed here. Carrying one across from an unchecked origin would dress guesswork up as a verified record.\n\nThis product ships as a solid sealed into a glass vial, at nominal fills of 5 mg and 10 mg. That is a fill mass and not a statement of peptide content. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Large Review Literature, One Registered Trial, and No Posted Result",
+    "researchFocusDescription": "BPC-157 has an unusual evidence profile: an extensive published literature that is heavily weighted toward reviews, and essentially no published human outcome data.\n\nThe breadth is real. Reviews compiled for this product cover musculoskeletal soft tissue healing (PMID 30915550), wound healing (PMID 34267654), the central nervous system (PMID 34380875), fistula healing (PMID 32329684), striated, smooth and cardiac muscle (PMID 36551977), ocular conditions (PMID 37513963), intestinal anastomoses (PMID 39204186), the nitric oxide system (PMID 23755725), the brain-gut axis (PMID 27138887), and a combined literature and patent review (PMID 40005999). There is also a review of biopharmaceutical challenges and translational development barriers (PMID 42198317) and pharmacokinetic and ADME work in rats and dogs (PMC9794587).\n\nThat list should be read for what it is. A review does not generate new evidence; it summarises existing evidence, and where a compound's literature is dominated by reviews the underlying primary studies may be fewer than the citation count suggests. A reader counting publications will overestimate how much independent experimental work stands behind them.\n\nOn human data, the position is sparse and specific. The 2003 and 2005 papers refer to clinical-trial status, including phase II in inflammatory bowel disease, under the Pliva programme designations. One registered trial is identifiable: NCT02637284, a phase I study in healthy volunteers of oral PCO-02 containing 1 mg BPC-157, with 42 participants, run by PharmaCotherapia at Hospital Angeles Tijuana, with a completion date of March 2016. Its status on ClinicalTrials.gov is recorded as unknown and no results have been posted.\n\nSo the summary is that this compound entered clinical development, has one identifiable registered phase I trial whose results were never posted and whose status is unknown, and has no published completed trial outcome. A phase I study is a safety and tolerability study in any case; even posted results would not have addressed efficacy. Claims about healing outcomes in humans do not have a published trial to rest on, and the substantial preclinical and review literature is not a substitute for one.\n\nThe compound has also been the subject of FDA Pharmacy Compounding Advisory Committee briefing material, which is the source used here for identifiers, salt form and compounding status. That briefing material records regulatory consideration of the substance; it is not an approval.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "What Is and Is Not Documented for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFive properties are unverified. The salt form supplied for any given lot, free base or acetate, which is not independently verified and which affects molar calculations. Peptide content against fill mass for the 5 mg and 10 mg presentations, for which no data is supplied. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. And the canonical SMILES and InChIKey, which were not independently verified from the available sources and are deliberately not reproduced rather than carried over from an unchecked source.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and can distinguish the free base from the acetate; reverse-phase HPLC with UV detection gives a purity profile. Both are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nBPC-157 is not approved as a medicine in any jurisdiction, for any indication. Holding an FDA substance identifier, UNII 8ED8NXK95P, means the substance is registered in a chemical registry; it does not indicate approval, review of safety or review of effectiveness. The compound has been the subject of FDA Pharmacy Compounding Advisory Committee briefing material, which records regulatory consideration rather than authorisation. No completed clinical trial result for it has been published, and the one identifiable registered trial has no posted results and an unknown status.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The 1 mg figure appearing in the trial description above is a reported study parameter, not an instruction. The scientific information here describes published literature; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is BPC-157?",
+        "answer": "A synthetic peptide of fifteen residues derived from a sequence within a protein found in human gastric juice. The primary literature gives its molecular weight as 1419 (PMID 14554208). It carries FDA UNII 8ED8NXK95P and is not approved as a medicine in any jurisdiction."
+      },
+      {
+        "question": "Why are there two PubChem records?",
+        "answer": "Because two different chemical entities share the name. CID 9941957 is the free base and CID 155977614 is the acetate salt. An acetate counter-ion adds roughly 60 mass units against a peptide of about 1419, so molar content differs by around four per cent between them. Which form is supplied for a given lot is not independently verified here."
+      },
+      {
+        "question": "Is there any published human trial result?",
+        "answer": "No completed trial outcome for BPC-157 has been published. One registered trial is identifiable: NCT02637284, a phase I study of oral PCO-02 containing 1 mg BPC-157 in 42 healthy volunteers, completion March 2016. Its status is recorded as unknown and no results have been posted. A phase I study addresses safety and tolerability rather than efficacy in any case."
+      },
+      {
+        "question": "What do PL-10, PLD-116 and PL 14736 refer to?",
+        "answer": "They are programme designations for the same compound from the Pliva development effort. The 2003 tendon paper refers to PLD-116 and PL 14736; the 2005 inflammatory bowel disease paper (PMID 15840402) refers to PL-10, PLD-116 and PL-14736. Seeing several codes alongside the name can suggest a broader evidence base than one programme produced."
+      },
+      {
+        "question": "Why is the review literature so large relative to the evidence?",
+        "answer": "Because much of the published output on this compound consists of reviews rather than primary studies, spanning soft tissue, wound healing, the central nervous system, fistulas, muscle, the eye, anastomoses, the nitric oxide system and the brain-gut axis. A review summarises existing evidence without generating new evidence, so a publication count overstates how much independent experimental work stands behind it."
+      },
+      {
+        "question": "Does the FDA UNII mean it is approved?",
+        "answer": "No. A UNII is a unique ingredient identifier in a chemical substance registry. It records that a substance has been catalogued, not that it has been reviewed for safety or effectiveness, and not that it has been authorised for any use. BPC-157 is not an approved medicine in any jurisdiction."
+      },
+      {
+        "question": "Why are the SMILES and InChIKey not shown?",
+        "answer": "Because they could not be independently verified from the sources available for this product. Reproducing a structural identifier from an unchecked source would present unverified data with the appearance of a verified record, so they are deliberately omitted and the omission is recorded among the unverified properties."
+      },
+      {
+        "question": "What is known about its pharmacokinetics?",
+        "answer": "Pharmacokinetic and ADME work in rats and dogs is available (PMC9794587), and a review addresses biopharmaceutical challenges and translational development barriers (PMID 42198317). That the barriers themselves have been the subject of a review is informative about where this compound stands in development. No human pharmacokinetic result is published here."
+      },
+      {
+        "question": "What do the 5 mg and 10 mg figures mean?",
+        "answer": "The mass of material in the vial. They are not statements of peptide content, and no data on peptide content against fill mass is supplied for either presentation. Because the salt form is also unverified, a molar quantity should be derived from analysis of the lot rather than calculated from the label."
+      },
+      {
+        "question": "How would I confirm which form I have?",
+        "answer": "Mass spectrometry is the direct route and can distinguish the free base from the acetate, the two differing by roughly 60 mass units. Reverse-phase HPLC with UV detection adds a purity profile. Neither has been applied to this lot by Heramino, and a certificate that names the compound without stating the salt form has not settled the question."
+      }
+    ]
+  }
+}

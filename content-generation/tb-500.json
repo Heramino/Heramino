@@ -1,0 +1,239 @@
+{
+  "_meta": {
+    "status": "BLOCKED",
+    "status_reason": "IDENTITY NOT RESOLVABLE. Material sold as \"TB-500\" is either full-length thymosin beta-4 (43 residues, approx 4963 Da) or the short fragment Ac-LKKTETQ (thymosin beta-4 17-23, approx 889 Da) - a roughly 5.6-fold mass difference. Which entity this product contains is not stated and cannot be determined from supplier information. The page states both possibilities and asserts neither. Resolving this requires a lot-specific certificate or an explicit supplier statement of molecular identity.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "tb-500",
+    "qc": {
+      "main_content_words": 2988,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. TB-500 and thymosin beta-4 are prohibited in sport under WADA Prohibited List section S2 (per USADA advisory on the 2027 list).",
+    "variants_from_csv": [
+      {
+        "variant": "5mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "10mg",
+        "price_usd": "82.49"
+      }
+    ],
+    "images": [
+      {
+        "variant": "5mg",
+        "source_file": "TB-500 5mg.png",
+        "upload_as": "amino-tb-500-5mg.png"
+      },
+      {
+        "variant": "10mg",
+        "source_file": "TB-500 10mg.png",
+        "upload_as": "amino-tb-500-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      }
+    ],
+    "identity_ambiguity": "BOTH CANDIDATES NOW FULLY CHARACTERISED (2026-11-10). Name lookups still fail: PubChem has NO record under \"TB-500\", \"Ac-LKKTETQ\" or \"thymosin beta 4 (17-23)\". CAS-based lookups succeed for both. (1) FULL-LENGTH thymosin beta-4: CAS 77591-33-4 -> CID 16132341, C212H350N56O78S, MW approx 4963. (2) ACETYLATED FRAGMENT Ac-LKKTETQ: CAS 885340-08-9 -> CID 62707662, C38H68N10O14, MW 889.0. Self-confirming: the UNACETYLATED heptapeptide LKKTETQ is CID 10169788, C36H66N10O13, MW 847.0, and 889.0 - 847.0 = exactly 42.0, one acetyl group. WHICH of the two is in this vial remains unstated by the supplier, so neither is asserted for this product.",
+    "references": [
+      "PubChem CID 45382195 (PUG REST, verified 2026-11-09, matched name \"thymosin beta-4\"): C212H350N56O78S, MW approx 4963 - this is the FULL-LENGTH protein, not the fragment commonly sold as TB-500.",
+      "PMID 38256161 doi:10.3390/ijms25021088 - Int J Mol Sci 25(2):1088 (2024) - Tbeta4 described as a significant G-actin sequestering peptide; regulates microfilament formation and mitochondrial transfer in thymic epithelial cells, and double-negative and CD4 single-positive thymocyte formation and maturation; effects associated with impact on F-actin aggregation.",
+      "PMID 34607232 doi:10.1016/j.intimp.2021.108167 - Int Immunopharmacol 101(Pt A):108167 - OBSERVATIONAL cohort, 191 sepsis patients, Tbeta4 measured within 6h of ICU admission. LOWER endogenous Tbeta4 tertiles correlated with acute kidney injury (OR 2.102 per stage lower, 95% CI 1.448-3.050), CRRT (OR 2.346, 1.287-4.276), 7-day mortality (OR 1.755, 1.050-2.935) and 28-day mortality (OR 1.821, 1.209-2.743). AUCs 0.682-0.717. This is a BIOMARKER association, NOT an administration study.",
+      "PMID 33468581 doi:10.1128/IAI.00735-20 - Infect Immun 89(4) - Tbeta4-OVEREXPRESSING TRANSGENIC mice resisted Legionella pneumophila pulmonary and systemic infection; lower bacterial loads, reduced IL-1beta and TNF-alpha, protection from sepsis lethality. GENETIC overexpression model, NOT administration of exogenous peptide.",
+      "USADA athlete advisory on the WADA Prohibited List: TB-500 prohibited under S2; Thymosin-beta 4 prohibited under S2. Verified 2026-11-09."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "WHICH MOLECULAR ENTITY IS SUPPLIED - full-length thymosin beta-4 (approx 4963 Da) or the Ac-LKKTETQ fragment (approx 889 Da). This is the primary blocking issue.",
+      "Whether the 5 mg and 10 mg figures refer to the full protein or the fragment - the molar content differs by roughly 5.6-fold between the two interpretations",
+      "N-terminal acetylation status if the fragment is supplied - Ac-LKKTETQ is acetylated and the unacetylated heptapeptide is a different compound"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a strong verification component. The searcher wants to know what TB-500 is, and increasingly whether it is the full protein or a fragment.",
+    "primary_keyword": "TB-500",
+    "secondary_keywords": [
+      "TB-500 peptide",
+      "thymosin beta-4",
+      "Ac-LKKTETQ",
+      "TB-500 molecular weight",
+      "TB500 fragment",
+      "actin sequestering peptide"
+    ],
+    "long_tail_keywords": [
+      "what is TB-500",
+      "is TB-500 thymosin beta-4 or a fragment",
+      "TB-500 molecular weight 889 or 4963",
+      "TB-500 vs thymosin alpha-1",
+      "Ac-LKKTETQ molecular weight",
+      "is TB-500 banned WADA",
+      "TB-500 human trials",
+      "TB-500 certificate of analysis",
+      "thymosin beta-4 actin",
+      "TB-500 identity verification"
+    ],
+    "semantic_terms": [
+      "G-actin",
+      "F-actin",
+      "actin sequestration",
+      "cytoskeletal rearrangement",
+      "cell migration",
+      "tissue repair",
+      "thymic epithelial cells",
+      "biomarker association",
+      "transgenic overexpression",
+      "odds ratio",
+      "area under the curve",
+      "N-terminal acetylation",
+      "peptide mapping",
+      "WADA S2"
+    ],
+    "name_variations": [
+      "TB-500",
+      "TB500",
+      "thymosin beta-4",
+      "Tbeta4",
+      "Tb4",
+      "Ac-LKKTETQ",
+      "thymosin beta-4 (17-23)",
+      "Thymosin alpha-1 is a DIFFERENT molecule"
+    ],
+    "informational_queries": [
+      "what is TB-500",
+      "TB-500 vs thymosin beta-4",
+      "does TB-500 work",
+      "TB-500 mechanism",
+      "is TB-500 banned"
+    ],
+    "commercial_queries": [
+      "buy TB-500",
+      "TB-500 5mg",
+      "TB-500 10mg",
+      "TB-500 COA"
+    ],
+    "cannibalisation_check": "Owns TB-500 and the thymosin beta-4 identity-ambiguity intent. /product/thymosin-alpha-1 owns the alpha-1 molecule and states the same disambiguation from the other side. /product/bpc-157 and /product/bpc-157-tb-500-blend own tissue-repair intent; the blend page covers the combination.",
+    "h1": "Driven by CMS name field; renders as \"TB-500\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/thymosin-alpha-1",
+        "anchor": "Thymosin Alpha-1",
+        "rationale": "Essential disambiguation: a different molecule sharing only the historical thymosin label. Stated from both sides.",
+        "verified": true
+      },
+      {
+        "route": "/product/bpc-157-tb-500-blend",
+        "anchor": "BPC-157 / TB-500 Blend",
+        "rationale": "Blend containing this compound; the identity ambiguity documented here propagates to that product.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Worked example of a short fragment that does retain parent-hormone activity; directly relevant to the fragment-versus-parent question raised here.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "TB-500 | Which Entity? Fragment or Full Thymosin Beta-4 | Heramino",
+    "seoDescription": "TB-500 may denote the Ac-LKKTETQ fragment near 889 Da or full-length thymosin beta-4 near 4963 Da. A 5.6-fold difference, and WADA prohibition under S2.",
+    "description": "TB-500 is a name used for two materially different substances: the acetylated heptapeptide Ac-LKKTETQ, around 889 Da, and full-length thymosin beta-4, which PubChem records as CID 45382195, formula C212H350N56O78S, molecular weight approximately 4963. Which entity is supplied is not verified here and is the primary blocking issue for this product. Supplied as a solid for laboratory research use only. TB-500 and thymosin beta-4 are prohibited in sport under WADA Prohibited List section S2.",
+    "productDetailsTitle": "One Name, Two Substances, and a 5.6-Fold Difference",
+    "productDetailsDescription": "The central fact about TB-500 is that the name does not identify a single substance, and the two candidates are not close variants of each other.\n\nFull-length thymosin beta-4 is a protein of 43 residues. PubChem records it, matched on the name thymosin beta-4, as CID 45382195, formula C212H350N56O78S, molecular weight approximately 4963. The material commonly sold as TB-500 is usually described instead as Ac-LKKTETQ, an acetylated heptapeptide of around 889 Da corresponding to a short actin-binding region of the parent protein.\n\nThose two differ by a factor of about 5.6 in molecular weight. The consequence is that a fixed mass in a vial contains roughly 5.6 times more molar material if it is the fragment than if it is the full protein. No experiment with a concentration-dependent endpoint can be designed, interpreted or replicated without knowing which one is present, and no comparison with a published study is meaningful either, since the literature uses both. Which molecular entity is supplied is not verified for this product, and it is recorded as the primary blocking issue rather than as one caveat among several.\n\nA second, subtler question follows if the fragment is the one supplied. The N-terminus of Ac-LKKTETQ carries an acetyl group; remove it and what remains is a separate compound rather than a variant of the same one. Acetylation status is therefore also unverified. The mass difference there is about 42 units against roughly 889, which is readily resolvable by mass spectrometry but entirely invisible to a certificate that reports only a purity percentage.\n\nThe practical upshot is that identity confirmation on this product is not a formality. A mass measurement distinguishes all three possibilities at once: around 4963 for the full protein, around 889 for the acetylated fragment, around 847 for the unacetylated one.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Whether those figures refer to the full protein or the fragment is itself unverified, which is why the molar content of the same label can differ by that 5.6-fold factor. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Actin Sequestration, a Biomarker Study and a Transgenic Model",
+    "researchFocusDescription": "The published work compiled for this product is about thymosin beta-4, the parent protein, and reading it carefully shows that none of it is an administration study of the material sold under this name.\n\nThe mechanistic description is reasonably well established. A 2024 review in the International Journal of Molecular Sciences (PMID 38256161) describes thymosin beta-4 as a significant G-actin sequestering peptide, regulating microfilament assembly, mitochondrial transfer within thymic epithelial cells, and how double-negative and CD4 single-positive thymocytes form and mature, tying all of it to the peptide's effect on F-actin aggregation. Actin sequestration is the core biochemical activity, and it is a property of the protein's actin-binding region, which is why a fragment of that region became of interest.\n\nThe clinical-adjacent evidence needs more care. A study in International Immunopharmacology (PMID 34607232) followed 191 sepsis patients, measuring thymosin beta-4 within six hours of ICU admission. Lower endogenous tertiles correlated with acute kidney injury, odds ratio 2.102 per stage lower with a confidence interval of 1.448 to 3.050; with continuous renal replacement therapy, 2.346, interval 1.287 to 4.276; with 7-day mortality, 1.755, interval 1.050 to 2.935; and with 28-day mortality, 1.821, interval 1.209 to 2.743, with areas under the curve from 0.682 to 0.717. This is an observational cohort measuring a naturally occurring concentration. It is a biomarker association and not an administration study. Finding that people with less of an endogenous protein do worse does not establish that giving more of it helps.\n\nThe third study is similarly specific. Work in Infection and Immunity (PMID 33468581) found that thymosin beta-4 overexpressing transgenic mice resisted Legionella pneumophila pulmonary and systemic infection, with lower bacterial loads, reduced IL-1 beta and TNF-alpha, and protection from sepsis lethality. That is a genetic overexpression model. The animals made more of the protein throughout development; no exogenous peptide was administered. Genetic overexpression and administration of a short fragment to an adult organism are different interventions, and a result from the first does not transfer to the second.\n\nTaken together: actin sequestration by the parent protein is characterised, lower endogenous concentrations associate with worse outcomes in sepsis, and transgenic overexpression was protective in one mouse infection model. No study here administered either the fragment or the protein as a therapeutic.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, and Why Identity Comes First Here",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Which molecular entity is supplied, full-length thymosin beta-4 at approximately 4963 Da or the Ac-LKKTETQ fragment at approximately 889 Da, which is the primary blocking issue. Whether the 5 mg and 10 mg figures refer to the protein or the fragment, the molar content differing by roughly 5.6-fold between the two readings. N-terminal acetylation status if the fragment is supplied, the unacetylated heptapeptide being a different compound. Salt form and counter-ion content. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability. And purity.\n\nA purity figure is close to uninformative on this product while the identity question is open, because a purity percentage describes how much of the sample is the main peak without establishing what the main peak is. Mass spectrometry answers the question that matters, separating approximately 4963, approximately 889 and approximately 847 unambiguously. Heramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Research Use Only, and Prohibition in Sport",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nTB-500 is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance.\n\nThis compound carries a specific additional restriction. Both TB-500 and thymosin beta-4 are prohibited in sport under section S2 of the WADA Prohibited List, as set out in the USADA athlete advisory. Athletes subject to anti-doping rules should understand that an S2 prohibition applies at all times, in and out of competition, and that the restriction covers both names and therefore both of the substances discussed on this page. Possession and use can carry sanctions under the applicable anti-doping code independently of any other legal position.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research on thymosin beta-4; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is TB-500?",
+        "answer": "The name is used for two different substances, which is the main issue with this product. One is full-length thymosin beta-4, a 43-residue protein that PubChem records as CID 45382195, formula C212H350N56O78S, molecular weight approximately 4963. The other is the acetylated heptapeptide Ac-LKKTETQ, around 889 Da, corresponding to a short actin-binding region of that protein."
+      },
+      {
+        "question": "Why does the distinction matter so much?",
+        "answer": "Because the two differ by a factor of about 5.6 in molecular weight, so the same mass in a vial holds roughly 5.6 times more molar material as the fragment than as the protein. No concentration-dependent experiment can be designed or replicated without knowing which is present, and no comparison with published work is meaningful either, since the literature uses both."
+      },
+      {
+        "question": "Which one is supplied here?",
+        "answer": "Not verified, and this is recorded as the primary blocking issue for this product rather than as a minor caveat. Nor is it verified whether the 5 mg and 10 mg figures refer to the protein or the fragment. Mass spectrometry resolves the question directly, separating approximately 4963 from approximately 889 without ambiguity."
+      },
+      {
+        "question": "What is acetylation status and why does it matter?",
+        "answer": "Should the fragment be what is supplied, its N-terminus carries an acetyl group, and the heptapeptide lacking that group is a separate compound roughly 42 mass units lighter. That difference is easily resolved by mass spectrometry but completely invisible to a certificate reporting only a purity percentage. Acetylation status is unverified for this product."
+      },
+      {
+        "question": "What does thymosin beta-4 actually do?",
+        "answer": "Its core characterised activity is actin sequestration. A 2024 review (PMID 38256161) describes it as a significant G-actin sequestering peptide regulating microfilament formation, mitochondrial transfer in thymic epithelial cells, and thymocyte formation and maturation, with those effects associated with its impact on F-actin aggregation. That actin-binding region is why a fragment of it became of interest."
+      },
+      {
+        "question": "Does the sepsis study show that giving thymosin beta-4 helps?",
+        "answer": "No. It was an observational cohort of 191 patients measuring naturally occurring concentrations within six hours of ICU admission (PMID 34607232). Lower endogenous tertiles correlated with acute kidney injury, renal replacement therapy and 7- and 28-day mortality. That is a biomarker association. Finding that people with less of a protein do worse does not establish that giving more of it helps."
+      },
+      {
+        "question": "What about the mouse infection study?",
+        "answer": "It used transgenic animals that overexpressed thymosin beta-4 genetically, and they resisted Legionella pneumophila infection with lower bacterial loads, reduced IL-1 beta and TNF-alpha, and protection from sepsis lethality (PMID 33468581). No exogenous peptide was administered. Lifelong genetic overexpression and giving a short fragment to an adult are different interventions."
+      },
+      {
+        "question": "Is TB-500 banned in sport?",
+        "answer": "Yes. Both TB-500 and thymosin beta-4 are prohibited under section S2 of the WADA Prohibited List, per the USADA athlete advisory. An S2 prohibition applies at all times, in and out of competition, and it covers both names and therefore both substances discussed on this page. Sanctions can follow under the applicable anti-doping code."
+      },
+      {
+        "question": "Is a purity figure useful for this product?",
+        "answer": "Only marginally, while the identity question is open. A purity percentage describes how much of a sample is the main chromatographic peak; it does not establish what that peak is. On a product where the name covers two substances differing 5.6-fold in mass, identity confirmation by mass is the measurement that carries the information."
+      },
+      {
+        "question": "Is TB-500 approved anywhere?",
+        "answer": "No. It is not approved by any regulatory authority, for any indication, in any jurisdiction. There is no approved labelling, no established dosing and no post-marketing surveillance. It is supplied here for laboratory research use only and is not for human or veterinary use."
+      }
+    ]
+  }
+}

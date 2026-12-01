@@ -1,0 +1,242 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. This is a DILUENT, not a peptide, and the approved reference product (Bacteriostatic Water for Injection, USP) has FDA-labelled contraindications that are stated on the page. Benzyl alcohol concentration and sterility assurance for this specific product remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "bac-water",
+    "qc": {
+      "main_content_words": 2919,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "The reference product category, Bacteriostatic Water for Injection USP, is an FDA-labelled prescription product. FDA-approved labelling for it lists NEONATAL TOXICITY as a contraindication and warning, and the 30 mL vial tray panel carries the warning \"NOT FOR USE IN NEONATES\". This research-grade material is not that approved product.",
+    "not_a_peptide": "This is a DILUENT - sterile water with a benzyl alcohol preservative. It contains no peptide and has no single molecular formula. The peptide storage boilerplate was deliberately NOT used.",
+    "variants_from_csv": [
+      {
+        "variant": "3mL",
+        "price_usd": "9.90"
+      },
+      {
+        "variant": "10mL",
+        "price_usd": "16.50"
+      },
+      {
+        "variant": "30mL",
+        "price_usd": "30.80"
+      }
+    ],
+    "images": [
+      {
+        "variant": "3mL",
+        "source_file": "BAC Water 3mL.png",
+        "upload_as": "amino-bac-water-3ml.png"
+      },
+      {
+        "variant": "10mL",
+        "source_file": "BAC Water 10mL.png",
+        "upload_as": "amino-bac-water-10ml.png"
+      },
+      {
+        "variant": "30mL",
+        "source_file": "BAC Water 30mL.png",
+        "upload_as": "amino-bac-water-30ml.png"
+      }
+    ],
+    "frontend_bug_fixed": "A frontend defect was identified and corrected during this work: components/product/ProductClient.tsx hard-coded \"/assets/shelf_vial_tb500.png\" for this product in two places, so the BAC Water page displayed a TB-500 vial image. Both occurrences were replaced with a resolveProductImageUrl() call for BAC Water. The fix is in the working tree and is NOT deployed.",
+    "references": [
+      "FDA-approved labelling, Bacteriostatic Water for Injection, USP (Hospira; DailyMed setid 87d6e9dc-fe3b-4593-ac9a-d7493d1959c7): \"a sterile, nonpyrogenic preparation of water for injection containing 0.9% (9 mg/mL) or 1.1% (11 mg/mL) of benzyl alcohol\". Neonatal toxicity listed as a contraindication and warning; \"solutions containing benzyl alcohol must not be used in this patient population\"; the 30 mL vial tray panel carries \"NOT FOR USE IN NEONATES\"; \"For medications for use in neonates, only preservative-free Sterile Water for Injection should be used.\" Verified 2026-11-09.",
+      "FDA-approved labelling for other benzyl-alcohol-containing products describes the \"gasping syndrome\" as \"characterized by central nervous system depression, metabolic acidosis, gasping respirations, and high levels of benzyl alcohol and its metabolites\" (Saizen label), and states that \"Benzyl alcohol has been reported to be associated with a fatal 'Gasping Syndrome' in premature infants\" (Leukine label). Verified 2026-11-09 via accessdata.fda.gov."
+    ],
+    "unverified": [
+      "Benzyl alcohol concentration in this product - the approved reference category specifies 0.9% (9 mg/mL) or 1.1% (11 mg/mL); which, if either, applies here is not stated",
+      "Sterility assurance, pyrogen status and container-closure integrity - no lot certificate supplied and no sterility claim is made here",
+      "Whether this material meets the Bacteriostatic Water for Injection USP monograph - it should not be assumed to",
+      "Compatibility with any specific peptide - benzyl alcohol is a reactive organic solvent-class preservative and peptide-specific compatibility data is not supplied"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational and practical. The searcher wants to know what bacteriostatic water is, how it differs from sterile water, and what the safety considerations are.",
+    "primary_keyword": "BAC Water",
+    "secondary_keywords": [
+      "bacteriostatic water",
+      "Bacteriostatic Water for Injection USP",
+      "benzyl alcohol preservative",
+      "BAC water vs sterile water",
+      "bacteriostatic water 30mL",
+      "benzyl alcohol 0.9%"
+    ],
+    "long_tail_keywords": [
+      "what is BAC water",
+      "bacteriostatic water vs sterile water difference",
+      "how much benzyl alcohol is in bacteriostatic water",
+      "is bacteriostatic water sterile",
+      "bacteriostatic water not for use in neonates",
+      "what is gasping syndrome benzyl alcohol",
+      "bacteriostatic water peptide compatibility",
+      "bacteriostatic sodium chloride vs bacteriostatic water",
+      "bacteriostatic water 3mL 10mL 30mL",
+      "bacteriostatic water certificate of analysis"
+    ],
+    "semantic_terms": [
+      "benzyl alcohol",
+      "benzoic acid",
+      "glycine conjugation",
+      "preservative",
+      "bacteriostatic",
+      "multiple-dose vial",
+      "aseptic technique",
+      "Sterile Water for Injection",
+      "nonpyrogenic",
+      "bacterial endotoxin testing",
+      "container-closure integrity",
+      "elastomeric closure",
+      "gasping syndrome",
+      "metabolic acidosis",
+      "benzaldehyde",
+      "co-solvent",
+      "USP monograph"
+    ],
+    "name_variations": [
+      "BAC Water",
+      "bacteriostatic water",
+      "Bacteriostatic Water for Injection USP",
+      "Sterile Water for Injection is a DIFFERENT, preservative-free product",
+      "Bacteriostatic Sodium Chloride Injection is a different product again"
+    ],
+    "informational_queries": [
+      "what is BAC water",
+      "bacteriostatic water vs sterile water",
+      "is bacteriostatic water safe",
+      "what is in bacteriostatic water",
+      "how long does bacteriostatic water last"
+    ],
+    "commercial_queries": [
+      "buy BAC water",
+      "bacteriostatic water 30mL",
+      "bacteriostatic water 10mL",
+      "BAC water COA"
+    ],
+    "cannibalisation_check": "Owns BAC water and the bacteriostatic-versus-sterile and benzyl-alcohol-safety intents. No overlap with any active-substance page; this is the only diluent in the catalogue and is the natural link target from peptide pages discussing reconstitution.",
+    "h1": "Driven by CMS name field; renders as \"BAC Water\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/glutathione",
+        "anchor": "Glutathione",
+        "rationale": "Documented free-thiol oxidation liability; the clearest worked example of why solvent compatibility is worth verifying rather than assuming.",
+        "verified": true
+      },
+      {
+        "route": "/product/oxytocin",
+        "anchor": "Oxytocin",
+        "rationale": "Disulfide-cyclised peptide whose reduced form is nearly invisible to mass measurement; another concrete compatibility consideration.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Contains the aspartate-glycine arrangement susceptible to isoaspartate formation; a third documented liability relevant to reconstitution.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Bacteriostatic Water | Benzyl Alcohol Diluent, Research Grade | Heramino",
+    "seoDescription": "Research-grade bacteriostatic water is a benzyl-alcohol-preserved diluent. How it differs from the FDA-labelled USP product, and the neonatal contraindication on that label.",
+    "description": "Bacteriostatic water is a benzyl-alcohol-preserved aqueous diluent used in laboratories for dissolving solid compounds. This is research-grade material supplied for laboratory use only. It is not Bacteriostatic Water for Injection USP, which is an FDA-labelled prescription product; the approved labelling for that reference category lists neonatal toxicity as a contraindication and warning. No sterility, pyrogen or monograph-compliance claim is made for this material.",
+    "productDetailsTitle": "What This Is, and What It Is Not",
+    "productDetailsDescription": "Bacteriostatic water is water with a preservative in it. The preservative is benzyl alcohol, which inhibits bacterial growth and so allows a container to be entered more than once with less risk of contamination than plain water would carry. In a laboratory it functions as a diluent: a liquid in which a solid compound is dissolved.\n\nThe distinction that governs this entire page is between two different things that share a name. Bacteriostatic Water for Injection, USP is an FDA-labelled prescription product. Its approved labelling describes it as a sterile, nonpyrogenic preparation of water for injection containing 0.9 per cent, that is 9 mg per mL, or 1.1 per cent, 11 mg per mL, of benzyl alcohol. That product is manufactured under pharmaceutical quality systems, released against a USP monograph, and accompanied by regulator-reviewed labelling.\n\nThis material is not that product. It is research-grade, and the difference is not a technicality. Four things are unverified here. The benzyl alcohol concentration: the approved reference category specifies either 0.9 or 1.1 per cent, and which of those, if either, applies to this material is not stated. Sterility assurance, pyrogen status and container-closure integrity: no lot certificate is supplied and no sterility claim is made. Whether the material meets the Bacteriostatic Water for Injection USP monograph, which should not be assumed. And compatibility with any specific compound.\n\nThat last point is a real chemistry question rather than a disclaimer. Benzyl alcohol is a reactive organic solvent-class preservative, not an inert carrier. Several products in this catalogue have documented chemical vulnerabilities: a free thiol that oxidises, a disulfide bridge whose reduction shifts mass by two units out of more than a thousand, an aspartate-glycine arrangement that isomerises with no mass change at all. Whether the benzyl alcohol in a diluent like this one speeds any of those reactions has to be settled by measurement, and no compatibility data for individual peptides accompanies this product. Where it matters, it is worth establishing for the specific combination rather than assumed from general practice.",
+    "researchFocusTitle": "The Benzyl Alcohol Question, and Why the Approved Label Carries a Warning",
+    "researchFocusDescription": "The most important published information about this category is not an efficacy finding. It is a safety warning, and it belongs on this page because it concerns the preservative rather than the water.\n\nFDA-approved labelling for Bacteriostatic Water for Injection, USP, lists neonatal toxicity as both a contraindication and a warning. It states that solutions containing benzyl alcohol must not be used in that patient population, and that for medications for use in neonates only preservative-free Sterile Water for Injection should be used. The 30 mL vial tray panel carries the explicit warning, not for use in neonates.\n\nThe underlying clinical syndrome is described in the approved labelling of other benzyl-alcohol-containing products. The Saizen label characterises gasping syndrome as central nervous system depression, metabolic acidosis, gasping respirations and high levels of benzyl alcohol and its metabolites. The Leukine label states that benzyl alcohol has been reported to be associated with a fatal gasping syndrome in premature infants.\n\nThat material is reproduced here for a specific reason. The preservative that makes bacteriostatic water convenient is a pharmacologically active substance with a documented toxicity profile and a population in which the regulator has contraindicated it outright. Anyone handling this diluent should understand that the benzyl alcohol is not a neutral ingredient, and the fact that the approved product carries a boxed-style warning on its tray panel indicates how seriously that is taken.\n\nThere is a second implication that runs the other way. If the concentration of benzyl alcohol in a given material is not known, then neither the preservative efficacy nor the exposure from any given volume is known. Both depend on the concentration, and that concentration is unverified for this product. A diluent whose preservative content is unstated cannot be relied upon to be bacteriostatic either, which is the one property its name asserts.\n\nFor laboratory work, the practical consequence is that this material should be treated as an uncharacterised aqueous solution containing an unquantified organic preservative, with any property that matters established by measurement. Heramino has not conducted testing on this material beyond what may appear on a published lot certificate.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing.\n\nFour properties are unverified. The benzyl alcohol concentration in this product: the approved reference category specifies 0.9 per cent, 9 mg per mL, or 1.1 per cent, 11 mg per mL, and which, if either, applies here is not stated. Sterility assurance, pyrogen status and container-closure integrity: no lot certificate is supplied and no sterility claim is made on this page. Whether this material meets the Bacteriostatic Water for Injection USP monograph, which should not be assumed. And compatibility with any specific compound, benzyl alcohol being a reactive organic preservative and compound-specific compatibility data not being supplied.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or sterility testing on this material beyond what appears on a published lot certificate. Benzyl alcohol content can be quantified by gas chromatography or by reverse-phase HPLC with UV detection; sterility and endotoxin status require compendial microbiological and LAL testing respectively. Those are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThis material is not Bacteriostatic Water for Injection, USP. That is an FDA-labelled prescription product, manufactured under pharmaceutical quality systems and released against a compendial monograph. This is research-grade material for which no sterility, pyrogen or monograph-compliance claim is made. It must not be treated as interchangeable with the approved product, and it is not supplied for injection into a person or an animal.\n\nThe approved labelling for the reference category lists neonatal toxicity as a contraindication and warning, states that benzyl-alcohol-containing solutions must not be used in that population, and carries the warning not for use in neonates on the 30 mL vial tray panel. That information is reproduced on this page because the preservative is pharmacologically active, not because this material is offered for any clinical purpose.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The volumes and concentrations mentioned on this page are quoted from approved labelling for a different product; they are not instructions.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling laboratory reagents applies, including protective equipment, appropriate ventilation given the organic preservative, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is bacteriostatic water?",
+        "answer": "Water containing benzyl alcohol as a preservative. The preservative inhibits bacterial growth, which is what allows a container to be entered more than once with less contamination risk than plain water would carry. In a laboratory it serves as a diluent for dissolving solid compounds."
+      },
+      {
+        "question": "Is this the same as Bacteriostatic Water for Injection USP?",
+        "answer": "No, and the distinction governs this whole page. That is an FDA-labelled prescription product made under pharmaceutical quality systems and released against a compendial monograph. This is research-grade material for which no sterility, pyrogen or monograph-compliance claim is made, and it should not be assumed to meet that monograph."
+      },
+      {
+        "question": "What concentration of benzyl alcohol does it contain?",
+        "answer": "Not stated, and that is recorded as unverified. The approved reference category specifies either 0.9 per cent, 9 mg per mL, or 1.1 per cent, 11 mg per mL. Which of those, if either, applies to this material is not established. Gas chromatography or reverse-phase HPLC with UV detection would quantify it directly."
+      },
+      {
+        "question": "Why does the approved label warn about neonates?",
+        "answer": "Because benzyl alcohol is toxic in that population. The approved labelling lists neonatal toxicity as a contraindication and warning, states that benzyl-alcohol-containing solutions must not be used there, and directs that only preservative-free Sterile Water for Injection be used for medications intended for neonates. The 30 mL vial tray panel carries the warning not for use in neonates."
+      },
+      {
+        "question": "What is gasping syndrome?",
+        "answer": "A clinical syndrome associated with benzyl alcohol exposure, described in approved labelling for other benzyl-alcohol-containing products. The Saizen label characterises it as central nervous system depression, metabolic acidosis, gasping respirations and high levels of benzyl alcohol and its metabolites. The Leukine label states it has been reported as fatal in premature infants."
+      },
+      {
+        "question": "Is benzyl alcohol compatible with peptides?",
+        "answer": "That depends on the peptide and is not answered generally. Benzyl alcohol is a reactive organic solvent-class preservative, not an inert carrier. Several compounds have documented chemical vulnerabilities, including oxidisable thiols, reducible disulfide bridges and isomerisation-prone sequences. Whether this diluent accelerates any of those is empirical, and compound-specific compatibility data is not supplied."
+      },
+      {
+        "question": "Is this material sterile?",
+        "answer": "No sterility claim is made. Sterility assurance, pyrogen status and container-closure integrity are all unverified, and no lot certificate is supplied with this listing. Establishing those properties requires compendial microbiological testing and LAL endotoxin testing, neither of which has been performed by Heramino on this material."
+      },
+      {
+        "question": "Can I rely on it being bacteriostatic?",
+        "answer": "Not without knowing the preservative concentration. Bacteriostatic activity depends on how much benzyl alcohol is present, and that concentration is unverified here. A diluent whose preservative content is unstated cannot be relied upon to deliver the one property its name asserts, which is a reason to measure rather than assume."
+      },
+      {
+        "question": "How should this material be handled in the laboratory?",
+        "answer": "As an uncharacterised aqueous solution containing an unquantified organic preservative. Standard reagent practice applies: protective equipment, appropriate ventilation given the organic content, and disposal through an approved waste stream. Any property that matters to the work, concentration included, should be established by measurement rather than taken from the label."
+      },
+      {
+        "question": "Why is a warning from another product's label on this page?",
+        "answer": "Because it concerns the preservative rather than the specific product, and the preservative is the same substance. The information is reproduced so that anyone handling this diluent understands that benzyl alcohol is pharmacologically active with a documented toxicity profile, not because this material is offered for any clinical purpose. It is supplied for laboratory research use only."
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. This substance is an APPROVED DRUG (bremelanotide, Vyleesi) and the compliance section is written accordingly. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "pt-141",
+    "qc": {
+      "main_content_words": 3005,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "FDA-APPROVED as bremelanotide (Vyleesi) for acquired, generalised hypoactive sexual desire disorder in premenopausal women; 1.75 mg subcutaneous autoinjector, used as needed before sexual activity. Material sold as research-grade \"PT-141\" is NOT that approved product.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "PT-141 10mg.png",
+        "upload_as": "amino-pt-141-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      }
+    ],
+    "references": [
+      "PubChem CID 9941379 (PUG REST, verified 2026-11-09, matched name \"bremelanotide\"): C50H68N14O10, MW 1025.2, CAS 189691-06-3.",
+      "PMID 35230162 doi:10.1089/jwh.2021.0225 - J Womens Health 31(3):391-400 - prespecified and integrated subgroup analyses from the RECONNECT phase 3 programme: TWO identically designed double-blind randomised placebo-controlled studies with an optional 52-week open-label extension; 1202 patients in the integrated and subgroup analyses; 1.75 mg self-administered subcutaneously by autoinjector as needed before sexual activity for 24 weeks; statistically significant improvements in FSFI desire domain and FSDS-DAO item 13 across age, weight, BMI and bioavailable-testosterone subgroups, with few exceptions. Authors include Palatin Technologies and AMAG Pharmaceuticals personnel (sponsors).",
+      "PMID 31277966 doi:10.1016/j.jsxm.2019.05.012 - J Sex Med 16(8):1226-1235 - phase 2b dose-ranging responder analyses; at the 1.75 mg dose all 7 endpoints reached statistical significance versus placebo in the overall modified intention-to-treat population (P <= .03). Responder definitions from this study were then used in the phase 3 RECONNECT registration programme. Authors include Palatin Technologies personnel.",
+      "PMID 31381550 - Med Lett Drugs Ther 61(1577):114-116 - independent drug-bulletin review of bremelanotide (Vyleesi) for HSDD, covering efficacy, adverse effects, drug interactions, dosage, pregnancy and lactation. No DOI indexed."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Cyclic (lactam) ring integrity for any given lot - PT-141 is a cyclic peptide and the linear form is a distinct, different compound of the same residue composition",
+      "Discrimination from Melanotan-II - the two differ by roughly 1 g/mol and intact low-resolution MS cannot separate them; both are sold in this catalogue",
+      "Whether the supplied material matches the approved drug substance specification - it should not be assumed to"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a regulatory component. The searcher wants to know what PT-141 is, that it is bremelanotide, what the approval covers, and how it differs from the melanotans.",
+    "primary_keyword": "PT-141",
+    "secondary_keywords": [
+      "bremelanotide",
+      "PT-141 peptide",
+      "Vyleesi",
+      "PT-141 molecular weight",
+      "melanocortin receptor agonist",
+      "PT-141 vs Melanotan 2"
+    ],
+    "long_tail_keywords": [
+      "what is PT-141",
+      "is PT-141 bremelanotide",
+      "is PT-141 FDA approved",
+      "PT-141 molecular formula C50H68N14O10",
+      "PT-141 CAS 189691-06-3",
+      "PT-141 RECONNECT phase 3",
+      "PT-141 vs Melanotan 1",
+      "is PT-141 cyclic peptide",
+      "PT-141 for men evidence",
+      "PT-141 certificate of analysis"
+    ],
+    "semantic_terms": [
+      "melanocortin receptor",
+      "MC3R",
+      "MC4R",
+      "MC1R",
+      "alpha-MSH",
+      "cyclic peptide",
+      "lactam bridge",
+      "conformational constraint",
+      "hypoactive sexual desire disorder",
+      "HSDD",
+      "RECONNECT",
+      "Female Sexual Function Index",
+      "minimal clinically important difference",
+      "responder analysis",
+      "modified intention-to-treat",
+      "D-amino acid",
+      "stereoisomer"
+    ],
+    "name_variations": [
+      "PT-141",
+      "PT141",
+      "bremelanotide",
+      "Vyleesi",
+      "Melanotan-II is a DIFFERENT compound",
+      "Melanotan-1 / afamelanotide is a DIFFERENT compound"
+    ],
+    "informational_queries": [
+      "what is PT-141",
+      "is PT-141 approved",
+      "how does PT-141 work",
+      "PT-141 vs Melanotan 2",
+      "PT-141 clinical trials"
+    ],
+    "commercial_queries": [
+      "buy PT-141",
+      "PT-141 10mg",
+      "bremelanotide research peptide",
+      "PT-141 COA"
+    ],
+    "cannibalisation_check": "Owns PT-141 / bremelanotide and the approved-melanocortin-agonist intent. /product/melanotan-1 and /product/melanotan-2 own their own molecules and the pigmentation-focused melanocortin intent; /product/kpv owns the anti-inflammatory alpha-MSH fragment intent.",
+    "h1": "Driven by CMS name field; renders as \"PT-141\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/melanotan-2",
+        "anchor": "Melanotan-2",
+        "rationale": "The compound from which PT-141 was derived; essential for understanding its receptor profile and for selectivity comparisons.",
+        "verified": true
+      },
+      {
+        "route": "/product/melanotan-1",
+        "anchor": "Melanotan-1",
+        "rationale": "Third melanocortin agonist in the catalogue with a different subtype selectivity and regulatory status; completes the comparator set.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "Alpha-MSH fragment acting at least partly independently of melanocortin receptors; informative contrast with a designed receptor agonist.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "PT-141 (Bremelanotide) | Approved as Vyleesi; This Is Not It | Heramino",
+    "seoDescription": "Bremelanotide is FDA-approved as Vyleesi, a 1.75 mg autoinjector for HSDD. CAS 189691-06-3, MW 1025.2, and nearly isobaric with Melanotan-II.",
+    "description": "PT-141 is bremelanotide, a cyclic melanocortin receptor agonist. PubChem records it as CID 9941379, formula C50H68N14O10, molecular weight 1025.2, CAS 189691-06-3. It is FDA-approved as Vyleesi for acquired, generalised hypoactive sexual desire disorder in premenopausal women, as a 1.75 mg subcutaneous autoinjector. Material sold as research-grade PT-141 is not that approved product. Supplied for laboratory research use only.",
+    "productDetailsTitle": "An Approved Compound Nearly Isobaric With Another in This Catalogue",
+    "productDetailsDescription": "PT-141 is bremelanotide, a cyclic peptide acting at melanocortin receptors. PubChem records it as CID 9941379, formula C50H68N14O10, molecular weight 1025.2, CAS 189691-06-3.\n\nThe analytical difficulty on this product is the same one documented for Melanotan-II, viewed from the other side. Melanotan-II is CID 92432, formula C50H69N15O9, molecular weight 1024.2. The two differ by roughly one gram per mole. They are different compounds with different pharmacology and different regulatory status, one approved and one not, and intact low-resolution mass spectrometry cannot separate them. Both are sold in this catalogue, which makes the distinction a practical matter rather than an abstract one. A certificate reporting an observed mass of about 1025 at modest resolution has not established which of the two it measured. Discriminating them requires high-resolution mass spectrometry, where the exact masses differ measurably, or fragmentation analysis, or orthogonal separation against authentic reference standards.\n\nThe second structural point is the ring. PT-141 is a cyclic peptide, and the linear form is a distinct, different compound of the same residue composition. Same residues, same composition, different molecule, because the ring constrains the conformation that engages the receptor. Cyclic lactam ring integrity for any given lot is unverified here.\n\nThis product sits in the same category as tirzepatide and oxytocin in this catalogue: an approved drug substance exists, which means a regulatory specification exists for the active ingredient. Whether the supplied material matches that approved drug substance specification is unverified and should not be assumed. The approved product's assurances attach to the approved product.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Phase 3 Programme, and an Independent Review Alongside It",
+    "researchFocusDescription": "This compound has a complete registration-grade evidence base, which makes it one of the better-documented entries in this catalogue and a useful case for reading sponsor-authored and independent sources together.\n\nThe RECONNECT programme consisted of two identically designed double-blind randomised placebo-controlled studies with an optional 52-week open-label extension. Prespecified and integrated subgroup analyses published in the Journal of Women's Health (PMID 35230162) covered 1,202 patients. Participants self-administered 1.75 mg subcutaneously by autoinjector as needed before sexual activity for 24 weeks. The analyses found statistically significant improvements in the Female Sexual Function Index desire domain and in item 13 of the Female Sexual Distress Scale across age, weight, BMI and bioavailable-testosterone subgroups, with few exceptions. Authors include personnel from Palatin Technologies and AMAG Pharmaceuticals, the sponsors.\n\nTwo identically designed trials is a stronger design than one, since a replicated result is harder to attribute to chance or to a quirk of a single protocol. Consistency across subgroups defined by age, weight, BMI and testosterone is also meaningful: an effect that holds across those strata is less likely to be an artefact of one subpopulation.\n\nThe phase 2b dose-ranging work, published in the Journal of Sexual Medicine (PMID 31277966), reported that at the 1.75 mg dose all seven endpoints reached statistical significance against placebo in the overall modified intention-to-treat population, with P values at or below 0.03. The responder definitions from that study were then carried into the phase 3 registration programme. That sequence is worth noticing. Defining responder criteria in a dose-ranging study and then applying them prospectively in the registration trials is better practice than choosing definitions after seeing phase 3 data, and it is the kind of methodological detail that distinguishes a credible programme. This paper's authors also include Palatin Technologies personnel.\n\nBecause the two primary sources are sponsor-authored, an independent appraisal matters. A drug-bulletin review in The Medical Letter on Drugs and Therapeutics (PMID 31381550) covers bremelanotide for hypoactive sexual desire disorder, addressing efficacy, adverse effects, drug interactions, dosage, pregnancy and lactation. Drug bulletins of this kind are written without manufacturer involvement specifically to provide an independent read, and the existence of one here means a reader is not confined to sponsor publications.\n\nThe approved indication is narrow and should be quoted as such: acquired, generalised hypoactive sexual desire disorder in premenopausal women. Each qualifier was part of the population studied and approved for.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Cyclic lactam ring integrity for any given lot, PT-141 being a cyclic peptide whose linear form is a distinct, different compound of the same residue composition. Discrimination from Melanotan-II, the two differing by roughly 1 g/mol so that intact low-resolution mass spectrometry cannot separate them, with both sold in this catalogue. And whether the supplied material matches the approved drug substance specification, which should not be assumed.\n\nThe discrimination problem is the one that most repays attention, because the confusable compound is not hypothetical: it is another product in the same catalogue, at a nearly identical mass. Any identity work on this material that does not explicitly rule out Melanotan-II has not done the job. High-resolution mass spectrometry, fragmentation analysis or orthogonal separation against authentic reference standards for both compounds is what resolves it.\n\nThe approved-specification comparison matters because a real benchmark exists. The active ingredient in the approved product is released against a regulatory specification covering identity, assay, related substances and stereochemical purity, under an inspected quality system. Research-grade material is not, and sharing a chemical name transfers none of it.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "An Approved Autoinjector Exists, and This Is Not It",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nBremelanotide is an approved medicine. The FDA approved it as Vyleesi for acquired, generalised hypoactive sexual desire disorder in premenopausal women, supplied as a 1.75 mg subcutaneous autoinjector used as needed before sexual activity. That product has regulator-reviewed labelling, an established dose, a characterised adverse-effect profile, documented drug interactions, pregnancy and lactation information and post-marketing surveillance.\n\nMaterial sold as research-grade PT-141 is not that approved product. It has not been manufactured under pharmaceutical quality systems, has not been released against the approved drug substance specification, has not been tested for sterility or endotoxin, carries no approved labelling, and comes in a vial rather than a metered autoinjector delivering a fixed 1.75 mg dose. The approved product's assurances do not transfer to it.\n\nTwo further points are specific to this material. Its ring integrity is unverified, and the linear form is a different compound. And it is nearly isobaric with Melanotan-II, another product in this catalogue and an unapproved substance about which multiple national health organisations have issued safety warnings; routine low-resolution mass measurement cannot distinguish the two.\n\nThe approved indication is narrow, and every qualifier in it was part of the studied population: acquired, generalised hypoactive sexual desire disorder, in premenopausal women. Anyone who needs this medicine needs the approved product on prescription through a regulated supply chain, with the clinical assessment that establishes whether the diagnosis applies.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The 1.75 mg figure above describes the approved product and is not an instruction for this material. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice.",
+    "faqs": [
+      {
+        "question": "What is PT-141?",
+        "answer": "It is bremelanotide, a cyclic peptide acting at melanocortin receptors. PubChem records it as CID 9941379, formula C50H68N14O10, molecular weight 1025.2, CAS 189691-06-3. It is FDA-approved as Vyleesi, and research-grade material sold under the PT-141 name is not that approved product."
+      },
+      {
+        "question": "What is the approved product and indication?",
+        "answer": "Vyleesi, a 1.75 mg subcutaneous autoinjector used as needed before sexual activity, approved for acquired, generalised hypoactive sexual desire disorder in premenopausal women. Every qualifier in that indication was part of the studied and approved population."
+      },
+      {
+        "question": "Why is it hard to distinguish from Melanotan-II?",
+        "answer": "Because they are nearly isobaric. Melanotan-II is CID 92432 at molecular weight 1024.2, roughly one gram per mole from bremelanotide's 1025.2. They have different pharmacology and different regulatory status, one approved and one not, and intact low-resolution mass spectrometry cannot separate them. Both are sold in this catalogue."
+      },
+      {
+        "question": "How would the two be told apart?",
+        "answer": "By high-resolution mass spectrometry, where their exact masses differ measurably, or by fragmentation analysis, or by orthogonal separation against authentic reference standards for both compounds. Any identity work on this material that does not explicitly rule out Melanotan-II has not completed the task."
+      },
+      {
+        "question": "Why does the cyclic ring matter?",
+        "answer": "Because the linear form is a distinct, different compound of the same residue composition. Same residues and same composition, different molecule, since the ring constrains the conformation that engages the receptor. Cyclic lactam ring integrity for any given lot is unverified for this product."
+      },
+      {
+        "question": "What did the phase 3 programme show?",
+        "answer": "RECONNECT comprised two identically designed double-blind randomised placebo-controlled studies with an optional 52-week extension. Integrated and subgroup analyses in 1,202 patients (PMID 35230162) found statistically significant improvements in the FSFI desire domain and FSDS-DAO item 13 across age, weight, BMI and bioavailable-testosterone subgroups, with few exceptions."
+      },
+      {
+        "question": "Why does two identical trials matter?",
+        "answer": "Because a replicated result is harder to attribute to chance or to a quirk of one protocol. Consistency across subgroups defined by age, weight, BMI and testosterone adds to that: an effect holding across those strata is less likely to be an artefact of one subpopulation."
+      },
+      {
+        "question": "What was notable about the phase 2b work?",
+        "answer": "At 1.75 mg all seven endpoints reached statistical significance against placebo in the overall modified intention-to-treat population, with P at or below 0.03 (PMID 31277966). More notably, the responder definitions from that study were carried prospectively into phase 3, which is better practice than choosing definitions after seeing registration data."
+      },
+      {
+        "question": "Are the main sources sponsor-authored?",
+        "answer": "The two primary trial papers include Palatin Technologies and AMAG Pharmaceuticals personnel among their authors, which is disclosed and normal for industry trials. An independent appraisal also exists: a drug-bulletin review in The Medical Letter on Drugs and Therapeutics (PMID 31381550), written without manufacturer involvement, covering efficacy, adverse effects, interactions, dosage, pregnancy and lactation."
+      },
+      {
+        "question": "Is this material equivalent to the approved product?",
+        "answer": "No. It has not been made under pharmaceutical quality systems, not released against the approved drug substance specification, not tested for sterility or endotoxin, carries no approved labelling, and comes in a vial rather than a metered autoinjector delivering a fixed dose. Whether it matches that specification is unverified and should not be assumed."
+      }
+    ]
+  }
+}

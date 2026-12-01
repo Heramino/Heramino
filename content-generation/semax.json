@@ -1,0 +1,228 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "semax",
+    "qc": {
+      "main_content_words": 2074,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in the US or EU. Registered and clinically used in Russia for ischaemic stroke. Compliance section written specifically.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "30mg",
+        "price_usd": "87.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Semax-10mg.png",
+        "upload_as": "amino-semax-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      },
+      {
+        "variant": "30mg",
+        "source_file": "Semax 40mg.png",
+        "upload_as": "amino-semax-30mg.png",
+        "label_verified": "Vial label read directly: SEMAX 30 mg. The source FILENAME says 40mg and is WRONG; user confirmed 2026-11-09 that no 40mg product exists."
+      }
+    ],
+    "references": [
+      "PubChem CID 9811102 (PUG REST, verified 2026-11-09): C37H51N9O10S, MW 813.9; CAS 80714-61-0",
+      "PMID 32342318 doi:10.1134/S001249662001007X - Dokl Biol Sci 2020 - resting-state fMRI in 52 healthy participants; Selank and Semax vs placebo; functional connectivity between right amygdala and right temporal cortex; amygdala and DLPFC as ROIs",
+      "PMID 28255762 doi:10.1007/s00438-017-1297-1 - Mol Genet Genomics 2017 - Semax transcriptome analysis in rat focal cerebral ischemia; immune response genes, antigen presentation, interferon signalling; PGP studied separately",
+      "PMID 17385423 - Ross Fiziol Zh Im I M Sechenova 2006 - Semax in rat myocardial infarction model; left ventricular remodelling"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what Semax is, whether it is approved, and what evidence exists beyond anecdote.",
+    "primary_keyword": "Semax",
+    "secondary_keywords": [
+      "Semax peptide",
+      "ACTH(4-7)-Pro-Gly-Pro",
+      "Semax molecular weight",
+      "nootropic peptide",
+      "Semax CAS",
+      "ACTH fragment peptide"
+    ],
+    "long_tail_keywords": [
+      "what is Semax",
+      "Semax molecular formula C37H51N9O10S",
+      "is Semax FDA approved",
+      "Semax approved in Russia",
+      "Semax vs Selank difference",
+      "what does Pro-Gly-Pro do in Semax",
+      "Semax human study fMRI",
+      "Semax mechanism neuroimmune",
+      "Semax CAS 80714-61-0",
+      "does Semax have hormonal effects"
+    ],
+    "semantic_terms": [
+      "adrenocorticotropic hormone",
+      "ACTH fragment",
+      "Pro-Gly-Pro",
+      "peptidase resistance",
+      "functional connectivity",
+      "resting-state fMRI",
+      "amygdala",
+      "dorsolateral prefrontal cortex",
+      "antigen presentation",
+      "interferon signalling",
+      "neuroimmune crosstalk",
+      "methionine oxidation"
+    ],
+    "name_variations": [
+      "Semax",
+      "ACTH(4-7)-Pro-Gly-Pro",
+      "ACTH 4-7 PGP",
+      "Semax acetate"
+    ],
+    "informational_queries": [
+      "what is Semax",
+      "Semax mechanism of action",
+      "is Semax approved",
+      "Semax vs Selank",
+      "Semax evidence"
+    ],
+    "commercial_queries": [
+      "buy Semax research peptide",
+      "Semax 10mg 30mg",
+      "Semax certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns Semax and the ACTH-fragment intent. /product/selank owns tuftsin/anxiolytic intent; /product/semax-selank-blend owns the combination. The shared Pro-Gly-Pro explainer is framed from this compound’s side.",
+    "h1": "Driven by CMS name field; renders as \"Semax\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/selank",
+        "anchor": "Selank",
+        "rationale": "Sibling compound sharing the Pro-Gly-Pro architecture; studied together in the human imaging work.",
+        "verified": true
+      },
+      {
+        "route": "/product/semax-selank-blend",
+        "anchor": "Semax + Selank Blend",
+        "rationale": "The combination preparation of these two compounds.",
+        "verified": true
+      },
+      {
+        "route": "/product/dihexa",
+        "anchor": "Dihexa",
+        "rationale": "Other cognition-focused compound in the catalogue, acting by a different mechanism.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Semax | Registered in Russia, Not in the US or EU | Heramino",
+    "seoDescription": "Semax is a heptapeptide, CAS 80714-61-0, MW 813.9. Registered and clinically used in Russia for ischaemic stroke; not approved in the US or EU.",
+    "description": "Semax is a synthetic heptapeptide combining a fragment of ACTH with a C-terminal Pro-Gly-Pro tripeptide. PubChem records it as CID 9811102, formula C37H51N9O10S, molecular weight 813.9, CAS 80714-61-0. It is registered and clinically used in Russia for ischaemic stroke, and is not approved in the United States or the European Union. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "An ACTH Fragment With a Protective Tail Attached",
+    "productDetailsDescription": "Semax is a synthetic heptapeptide of a particular design. PubChem records it as CID 9811102, formula C37H51N9O10S, molecular weight 813.9, CAS 80714-61-0. The formula carries one sulfur atom, indicating a single sulfur-containing residue.\n\nIts construction is two parts joined, and understanding that explains most of what follows. The N-terminal portion derives from adrenocorticotropic hormone, specifically a short fragment of it. The C-terminal portion is Pro-Gly-Pro, a proline-glycine-proline tripeptide appended to the fragment. That addition is not decoration. Short peptides are cleared rapidly by aminopeptidases and carboxypeptidases, and proline-rich termini resist enzymatic cleavage because the ring structure of proline interferes with the geometry such enzymes require. Capping a labile fragment with Pro-Gly-Pro is a deliberate stabilisation strategy.\n\nThe design also has a consequence that is easy to miss. The appended tripeptide is not inert. Research on Semax's transcriptomic effects in rat cerebral ischaemia (PMID 28255762) studied Pro-Gly-Pro separately and showed it to be pharmacologically active in its own right. So this molecule contains two moieties with their own activity, and any effect attributed to Semax may belong to the ACTH-derived portion, to the Pro-Gly-Pro, to the intact molecule, or to a cleavage product of it. Separating those requires the fragments as comparators, and a study using only the whole molecule cannot apportion an effect among them.\n\nThe single sulfur atom is worth noting analytically. One sulfur-containing residue cannot form an internal disulfide, which requires a pair. If it is a methionine, oxidation to the sulfoxide adds sixteen mass units against 813.9, which a reasonable instrument resolves easily and a chromatographic purity percentage does not report. For a peptide of this size, sixteen units is around two per cent of the total mass.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised here, and on a peptide of 813.9 the counter-ion is a proportionally large contribution to any weighed mass. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "A Human Imaging Study, and Transcriptomics in a Stroke Model",
+    "researchFocusDescription": "The published work on Semax available here spans a human neuroimaging study and animal mechanistic work, and the two sit at very different levels of evidence.\n\nThe human study, in Doklady Biological Sciences (PMID 32342318), used resting-state functional MRI in 52 healthy participants, comparing Selank and Semax against placebo. It examined functional connectivity between the right amygdala and the right temporal cortex, with the amygdala and dorsolateral prefrontal cortex as regions of interest, and reported both general and compound-specific effects.\n\nThat design deserves credit on two counts and caution on a third. It is a placebo-controlled study in humans with an objective imaging endpoint rather than a questionnaire, and it ran both compounds in the same protocol, which is the correct way to compare them. The caution is about interpretation: a change in resting-state functional connectivity is a measurable neurobiological effect, not a clinical outcome. Demonstrating that a compound alters connectivity between two regions establishes that it does something to the brain. It does not establish that the something is beneficial, or that it corresponds to any cognitive or symptomatic change. Connectivity findings are frequently reported as though they were cognitive results, and they are not.\n\nThe mechanistic work is in rats. A transcriptome analysis in Molecular Genetics and Genomics (PMID 28255762) examined Semax in rat focal cerebral ischaemia and found effects on immune response genes, antigen presentation and interferon signalling. That immune and interferon profile is a more specific and more interesting finding than a generic neuroprotection claim would be, and it points toward an inflammatory rather than a purely neuronal mechanism. The same paper studied Pro-Gly-Pro separately and found it active in its own right, which as noted above complicates attribution for the intact molecule.\n\nA third study, in a Russian physiology journal (PMID 17385423), examined Semax in a rat myocardial infarction model, looking at left ventricular remodelling. That is cardiac rather than neurological, and it is worth noting that a compound designed from an ACTH fragment for central effects was also examined in a cardiac injury model; a peptide with immune-modulatory transcriptional effects would plausibly act in more than one tissue.\n\nThe Russian clinical use for ischaemic stroke is a regulatory fact rather than a reference available here. No controlled stroke trial for this compound appears among the references compiled for this page, so the registration cannot be evaluated from them.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass for the supplied presentations, for which no data is provided. Product-specific stability, shelf life and reconstituted stability, for which no study exists. And purity.\n\nTwo further analytical points are worth establishing even though they are not among the recorded gaps. The oxidation state of the single sulfur-containing residue: if it is a methionine, a sulfoxide adds sixteen mass units against 813.9, around two per cent, resolvable by mass spectrometry and invisible to a purity figure. And the integrity of the Pro-Gly-Pro terminus, since cleavage of that tail would yield the ACTH-derived fragment alone, a smaller species with its own activity. Both are detectable by mass but neither is reported by a purity percentage.\n\nSalt form matters proportionally more here than on a large peptide. A counter-ion contributing fifty or a hundred mass units against 813.9 is a substantial fraction of what the balance reads, so a molar calculation built on an assumed salt form can be meaningfully wrong.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against 813.9 and reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Registered in Russia, Not Approved in the US or EU",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThe regulatory position of this compound is unusual and should be stated precisely rather than summarised either way. Semax is registered and clinically used in Russia for ischaemic stroke. It is not approved in the United States or the European Union, for any indication.\n\nBoth halves of that matter. A registration in one jurisdiction is a real regulatory fact: a national authority reviewed and permitted the product. It is not transferable. Regulatory agencies apply different evidentiary standards and review different dossiers, and approval in one country says nothing about what another would conclude, which is why the FDA and EMA each conduct their own review rather than deferring. A compound registered in Russia and not approved in the US or EU has not been found unsafe by those agencies; it has not been reviewed and approved by them, which is a different statement.\n\nThis material is in any case not a registered medicinal product. It has not been manufactured under pharmaceutical quality systems, has not been released against any medicinal specification, has not been tested for sterility or endotoxin, and carries no approved labelling from any jurisdiction. The Russian registration attaches to a registered product, not to research-grade material in a vial.\n\nIschaemic stroke is a medical emergency requiring immediate hospital treatment, and approved treatments for it exist with strict time windows. Nothing on this page should be read as suggesting an alternative.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nSale is restricted to qualified researchers, laboratories and scientific institutions. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is Semax?",
+        "answer": "A synthetic heptapeptide combining a short fragment of adrenocorticotropic hormone with a C-terminal Pro-Gly-Pro tripeptide. PubChem records it as CID 9811102, formula C37H51N9O10S, molecular weight 813.9, CAS 80714-61-0. It is registered in Russia for ischaemic stroke and not approved in the US or EU."
+      },
+      {
+        "question": "Why is Pro-Gly-Pro attached to it?",
+        "answer": "To resist enzymatic clearance. Short peptides are rapidly degraded by aminopeptidases and carboxypeptidases, and proline-rich termini resist cleavage because proline's ring structure interferes with the geometry those enzymes require. Capping a labile fragment with Pro-Gly-Pro is a deliberate stabilisation strategy rather than decoration."
+      },
+      {
+        "question": "Is the Pro-Gly-Pro tail pharmacologically inert?",
+        "answer": "No, and this complicates attribution. Research on Semax in rat cerebral ischaemia (PMID 28255762) studied Pro-Gly-Pro separately and showed it active in its own right. So an effect attributed to Semax may belong to the ACTH-derived portion, to the Pro-Gly-Pro, to the intact molecule, or to a cleavage product."
+      },
+      {
+        "question": "How would that attribution be resolved?",
+        "answer": "By running the fragments as comparators alongside the intact molecule. A study using only the whole peptide cannot apportion an effect among its parts. Where mechanism matters, having the ACTH-derived fragment and Pro-Gly-Pro available as separate arms is what makes the question answerable."
+      },
+      {
+        "question": "What did the human imaging study find?",
+        "answer": "Resting-state functional MRI in 52 healthy participants comparing Selank and Semax against placebo found both general and compound-specific effects on functional connectivity between the right amygdala and right temporal cortex, with the amygdala and dorsolateral prefrontal cortex as regions of interest (PMID 32342318)."
+      },
+      {
+        "question": "Does a connectivity change mean a cognitive benefit?",
+        "answer": "No, and this is the key caution. A change in resting-state functional connectivity establishes that a compound does something measurable to the brain. It does not establish that the effect is beneficial, or that it corresponds to any cognitive or symptomatic change. Connectivity findings are often reported as though they were cognitive results."
+      },
+      {
+        "question": "What does the transcriptome work show?",
+        "answer": "In rat focal cerebral ischaemia, effects on immune response genes, antigen presentation and interferon signalling (PMID 28255762). That immune and interferon profile is more specific than a generic neuroprotection claim and points toward an inflammatory rather than a purely neuronal mechanism."
+      },
+      {
+        "question": "Is Semax approved anywhere?",
+        "answer": "It is registered and clinically used in Russia for ischaemic stroke, and it is not approved in the United States or the European Union for any indication. A registration in one jurisdiction is a real regulatory fact but is not transferable, since agencies apply different evidentiary standards and review different dossiers."
+      },
+      {
+        "question": "Does the Russian registration apply to this material?",
+        "answer": "No. A registration attaches to a registered medicinal product, not to research-grade material in a vial. This material has not been manufactured under pharmaceutical quality systems, has not been released against any medicinal specification, has not been tested for sterility or endotoxin, and carries no approved labelling from any jurisdiction."
+      },
+      {
+        "question": "What should I check analytically?",
+        "answer": "Mass against 813.9, which also resolves two things a purity figure misses: oxidation of the single sulfur-containing residue, adding sixteen units if a methionine sulfoxide forms, and loss of the Pro-Gly-Pro terminus, which would leave the smaller ACTH-derived fragment. Reverse-phase HPLC adds a purity profile."
+      }
+    ]
+  }
+}

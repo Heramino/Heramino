@@ -1,0 +1,228 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "dsip",
+    "qc": {
+      "main_content_words": 2656,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction. No completed randomised controlled trial in humans was identified in the PubMed-indexed literature.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "54.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "DSIP 10mg.png",
+        "upload_as": "amino-dsip-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      }
+    ],
+    "name_vs_evidence_flag": "The compound's NAME asserts its claimed effect. \"Delta sleep-inducing peptide\" was named for an effect reported in early animal work; the name is not evidence. No completed randomised controlled trial of DSIP for sleep in humans was identified in the indexed literature. The page states this and does not treat the name as a finding.",
+    "phosphorylated_form_flag": "IMPORTANT: the most substantive recent sleep-architecture work used PHOSPHORYLATED DSIP (p-DSIP), which is a chemically distinct molecule from DSIP. Findings obtained with p-DSIP do not transfer to unmodified DSIP, and the page states this.",
+    "references": [
+      "PubChem CID 68816 (PUG REST, verified 2026-11-09, matched name \"delta sleep-inducing peptide\"): C35H48N10O15, MW 848.8, CAS 62568-57-4.",
+      "PMID 30107169 doi:10.1016/j.lfs.2018.08.026 - Life Sci 209:282-290 - Defence Institute of Physiology and Allied Sciences, India. Used PHOSPHORYLATED DSIP (p-DSIP), 10 micrograms/kg intraperitoneally, in Morris-water-maze-trained rats exposed to simulated high altitude (7620 m) hypobaric hypoxia. p-DSIP enhanced non-REM and REM sleep and improved maze performance; lowered monoamine levels and tyrosine hydroxylase expression; increased MAO-A, GAD and ChAT expression. Naloxone, a mu-opioid receptor antagonist, altered navigational memory and decreased hippocampal CREB and p-CREB, suggesting suppression of the sleep-inducing effect of p-DSIP - implying opioid-receptor involvement. RAT STUDY, PHOSPHORYLATED FORM.",
+      "PMID 26902351 doi:10.1007/s10517-016-3186-8 - Bull Exp Biol Med 160(4):421-4 - Kursk State Medical University, Russia. DSIP at 40, 120 and 360 micrograms/kg intraperitoneally in Wistar rats under restraint stress. NON-MONOTONIC: 40 micrograms/kg produced the most pronounced effect on catalase, SOD and malondialdehyde; \"no significant changes were found after administration of this peptide in other doses\" under acute stress; and \"increasing the peptide dose to 360 micrograms/kg ABOLISHED its effects.\" RAT STUDY, oxidative-stress endpoints, not sleep."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Any human randomised controlled trial outcome - none identified in the indexed literature",
+      "Whether unmodified DSIP reproduces the sleep-architecture findings obtained with phosphorylated DSIP - not established",
+      "Receptor or molecular target - no established receptor was identified; one rat study implicates mu-opioid receptor involvement indirectly via naloxone"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with scepticism. The searcher wants to know what DSIP is and whether it actually does what its name says.",
+    "primary_keyword": "DSIP",
+    "secondary_keywords": [
+      "delta sleep-inducing peptide",
+      "DSIP peptide",
+      "DSIP molecular weight",
+      "DSIP CAS 62568-57-4",
+      "p-DSIP",
+      "DSIP sleep"
+    ],
+    "long_tail_keywords": [
+      "what is DSIP",
+      "does DSIP actually help sleep",
+      "DSIP human clinical trials",
+      "DSIP molecular formula C35H48N10O15",
+      "DSIP vs phosphorylated DSIP",
+      "DSIP receptor target",
+      "DSIP dose response non-monotonic",
+      "is DSIP approved",
+      "DSIP WAGGDASGE sequence",
+      "DSIP certificate of analysis"
+    ],
+    "semantic_terms": [
+      "delta wave sleep",
+      "non-REM sleep",
+      "REM sleep",
+      "sleep architecture",
+      "telemetric recording",
+      "hypobaric hypoxia",
+      "Morris water maze",
+      "CREB",
+      "naloxone",
+      "mu-opioid receptor",
+      "tyrosine hydroxylase",
+      "monoamine oxidase A",
+      "non-monotonic dose response",
+      "isoaspartate",
+      "phosphorylation"
+    ],
+    "name_variations": [
+      "DSIP",
+      "delta sleep-inducing peptide",
+      "WAGGDASGE",
+      "Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu",
+      "p-DSIP (phosphorylated) is a DISTINCT molecule",
+      "melatonin is not a peptide and is unrelated"
+    ],
+    "informational_queries": [
+      "what is DSIP",
+      "does DSIP work for sleep",
+      "DSIP human studies",
+      "DSIP vs p-DSIP",
+      "DSIP mechanism"
+    ],
+    "commercial_queries": [
+      "buy DSIP",
+      "DSIP 10mg",
+      "delta sleep inducing peptide research",
+      "DSIP COA"
+    ],
+    "cannibalisation_check": "Owns DSIP and the name-is-not-evidence and p-DSIP-distinction intents. /product/selank owns anxiolytic peptide intent; /product/semax owns nootropic peptide intent. No overlap with melatonin or orexin-antagonist intent, which are not in this catalogue.",
+    "h1": "Driven by CMS name field; renders as \"DSIP\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/selank",
+        "anchor": "Selank",
+        "rationale": "Other short peptide in the catalogue with central-nervous-system claims; useful contrast in evidence quality.",
+        "verified": true
+      },
+      {
+        "route": "/product/semax",
+        "anchor": "Semax",
+        "rationale": "Other short CNS-focused peptide with a documented human imaging study; direct contrast with a compound having none.",
+        "verified": true
+      },
+      {
+        "route": "/product/epitalon",
+        "anchor": "Epitalon",
+        "rationale": "Another short peptide where the evidence base is narrow relative to its reputation; parallel methodological caution.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "DSIP | Delta Sleep-Inducing Peptide, No Known Receptor | Heramino",
+    "seoDescription": "DSIP is a nonapeptide, CAS 62568-57-4, MW 848.8. Two rat studies, no human RCT, no established receptor, and the sleep data used a phosphorylated form.",
+    "description": "DSIP, delta sleep-inducing peptide, is a nonapeptide first identified in connection with sleep research. PubChem records it as CID 68816, formula C35H48N10O15, molecular weight 848.8, CAS 62568-57-4. No established receptor or molecular target was identified for it, and no completed randomised controlled trial in humans appears in the PubMed-indexed literature. Supplied as a solid for laboratory research use only.",
+    "productDetailsTitle": "A Named Peptide Without a Known Receptor",
+    "productDetailsDescription": "DSIP stands for delta sleep-inducing peptide, a nonapeptide that takes its name from the electroencephalographic delta activity of deep sleep. PubChem records it as CID 68816, formula C35H48N10O15, molecular weight 848.8, CAS 62568-57-4. The formula contains no sulfur, so there is no disulfide bridge and none of the oxidation-state ambiguity that complicates many peptides.\n\nThe name is the first thing to treat carefully. Delta sleep-inducing peptide describes a hypothesis about function that was attached to the molecule at discovery, not a demonstrated mechanism. Compound names of that kind become self-reinforcing: a reader meets the name, infers the activity, and treats the inference as established. The sources available for this product do not support that inference as a settled matter.\n\nThe more striking gap is at the receptor level. No established receptor or molecular target was identified for DSIP. For a peptide that has been known and named for decades, that is unusual and worth stating plainly. Most peptides in this catalogue have at least a proposed target; here there is no accepted answer to the question of what the molecule binds. One rat study implicates mu-opioid receptor involvement, and only indirectly, through the observation that naloxone altered the outcome. That is a pharmacological inference from an antagonist experiment, which suggests a pathway is involved somewhere without identifying a binding site for this peptide.\n\nThe practical consequence is that no receptor-level assay or binding study can be designed for this compound from the published record, because there is no established target to assay against. Work on DSIP is necessarily phenotypic: measure an outcome and observe whether the peptide changes it. That is a legitimate approach but it is a weaker position from which to interpret a result.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. That is a fill mass rather than a statement of peptide content; salt form and counter-ion content are not characterised here and both affect molar calculations, which matters proportionally more for a peptide of 848.8 than for a large one. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Two Rat Studies, a Modified Form and a Dose Response That Reverses",
+    "researchFocusDescription": "The evidence compiled for this product consists of two rat studies. Both are informative, and both carry a caveat that changes what can be concluded.\n\nThe sleep study comes from the Defence Institute of Physiology and Allied Sciences in India, published in Life Sciences (PMID 30107169). Morris-water-maze-trained rats were exposed to simulated high-altitude hypobaric hypoxia equivalent to 7,620 metres and given 10 micrograms per kilogram intraperitoneally. The peptide enhanced non-REM and REM sleep and improved maze performance. It lowered monoamine levels and tyrosine hydroxylase expression and increased MAO-A, GAD and ChAT expression. Naloxone, a mu-opioid receptor antagonist, altered navigational memory and decreased hippocampal CREB and phosphorylated CREB, suggesting suppression of the sleep-inducing effect and implying opioid-receptor involvement.\n\nThe caveat is central. That study used phosphorylated DSIP, p-DSIP, not the unmodified peptide. Phosphorylation adds a charged phosphate group, and in peptide pharmacology such a modification routinely changes solubility, stability, membrane behaviour and target interaction. Whether unmodified DSIP reproduces those sleep-architecture findings is not established, and it is recorded as unverified for this product. This is the best sleep evidence available for the compound, and it was obtained with a different chemical species.\n\nThe second study, from Kursk State Medical University, appeared in the Bulletin of Experimental Biology and Medicine (PMID 26902351). Wistar rats under restraint stress received unmodified DSIP at 40, 120 or 360 micrograms per kilogram intraperitoneally, with oxidative-stress endpoints rather than sleep: catalase, superoxide dismutase and malondialdehyde. The 40 microgram dose produced the most pronounced effect. At the remaining doses under acute stress the paper reports nothing reaching significance, and it records that raising the dose to 360 micrograms per kilogram wiped the effects out altogether.\n\nA dose response in which the lowest dose works, the middle does nothing significant and the highest abolishes the effect is not a conventional curve. It may reflect a narrow effective window, a compensatory response at higher exposure, or variability in a small study. Whatever the explanation, it means that more is not better for this compound in that model, and that any experiment assuming a monotonic relationship would be poorly designed.\n\nNo human randomised controlled trial outcome was identified in the indexed literature. Claims about DSIP improving sleep in people therefore rest on a rat study of a phosphorylated analogue, which is a long way from a human result.\n\nHeramino has not conducted research on this compound, and neither study used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status for This Material",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, affecting molar calculations. Peptide content against fill mass for the supplied presentations. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Any human randomised controlled trial outcome, none having been identified in the indexed literature. Whether unmodified DSIP reproduces the sleep-architecture findings obtained with phosphorylated DSIP, which is not established. And the receptor or molecular target, no established receptor having been identified, with one rat study implicating mu-opioid involvement only indirectly via naloxone.\n\nThe last two of those are not lot-level gaps. They are gaps in what is known about the compound, and they constrain what any experiment with it can conclude regardless of how well characterised a particular vial turns out to be.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present against the catalogued mass of 848.8 and would also distinguish the unmodified peptide from a phosphorylated form, the phosphate adding about 80 mass units. Reverse-phase HPLC with UV detection gives a purity profile.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nDSIP is not approved as a medicine in any jurisdiction, for any indication. There is no approved labelling, no established dosing and no post-marketing surveillance, and no completed randomised controlled trial in humans was identified in the indexed literature. Sleep disorders are diagnosable conditions requiring clinical assessment, and approved treatments for them exist.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The microgram-per-kilogram figures appearing in the research descriptions above are reported parameters from rat studies, not instructions, and they are expressed per kilogram of animal body weight in experimental protocols that have no human counterpart.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is DSIP?",
+        "answer": "A nonapeptide named delta sleep-inducing peptide after the electroencephalographic delta activity of deep sleep. PubChem records it as CID 68816, formula C35H48N10O15, molecular weight 848.8, CAS 62568-57-4. It is not approved as a medicine in any jurisdiction."
+      },
+      {
+        "question": "Does the name describe what it does?",
+        "answer": "The name describes a hypothesis attached to the molecule at discovery, not a demonstrated mechanism. Names of that kind are self-reinforcing: a reader meets the name, infers the activity and treats the inference as established. The sources available for this product do not support that as a settled matter."
+      },
+      {
+        "question": "What receptor does DSIP act on?",
+        "answer": "Searching turned up no settled receptor or molecular target, which is a strange gap for a peptide that has carried a name for decades. One rat study implicates mu-opioid receptor involvement, and only indirectly, through naloxone altering the outcome. That is an inference from an antagonist experiment rather than identification of a binding site."
+      },
+      {
+        "question": "Why does the missing receptor matter practically?",
+        "answer": "Because no receptor-level binding or displacement assay can be designed from the published record; there is no established target to assay against. Work on this compound is necessarily phenotypic, measuring an outcome and observing whether the peptide changes it. That is legitimate but a weaker position from which to interpret a result."
+      },
+      {
+        "question": "What did the sleep study show?",
+        "answer": "In rats exposed to simulated high altitude at 7,620 metres, 10 micrograms per kilogram intraperitoneally enhanced non-REM and REM sleep and improved Morris water maze performance, lowered monoamines and tyrosine hydroxylase, and increased MAO-A, GAD and ChAT expression (PMID 30107169). Naloxone suppressed the sleep-inducing effect and decreased hippocampal CREB and phosphorylated CREB."
+      },
+      {
+        "question": "Was that study done with this compound?",
+        "answer": "Not exactly, and this is the key caveat. It used phosphorylated DSIP, not the unmodified peptide. Phosphorylation adds a charged group that routinely changes solubility, stability, membrane behaviour and target interaction. Whether unmodified DSIP reproduces those findings is not established and is recorded as unverified."
+      },
+      {
+        "question": "What happened in the oxidative stress study?",
+        "answer": "Wistar rats under restraint stress received unmodified DSIP at 40, 120 or 360 micrograms per kilogram (PMID 26902351). The 40 microgram dose produced the most pronounced effect on catalase, superoxide dismutase and malondialdehyde. Nothing reached significance at the remaining doses under acute stress, and at 360 micrograms per kilogram the effects were wiped out."
+      },
+      {
+        "question": "Why does that dose response matter?",
+        "answer": "Because it is not a conventional curve: the lowest dose worked, the middle did nothing significant, and the highest abolished the effect. That may reflect a narrow effective window, a compensatory response, or variability in a small study. Whatever the cause, more is not better in that model, and any design assuming a monotonic relationship would be poor."
+      },
+      {
+        "question": "Is there human evidence for DSIP and sleep?",
+        "answer": "No human randomised controlled trial outcome was identified in the indexed literature. Claims about DSIP improving sleep in people rest on a rat study of a phosphorylated analogue under simulated high-altitude hypoxia, which is several steps removed from a human result in ordinary conditions."
+      },
+      {
+        "question": "How would I confirm the material is unmodified DSIP?",
+        "answer": "By mass. The catalogued mass is 848.8, and a phosphate group adds about 80 units, so mass spectrometry distinguishes the unmodified peptide from a phosphorylated form straightforwardly. Reverse-phase HPLC with UV detection adds a purity profile. Neither has been applied to this lot by Heramino."
+      }
+    ]
+  }
+}

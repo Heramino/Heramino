@@ -1,0 +1,234 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "glutathione",
+    "qc": {
+      "main_content_words": 3090,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED as a drug in any jurisdiction; no FDA-approved injectable glutathione product was identified. This is an endogenous tripeptide, widely sold as an oral dietary supplement, and a standard laboratory biochemical reagent.",
+    "variants_from_csv": [
+      {
+        "variant": "600mg",
+        "price_usd": "54.99"
+      },
+      {
+        "variant": "1500mg",
+        "price_usd": "76.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "600mg",
+        "source_file": "Glutathione 600mg.png",
+        "upload_as": "amino-glutathione-600mg.png"
+      },
+      {
+        "variant": "1500mg",
+        "source_file": "Glutathione 1500mg.png",
+        "upload_as": "amino-glutathione-1500mg.png"
+      }
+    ],
+    "unusual_bond_note": "Glutathione is a tripeptide with a GAMMA-peptide bond: the glutamate is linked through its side-chain carboxyl rather than its alpha-carboxyl. This is why ordinary peptidases do not cleave it and why it is degraded instead by the specific enzyme gamma-glutamyltransferase. The shared lyophilised-peptide storage boilerplate was deliberately NOT used; a bespoke paragraph covering free-thiol oxidation was written instead.",
+    "references": [
+      "PubChem CID 124886 (PUG REST, verified 2026-11-09, matched name \"glutathione\"): C10H17N3O6S, MW 307.33, CAS 70-18-8.",
+      "PMID 24791752 doi:10.1007/s00394-014-0706-z - Eur J Nutr 54(2):251-63 - Penn State; 6-MONTH RANDOMISED, DOUBLE-BLINDED, PLACEBO-CONTROLLED trial of oral GSH (250 or 1000 mg/day) in 54 non-smoking adults. At 6 months mean GSH increased 30-35% in erythrocytes, plasma and lymphocytes and 260% in buccal cells in the high-dose group (P < 0.05); 17% in blood and 29% in erythrocytes in the low-dose group (P < 0.05). Increases were dose- and time-dependent and RETURNED TO BASELINE after a 1-month washout. Oxidised:reduced glutathione ratio in whole blood decreased at 6 months. Natural killer cytotoxicity increased more than two-fold versus placebo at 3 months in the high-dose group (P < 0.05). Authors state this shows \"for the first time\" that daily oral GSH increased body compartment stores.",
+      "PMID 26262996 doi:10.1016/j.redox.2015.07.012 - Redox Biol 6:198-205 - three-week randomised crossover, 20 volunteers with metabolic syndrome, comparing a sublingual GSH form against oral GSH and N-acetylcysteine. States at the outset that GSH's \"very low bioavailability limits the interest of a supplementation.\" Reports increased total and reduced plasma GSH and a higher GSH/GSSG ratio (P = 0.003) for sublingual versus oral, and increased plasma vitamin E only in the sublingual group (0.83 micromol/g; P = 0.04). CONFLICT OF INTEREST: two of the four authors list affiliation with Laboratoires Le Stum, the company behind the sublingual product being favoured."
+    ],
+    "unverified": [
+      "Oxidised (GSSG) content for any given lot - the free thiol oxidises readily in air and the disulfide dimer is a distinct chemical entity; not addressed by a purity figure reported without reference to it",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Product-specific stability and solution stability - no study supplied, none claimed",
+      "Whether the 600 mg and 1500 mg figures are reduced-GSH content or as-is mass including oxidised material - not stated"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational with a verification component. The searcher wants to know what glutathione is, whether supplementation works, and how GSH differs from GSSG.",
+    "primary_keyword": "Glutathione",
+    "secondary_keywords": [
+      "GSH",
+      "reduced glutathione",
+      "glutathione molecular weight",
+      "glutathione CAS 70-18-8",
+      "GSH vs GSSG",
+      "glutathione bioavailability"
+    ],
+    "long_tail_keywords": [
+      "what is glutathione",
+      "does oral glutathione work",
+      "glutathione molecular formula C10H17N3O6S",
+      "GSH GSSG ratio oxidative stress",
+      "why is glutathione a gamma peptide bond",
+      "glutathione gamma-glutamyltransferase degradation",
+      "is injectable glutathione FDA approved",
+      "glutathione Ellman assay thiol",
+      "glutathione vs N-acetylcysteine",
+      "glutathione certificate of analysis"
+    ],
+    "semantic_terms": [
+      "tripeptide",
+      "gamma-peptide bond",
+      "gamma-glutamyltransferase",
+      "free thiol",
+      "sulfhydryl",
+      "disulfide",
+      "GSSG",
+      "glutathione peroxidase",
+      "glutathione S-transferase",
+      "phase II detoxification",
+      "redox state",
+      "oxidative stress",
+      "natural killer cytotoxicity",
+      "washout period",
+      "conflict of interest",
+      "Ellman's reagent"
+    ],
+    "name_variations": [
+      "Glutathione",
+      "GSH",
+      "reduced glutathione",
+      "L-glutathione",
+      "gamma-L-glutamyl-L-cysteinylglycine",
+      "GSSG is the oxidised dimer, a DISTINCT entity",
+      "N-acetylcysteine is a different compound"
+    ],
+    "informational_queries": [
+      "what is glutathione",
+      "does glutathione supplementation work",
+      "GSH vs GSSG",
+      "glutathione bioavailability",
+      "glutathione antioxidant mechanism"
+    ],
+    "commercial_queries": [
+      "buy glutathione 600mg",
+      "glutathione 1500mg",
+      "reduced glutathione reagent",
+      "glutathione COA"
+    ],
+    "cannibalisation_check": "Owns glutathione and the GSH/GSSG and oral-bioavailability intents. /product/nad owns the coenzyme and precursor-distinction intent; /product/l-carnitine owns carnitine. All three are endogenous non-peptide-drug metabolites and cross-link rather than restate.",
+    "h1": "Driven by CMS name field; renders as \"Glutathione\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/nad",
+        "anchor": "NAD+",
+        "rationale": "Other endogenous cofactor in the catalogue with a closely parallel membrane-permeability and precursor-versus-product problem.",
+        "verified": true
+      },
+      {
+        "route": "/product/l-carnitine",
+        "anchor": "L-Carnitine",
+        "rationale": "Co-component of the Combined Metabolic Activator formulations discussed on the NAD+ page; adjacent metabolite intent.",
+        "verified": true
+      },
+      {
+        "route": "/product/kpv",
+        "anchor": "KPV",
+        "rationale": "The other tripeptide in the catalogue, linked by ordinary alpha-peptide bonds; direct structural contrast with the gamma linkage.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Glutathione | GSH Tripeptide, Oxidation and Bioavailability | Heramino",
+    "seoDescription": "Glutathione is the endogenous tripeptide GSH, CAS 70-18-8. What a 6-month randomised oral trial showed, why bioavailability is contested, and the GSSG problem.",
+    "description": "Glutathione is an endogenous tripeptide of glutamate, cysteine and glycine, abbreviated GSH. PubChem records it as CID 124886, formula C10H17N3O6S, molecular weight 307.33, CAS 70-18-8. Its free thiol oxidises readily in air to the disulfide dimer GSSG, a distinct chemical entity. Supplied for laboratory research use only. No jurisdiction approves it as a drug, and a search for an FDA-approved injectable glutathione product returned nothing.",
+    "productDetailsTitle": "A Free Thiol That Will Not Sit Still",
+    "productDetailsDescription": "Glutathione is a tripeptide of glutamate, cysteine and glycine, abbreviated GSH, and it is among the most abundant small molecules in living cells. PubChem records it as CID 124886, formula C10H17N3O6S, molecular weight 307.33, CAS 70-18-8. Unlike most compounds in this catalogue it is not a designed or investigational substance: it is an endogenous metabolite, a standard laboratory biochemical reagent, and a widely sold oral dietary supplement.\n\nIts defining chemical feature is the cysteine thiol. A free sulfhydryl group is reactive, and in air it oxidises readily: two GSH molecules couple through their thiols to form the disulfide dimer, glutathione disulfide, GSSG. That is not a degradation product in the vague sense of the word. It is a different compound with a different mass, different chemistry and, in biological terms, the opposite redox meaning. The ratio of reduced to oxidised glutathione is itself a standard measure of a cell's redox state, which is precisely why the distinction cannot be treated casually.\n\nThe consequence for supplied material is specific. The oxidised content of any given lot is unverified here, and a purity figure reported without reference to GSSG does not address it. A chromatographic purity result that counts the disulfide as part of the main component, or that was obtained under conditions where oxidation occurred during sample handling, says nothing useful about the reduced content of what is actually in the vial. If the reduced form is what an experiment requires, it should be quantified as such, with a method that resolves GSH from GSSG.\n\nThat question propagates into the label. Whether the 600 mg and 1500 mg figures refer to reduced glutathione content or to as-is mass including oxidised material is not stated, and the two readings are not interchangeable. Where exact reduced-GSH quantity matters, it should be measured rather than inferred from the presentation size.\n\nThis product ships as a solid sealed into a glass vial. It should be kept sealed and allowed to reach room temperature before opening, and prepared solutions of a free thiol are best treated as short-lived; no product-specific stability or solution stability study exists, so neither is claimed.",
+    "researchFocusTitle": "Bioavailability: One Good Trial, One Conflicted Comparison",
+    "researchFocusDescription": "The interesting scientific question about supplemental glutathione is not what it does inside a cell, which is well established, but whether taking it raises the amount inside cells at all. The two trials compiled here come down on different sides of that, and the difference between them is instructive.\n\nThe stronger study is a six-month randomised, double-blinded, placebo-controlled trial from Penn State published in the European Journal of Nutrition (PMID 24791752). Fifty-four non-smoking adults received oral GSH at 250 or 1000 mg per day. At six months, the high-dose group showed mean increases of 30 to 35 per cent in erythrocytes, plasma and lymphocytes and 260 per cent in buccal cells, all with P below 0.05; the low-dose group showed 17 per cent in blood and 29 per cent in erythrocytes. Increases were dose- and time-dependent. The whole-blood oxidised-to-reduced ratio decreased at six months, and natural killer cell cytotoxicity increased more than two-fold versus placebo at three months in the high-dose group. The authors state this shows for the first time that daily oral GSH increased body compartment stores.\n\nTwo features of that trial deserve emphasis. Six months is a long duration for a supplement study, and the effects were dose- and time-dependent, which is the pattern a real pharmacological effect produces. But the increases returned to baseline after a one-month washout. Whatever was achieved was maintained only while supplementation continued, which is a meaningful qualification on any claim about replenishing stores.\n\nThe second study pulls the other way and must be read with its conflict in view. A three-week randomised crossover in Redox Biology (PMID 26262996) compared a sublingual GSH form against oral GSH and N-acetylcysteine in twenty volunteers with metabolic syndrome. It states at the outset that GSH's very low bioavailability limits the interest of a supplementation, and reports increased total and reduced plasma GSH and a higher GSH to GSSG ratio, P equals 0.003, for sublingual versus oral, plus increased plasma vitamin E only in the sublingual group. Two of the four authors list affiliation with Laboratoires Le Stum, the company behind the sublingual product the study favours.\n\nSo a trial with no stated commercial interest in the oral route found oral GSH raised tissue stores over six months, while a shorter study authored in part by a company selling a sublingual alternative opened by dismissing oral bioavailability and found its own product superior. That does not make the second study wrong, but a reader weighing the bioavailability question should see both the design difference and the disclosed interest.\n\nHeramino has not conducted research on this compound, and neither trial used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, and Why a Purity Figure Is Not Enough Here",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nFour properties are unverified. The oxidised GSSG content of any given lot: the free thiol oxidises readily in air, the disulfide dimer is a distinct chemical entity, and this is not addressed by a purity figure reported without reference to it. Purity. Product-specific stability and solution stability, for which no study exists. And whether the 600 mg and 1500 mg figures are reduced-GSH content or as-is mass including oxidised material, which is not stated.\n\nThe first of those is the one that makes a generic purity claim inadequate for this compound. A high purity figure is compatible with substantial oxidation if the method does not separate GSH from GSSG, or if oxidation occurred during sample preparation. Resolving the two requires a method chosen for the purpose, such as reverse-phase HPLC with conditions that separate them, or a thiol-specific assay for reduced content.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nGlutathione holds no drug approval anywhere, and a search for an FDA-approved injectable form of it returned nothing. That last point is worth stating directly because injectable glutathione is widely promoted. The absence of an approved injectable product means no regulator has reviewed any such preparation for safety, effectiveness, sterility or labelling.\n\nThe regulatory position of this substance is layered in a way that invites confusion. Glutathione is an endogenous metabolite, a standard laboratory biochemical reagent, and lawfully sold in many jurisdictions as an oral dietary supplement. None of that makes the material supplied here a supplement or a medicine. It is research-grade material sold for laboratory use, not formulated, not assessed for human consumption, and not offered for ingestion or injection.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The milligram-per-day figures appearing in the trial descriptions above are reported study parameters, not instructions.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid chemical powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is glutathione?",
+        "answer": "An endogenous tripeptide of glutamate, cysteine and glycine, abbreviated GSH, and one of the most abundant small molecules in living cells. PubChem records it as CID 124886, formula C10H17N3O6S, molecular weight 307.33, CAS 70-18-8. It is also a standard laboratory reagent and a widely sold oral dietary supplement."
+      },
+      {
+        "question": "What is GSSG, and why should I care about it?",
+        "answer": "Glutathione disulfide, formed when two GSH molecules couple through their cysteine thiols on exposure to air. It is a distinct compound with a different mass and the opposite redox meaning, not a vague degradation product. The ratio of reduced to oxidised glutathione is itself a standard measure of cellular redox state, so the two cannot be conflated."
+      },
+      {
+        "question": "Does a purity figure tell me the reduced content?",
+        "answer": "Not reliably. A high purity result is compatible with substantial oxidation if the analytical method does not separate GSH from GSSG, or if oxidation occurred during sample handling. Resolving the two needs a method chosen for the purpose, such as HPLC conditions that separate them or a thiol-specific assay for reduced content."
+      },
+      {
+        "question": "Do the 600 mg and 1500 mg figures refer to reduced glutathione?",
+        "answer": "Not stated, and that is recorded as unverified. Whether those figures are reduced-GSH content or as-is mass including oxidised material is not established for this product, and the two readings are not interchangeable. Where exact reduced-GSH quantity matters, it should be measured rather than inferred from the presentation size."
+      },
+      {
+        "question": "Does oral glutathione actually raise tissue levels?",
+        "answer": "The best evidence available here says yes, over months. Across six months, a randomised, double-blinded, placebo-controlled trial in 54 adults (PMID 24791752) measured mean rises at the 1000 mg daily dose of 30 to 35 per cent through erythrocytes, plasma and lymphocytes, and of 260 per cent in buccal cells, at P below 0.05, with the response scaling to both dose and duration."
+      },
+      {
+        "question": "Did those increases persist?",
+        "answer": "No. They returned to baseline after a one-month washout. Whatever was achieved was maintained only while supplementation continued, which is an important qualification on claims about replenishing or restoring stores. The trial also reported a decreased whole-blood oxidised-to-reduced ratio at six months and more than doubled natural killer cell cytotoxicity versus placebo at three months."
+      },
+      {
+        "question": "Why does another study say bioavailability is very low?",
+        "answer": "A three-week crossover in Redox Biology (PMID 26262996) opens by stating that GSH's very low bioavailability limits the interest of a supplementation, and found a sublingual form superior to oral. Two of its four authors list affiliation with Laboratoires Le Stum, the company behind that sublingual product. The disclosed interest and the much shorter duration are both relevant to weighing it against the six-month trial."
+      },
+      {
+        "question": "Is there an approved injectable glutathione product?",
+        "answer": "None was identified. That is worth stating plainly because injectable glutathione is widely promoted. The absence of an approved product means no regulator has reviewed any such preparation for safety, effectiveness, sterility or labelling. This material is not supplied for injection and no sterility claim is made for it."
+      },
+      {
+        "question": "If glutathione is sold as a supplement, why is this research use only?",
+        "answer": "Because the regulatory position attaches to finished supplement products, not to this material. Glutathione is lawfully sold as an oral supplement in many jurisdictions by manufacturers who have taken on the applicable obligations. What is supplied here is research-grade material: not formulated, not assessed for human consumption, and not offered for ingestion."
+      },
+      {
+        "question": "How should solutions of this compound be treated?",
+        "answer": "As short-lived. A free thiol oxidises readily in air, so a prepared solution begins converting to the disulfide from the moment it is made. No product-specific stability or solution stability study exists for this material and neither is claimed, so where reduced content matters it should be verified at the point of use rather than assumed from preparation time."
+      }
+    ]
+  }
+}

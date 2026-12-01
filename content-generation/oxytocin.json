@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "oxytocin",
+    "qc": {
+      "main_content_words": 2978,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "The MOLECULE is an approved drug (oxytocin injection, USP; e.g. Pitocin) for obstetric indications, administered intravenously or intramuscularly under clinical supervision. There is NO approved intranasal oxytocin product in the United States, and the behavioural research literature overwhelmingly concerns intranasal administration.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "79.19"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "Oxytocin 10mg.png",
+        "upload_as": "amino-oxytocin-10mg.png"
+      }
+    ],
+    "references": [
+      "PubChem CID 439302 (PUG REST, verified 2026-11-09, matched name \"oxytocin\"): C43H66N12O12S2, MW 1007.2, CAS 50-56-6.",
+      "PMID 23695233 doi:10.1038/tp.2013.34 - Transl Psychiatry 3(5):e258 - review and meta-analyses of oxytocin trials. In healthy participants intranasal OT leads to better emotion recognition and more trust, but effects are MODERATED by context (perceived out-group threat), personality and childhood experiences; in individuals with untoward childhood experiences positive effects seem LOWERED OR ABSENT. Across 19 CLINICAL trials (autism, social anxiety, postnatal depression, OCD, schizophrenia, borderline personality disorder, PTSD) with doses ranging from 15 IU to MORE THAN 7000 IU, combined effect size d = 0.32 (N = 304; 95% CI 0.18-0.47; P < 0.01). Of all disorders, ONLY autism spectrum disorder showed a significant combined effect size (d = 0.57; N = 68; 95% CI 0.15-0.99; P < 0.01).",
+      "PMID 21802859 doi:10.1016/j.psyneuen.2011.07.008 - Psychoneuroendocrinology 37(3):438-43 - meta-analysis of intranasal oxytocin: enhances recognition of facial expressions of emotion (13 effect sizes, N = 408) and elevates in-group trust (8 effect sizes, N = 317). The hypothesis that out-group trust is significantly DECREASED was NOT SUPPORTED (10 effect sizes, N = 505)."
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim",
+      "Disulfide bridge integrity - oxytocin is cyclised by a disulfide bond; the reduced linear form is mass-shifted by only 2 units and is inactive",
+      "Dimer and oligomer content - disulfide-bonded peptides readily form intermolecular dimers, which are not detected by a routine purity figure alone",
+      "Whether the supplied material meets the approved drug substance specification for oxytocin injection USP - it should not be assumed to"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what oxytocin is, whether the trust and social effects are real, and how the approved use differs from the research use.",
+    "primary_keyword": "Oxytocin",
+    "secondary_keywords": [
+      "oxytocin peptide",
+      "oxytocin molecular weight",
+      "oxytocin CAS 50-56-6",
+      "intranasal oxytocin",
+      "oxytocin vs vasopressin",
+      "oxytocin nonapeptide"
+    ],
+    "long_tail_keywords": [
+      "what is oxytocin",
+      "does intranasal oxytocin work",
+      "oxytocin molecular formula C43H66N12O12S2",
+      "oxytocin effect size meta-analysis",
+      "is oxytocin the love hormone",
+      "oxytocin vs vasopressin difference",
+      "oxytocin disulfide bridge",
+      "oxytocin IU to mg",
+      "is intranasal oxytocin approved",
+      "oxytocin certificate of analysis"
+    ],
+    "semantic_terms": [
+      "nonapeptide",
+      "disulfide bridge",
+      "cysteine",
+      "hypothalamus",
+      "posterior pituitary",
+      "uterine smooth muscle",
+      "milk ejection",
+      "vasopressin",
+      "antidiuretic hormone",
+      "oxytocin receptor",
+      "blood-brain barrier",
+      "intranasal administration",
+      "effect size",
+      "Cohen's d",
+      "confidence interval",
+      "deamidation",
+      "disulfide scrambling",
+      "International Unit"
+    ],
+    "name_variations": [
+      "Oxytocin",
+      "OT",
+      "OXT",
+      "oxytocin injection USP",
+      "Pitocin",
+      "vasopressin / ADH is a DIFFERENT nonapeptide",
+      "carbetocin and desmopressin are distinct analogues"
+    ],
+    "informational_queries": [
+      "what is oxytocin",
+      "does oxytocin increase trust",
+      "is oxytocin the love hormone",
+      "oxytocin vs vasopressin",
+      "how does intranasal oxytocin work"
+    ],
+    "commercial_queries": [
+      "buy oxytocin peptide",
+      "oxytocin 10mg research",
+      "oxytocin reference standard",
+      "oxytocin COA"
+    ],
+    "cannibalisation_check": "Owns oxytocin and the intranasal-behavioural-evidence intent. /product/kisspeptin and /product/hcg own reproductive-axis intent; /product/selank and /product/semax own the anxiolytic and nootropic peptide intents rather than this page.",
+    "h1": "Driven by CMS name field; renders as \"Oxytocin\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/selank",
+        "anchor": "Selank",
+        "rationale": "Other behaviourally studied peptide in the catalogue; useful contrast in evidence quality and in delivery rationale.",
+        "verified": true
+      },
+      {
+        "route": "/product/kisspeptin",
+        "anchor": "Kisspeptin",
+        "rationale": "Other hypothalamic peptide in the catalogue; keeps the neuroendocrine comparison available.",
+        "verified": true
+      },
+      {
+        "route": "/product/dhea",
+        "anchor": "DHEA",
+        "rationale": "Another approved drug substance where the approved dosage form differs sharply from research material; parallel reasoning.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "Oxytocin | Approved Injectable, No Approved Nasal Product | Heramino",
+    "seoDescription": "Oxytocin is a cyclic nonapeptide, CAS 50-56-6, MW 1007.2. Approved for obstetric use intravenously; no approved intranasal product exists despite the behavioural literature.",
+    "description": "Oxytocin is a cyclic nonapeptide closed by a disulfide bridge. PubChem records it as CID 439302, formula C43H66N12O12S2, molecular weight 1007.2, CAS 50-56-6. As a medicine the molecule is approved for obstetric use, administered intravenously or intramuscularly with clinical supervision. There is no approved intranasal oxytocin product in the United States, although the behavioural research literature overwhelmingly concerns intranasal administration. Supplied for laboratory research use only.",
+    "productDetailsTitle": "A Disulfide-Closed Ring Where Reduction Costs Only Two Mass Units",
+    "productDetailsDescription": "Oxytocin is a nonapeptide, cyclised by a disulfide bond between two cysteine residues. PubChem records it as CID 439302, formula C43H66N12O12S2, molecular weight 1007.2, CAS 50-56-6. The two sulfur atoms in that formula are the cysteine pair forming the ring.\n\nThat ring is the analytical crux of this product. The reduced linear form is mass-shifted by only two units out of 1007.2, roughly two parts in a thousand, and it is inactive. A measurement that cannot resolve two units at that mass cannot tell an active cyclic peptide from an inactive linear one, and no chromatographic purity percentage reports the distinction at all. Disulfide bridge integrity is unverified for this product, and for a molecule whose activity depends on the ring this is the first thing worth establishing rather than a footnote.\n\nA second consequence of disulfide chemistry is less widely appreciated. Disulfide-bonded peptides readily form intermolecular dimers: instead of the two cysteines in one molecule pairing with each other, cysteines in different molecules pair across. The result is a covalent dimer, roughly twice the mass, which is a distinct species and not detected by a routine purity figure alone. Dimer and oligomer content is unverified here. A sample can be chemically homogeneous by one measure while containing a substantial proportion of dimerised material, and size-exclusion chromatography or a mass measurement across the appropriate range is what would reveal it.\n\nThis compound also differs from most of the catalogue in that an approved drug substance specification exists. Oxytocin injection, USP is an approved product, so there is a compendial standard for the active ingredient covering identity, assay and related substances. Whether the supplied material meets that specification is unverified and should not be assumed; sharing a chemical name carries none of a monograph's assurances across.\n\nThe material is supplied as a solid in a sealed glass vial in nominal 5 mg and 10 mg quantities. Those are fill masses rather than statements of peptide content; salt form and counter-ion content are not characterised. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "The Behavioural Literature: A Small Effect, One Positive Indication, Heavy Moderation",
+    "researchFocusDescription": "Oxytocin has a large behavioural research literature and a popular reputation that runs well ahead of it. The two meta-analyses available here are a good corrective, and they are specific enough to quote properly.\n\nA review with meta-analyses in Translational Psychiatry (PMID 23695233) reports that in healthy participants intranasal oxytocin leads to better emotion recognition and more trust, but that the effects are moderated by context, personality and childhood experiences. Specifically, perceived out-group threat moderates them, and in individuals with untoward childhood experiences the positive effects seem lowered or absent. That is a substantial qualification: the effect is not a property of the molecule alone but of the molecule in a particular person in a particular situation.\n\nIts clinical findings are more sobering. Across nineteen clinical trials spanning autism, social anxiety, postnatal depression, obsessive-compulsive disorder, schizophrenia, borderline personality disorder and PTSD, with doses ranging from 15 IU to more than 7,000 IU, the combined effect size was d equals 0.32, N equals 304, with a confidence interval of 0.18 to 0.47 and P below 0.01. An effect size of 0.32 is small. And of all those disorders, only autism spectrum disorder showed a significant combined effect size, d equals 0.57, N equals 68, interval 0.15 to 0.99, P below 0.01, on sixty-eight participants.\n\nThe dose range in that analysis is worth pausing on. From 15 IU to more than 7,000 IU is a span of over four hundred-fold across trials pooled into one estimate. A meta-analysis combining interventions that differ that much is summarising a heterogeneous set of experiments, which is a reason to treat the pooled figure as approximate.\n\nThe second meta-analysis, in Psychoneuroendocrinology (PMID 21802859), confirms two specific effects and refutes a third. Intranasal oxytocin enhances recognition of facial expressions of emotion across thirteen effect sizes in 408 participants, and elevates in-group trust across eight effect sizes in 317. The hypothesis that out-group trust is significantly decreased was not supported, across ten effect sizes in 505 participants. That last point is useful: the idea that oxytocin promotes in-group favouritism at the cost of out-group trust is widely repeated and was not borne out.\n\nThe regulatory mismatch underlying all of this should be stated plainly. The behavioural literature overwhelmingly concerns intranasal administration, and there is no approved intranasal oxytocin product in the United States. The approved product is an injectable for obstetric use. So the research route and the approved route are different, and the effects described above were produced by a route for which no approved product exists.\n\nHeramino has not conducted research on this compound, and none of the cited work used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status: The Ring, the Dimers and the Monograph",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made. No lot certificate is supplied with this listing and no purity figure is stated.\n\nSeven properties are unverified. Salt form and counter-ion content, which affect molar calculations. Peptide content against fill mass. Product-specific stability, shelf life and reconstituted stability, for which no study exists. Purity. Disulfide bridge integrity: oxytocin is cyclised by a disulfide bond, and the reduced linear form is mass-shifted by only two units and is inactive. Dimer and oligomer content: disulfide-bonded peptides readily form intermolecular dimers, which are not detected by a routine purity figure alone. And whether the supplied material meets the approved drug substance specification for oxytocin injection USP, which should not be assumed.\n\nThe middle two are where a standard certificate falls short. A two-unit shift against 1007.2 separates an active molecule from an inactive one, and a purity percentage does not report it. A covalent dimer at roughly twice the mass is a different species that a single-range purity method may not see. Establishing both requires a mass measurement of adequate resolution across an adequate range, and size-exclusion chromatography for the dimer question.\n\nThe monograph comparison matters because a benchmark genuinely exists for this molecule, unlike most in this catalogue. An approved product's active ingredient is released against a compendial specification under an inspected quality system. Research-grade material is not.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate.",
+    "complianceNoticeTitle": "An Approved Injectable Exists; No Approved Nasal Product Does",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use, and it must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nThe regulatory position needs stating in two parts because they point in different directions.\n\nThe molecule is an approved drug. Oxytocin injection, USP, marketed under names including Pitocin, is approved for obstetric indications and is administered intravenously or intramuscularly under clinical supervision. Obstetric use of oxytocin is a hospital intervention with monitoring, because the effects on uterine activity are potent and require it. The material supplied here is not that product: it has not been manufactured under pharmaceutical quality systems, has not been released against the compendial drug substance specification, has not been tested for sterility or endotoxin, and carries no approved labelling.\n\nAt the same time, there is no approved intranasal oxytocin product in the United States, and the behavioural research literature overwhelmingly concerns intranasal administration. So the route that produced the findings about emotion recognition and trust has no approved product behind it anywhere in that jurisdiction. Anyone encountering oxytocin discussed as a social or bonding agent should understand that this is an unapproved use by an unapproved route, studied in controlled research settings with small pooled effect sizes.\n\nThose research findings were obtained under ethical approval with screened participants and clinical oversight. The strongest clinical signal in the pooled analysis concerned autism spectrum disorder on sixty-eight participants, which is a preliminary result in a small sample, not a treatment.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The IU figures above are reported study parameters spanning more than a four-hundred-fold range across trials; they are not instructions. Sale is restricted to qualified researchers, laboratories and scientific institutions, and researchers remain responsible for compliance, approvals and risk assessment in their jurisdiction.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician.",
+    "faqs": [
+      {
+        "question": "What is oxytocin?",
+        "answer": "A cyclic nonapeptide closed by a disulfide bridge between two cysteine residues. PubChem records it as CID 439302, formula C43H66N12O12S2, molecular weight 1007.2, CAS 50-56-6. As a medicine the molecule is approved for obstetric use, administered intravenously or intramuscularly with clinical supervision."
+      },
+      {
+        "question": "Why does the disulfide bridge matter?",
+        "answer": "Because the reduced linear form is inactive and is mass-shifted by only two units out of 1007.2, about two parts in a thousand. A measurement that cannot resolve that cannot distinguish an active cyclic peptide from an inactive linear one, and a chromatographic purity percentage does not report the distinction at all."
+      },
+      {
+        "question": "What is the dimer problem?",
+        "answer": "Disulfide-bonded peptides readily form intermolecular dimers, where cysteines in different molecules pair across instead of within. The result is a covalent dimer at roughly twice the mass, a distinct species not detected by a routine purity figure alone. Size-exclusion chromatography or a mass measurement across an adequate range would reveal it."
+      },
+      {
+        "question": "Is there an approved intranasal oxytocin product?",
+        "answer": "Not in the United States, and this is the central mismatch. The behavioural research literature overwhelmingly concerns intranasal administration, while the approved product is an injectable for obstetric use. The route that produced the social and emotional findings has no approved product behind it in that jurisdiction."
+      },
+      {
+        "question": "How large are the behavioural effects?",
+        "answer": "Small. Across nineteen clinical trials in seven conditions, the combined effect size was d equals 0.32, N equals 304, interval 0.18 to 0.47, P below 0.01 (PMID 23695233). Of all those disorders only autism spectrum disorder showed a significant combined effect, d equals 0.57 on sixty-eight participants."
+      },
+      {
+        "question": "Why is the pooled dose range a concern?",
+        "answer": "Because it spans from 15 IU to more than 7,000 IU, over four hundred-fold, across trials combined into one estimate. A meta-analysis pooling interventions that differ that much is summarising a heterogeneous set of experiments, which is a reason to treat the pooled figure as approximate rather than precise."
+      },
+      {
+        "question": "What moderates the effects in healthy participants?",
+        "answer": "Context, personality and childhood experiences. Perceived out-group threat moderates them, and in individuals with untoward childhood experiences the positive effects seem lowered or absent. The effect is therefore not a property of the molecule alone but of the molecule in a particular person in a particular situation."
+      },
+      {
+        "question": "Does oxytocin reduce out-group trust?",
+        "answer": "The evidence does not support it. A meta-analysis in Psychoneuroendocrinology (PMID 21802859) confirmed enhanced recognition of facial emotion across thirteen effect sizes in 408 participants and elevated in-group trust across eight in 317, but the hypothesis that out-group trust is significantly decreased was not supported across ten effect sizes in 505 participants."
+      },
+      {
+        "question": "Is this material the same as the approved drug?",
+        "answer": "No. It has not been manufactured under pharmaceutical quality systems, has not been released against the compendial drug substance specification for oxytocin injection USP, has not been tested for sterility or endotoxin, and carries no approved labelling. Whether it meets that specification is unverified and should not be assumed."
+      },
+      {
+        "question": "What do the 5 mg and 10 mg figures mean?",
+        "answer": "Fill masses, not statements of peptide content. Salt form and counter-ion content are unverified and both affect molar calculations, so a molar quantity should be derived from analysis of the lot. Note also that these are mass figures, whereas the clinical and research literature on this molecule uses international units."
+      }
+    ]
+  }
+}

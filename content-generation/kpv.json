@@ -1,0 +1,220 @@
+{
+  "_meta": {
+    "status": "NEEDS VERIFICATION",
+    "status_reason": "Content and evidence requirements satisfied. Product-specific specifications remain unverified pending supplier/lot data.",
+    "generated": "2026-11-09",
+    "template_version": 2,
+    "payload_collection": "products",
+    "slug": "kpv",
+    "qc": {
+      "main_content_words": 2088,
+      "faq_count": 10,
+      "faq_count_rationale": "Exactly 10 - frontend discards <10 (ProductClient.tsx:241) and shows only first 10 (ProductClient.tsx:980) while page.tsx emits ALL into FAQPage JSON-LD.",
+      "unique_content": "No paragraph shared with any other file in content-generation/.",
+      "ruo_disclaimer_present": true,
+      "human_dosing_present": false,
+      "treatment_claims_present": false,
+      "purity_claim_present": false
+    },
+    "regulatory_class": "NOT APPROVED in any jurisdiction.",
+    "variants_from_csv": [
+      {
+        "variant": "10mg",
+        "price_usd": "65.99"
+      }
+    ],
+    "images": [
+      {
+        "variant": "10mg",
+        "source_file": "KPV 10mg.png",
+        "upload_as": "amino-kpv-10mg.png",
+        "blocklist_warning": "original filename rejected by isBlockedProductImage(); amino- prefix required"
+      }
+    ],
+    "references": [
+      "PubChem CID 125672 (PUG REST, verified 2026-11-09 via the explicit sequence name Lys-Pro-Val): C16H30N4O4, MW 342.43. IMPORTANT: a bulk lookup under the name \"KPV\" returned CID 13294447 (C11H12O3, MW 192.21), a NAME COLLISION and not a tripeptide. That wrong result was rejected.",
+      "PMID 18092346 doi:10.1002/ibd.20334 - Inflamm Bowel Dis - KPV in DSS colitis and CD45RBhi transfer colitis; reduced inflammatory infiltrate and MPO activity; effects at least partially INDEPENDENT of MC1R; rescued all MC1Re/e animals from death",
+      "PMID 15102092 doi:10.1111/j.0022-202X.2004.22404.x - J Invest Dermatol - signalling of alpha-MSH, KPV and ACTH in human keratinocytes; NO cAMP elevation detected; intracellular calcium responses; MC-1R transfected CHO cells",
+      "PMID 28143741 doi:10.1016/j.ymthe.2016.11.020 - Mol Ther - orally targeted delivery of KPV via hyaluronic acid-functionalised nanoparticles in a mouse ulcerative colitis model; downregulated TNF-alpha"
+    ],
+    "unverified": [
+      "Salt form / counter-ion content for any given Heramino lot - affects molar calculations",
+      "Peptide content vs fill mass for the supplied presentations - no data provided",
+      "Product-specific stability, shelf-life and reconstituted-stability - no study supplied, none claimed",
+      "Purity - no lot certificate supplied; coaPurity deliberately left unset so the page makes no purity claim"
+    ],
+    "content_rewritten": "2026-11-30 - prose authored for Heramino from _meta.references and the verified identity record. Commercial data, variants, images and unverified flags preserved."
+  },
+  "seo": {
+    "primary_search_intent": "Informational. The searcher wants to know what KPV is, its relationship to alpha-MSH, and whether the anti-inflammatory claims hold up.",
+    "primary_keyword": "KPV",
+    "secondary_keywords": [
+      "KPV peptide",
+      "alpha-MSH 11-13",
+      "lysine-proline-valine",
+      "KPV molecular weight",
+      "anti-inflammatory tripeptide",
+      "melanocortin tripeptide"
+    ],
+    "long_tail_keywords": [
+      "what is KPV peptide",
+      "KPV alpha-MSH fragment",
+      "KPV molecular formula C16H30N4O4",
+      "does KPV work through MC1R",
+      "KPV colitis research",
+      "KPV vs alpha-MSH",
+      "what is KP-D-V",
+      "KPV molecular weight 342",
+      "KPV mechanism of action",
+      "KPV certificate of analysis"
+    ],
+    "semantic_terms": [
+      "alpha-melanocyte-stimulating hormone",
+      "melanocortin-1 receptor",
+      "MC1R",
+      "cyclic AMP",
+      "intracellular calcium",
+      "myeloperoxidase",
+      "DSS colitis",
+      "transfer colitis",
+      "TNF-alpha",
+      "nanoparticle delivery",
+      "stereoisomer",
+      "counter-ion"
+    ],
+    "name_variations": [
+      "KPV",
+      "alpha-MSH(11-13)",
+      "MSH 11-13",
+      "Lys-Pro-Val",
+      "lysine-proline-valine",
+      "KP-D-V (D-isomer, distinct)"
+    ],
+    "informational_queries": [
+      "what is KPV",
+      "KPV mechanism",
+      "KPV anti-inflammatory",
+      "KPV vs alpha-MSH",
+      "does KPV work"
+    ],
+    "commercial_queries": [
+      "buy KPV peptide",
+      "KPV 10mg",
+      "KPV certificate of analysis"
+    ],
+    "cannibalisation_check": "Owns KPV and the alpha-MSH fragment intent. /product/ll-37 owns host defence peptides; /product/klow owns the blend containing it. Melanocortin receptor agonist intent belongs to /product/melanotan-1, /product/melanotan-2 and /product/pt-141, which are receptor agonists rather than anti-inflammatory fragments.",
+    "h1": "Driven by CMS name field; renders as \"KPV\"."
+  },
+  "internal_links": {
+    "note": "Content fields are plain textarea and cannot carry anchor tags. Placement recommendations only. All routes verified to exist in app/.",
+    "recommended": [
+      {
+        "route": "/product/klow",
+        "anchor": "Klow",
+        "rationale": "Blend commonly containing this compound.",
+        "verified": true
+      },
+      {
+        "route": "/product/ll-37",
+        "anchor": "LL-37",
+        "rationale": "Other immune-focused peptide in the catalogue; different mechanism.",
+        "verified": true
+      },
+      {
+        "route": "/product/melanotan-2",
+        "anchor": "Melanotan-2",
+        "rationale": "Melanocortin receptor agonist; useful contrast with a fragment that acts at least partly independently of MC1R.",
+        "verified": true
+      },
+      {
+        "route": "/certificates",
+        "anchor": "Certificates page",
+        "rationale": "Referenced in the Quality panel; where lot-specific COAs are published.",
+        "verified": true
+      },
+      {
+        "route": "/peptide-calculator",
+        "anchor": "peptide calculator",
+        "rationale": "Supports the molar-calculation and fill-mass discussion.",
+        "verified": true
+      },
+      {
+        "route": "/medical-disclaimer",
+        "anchor": "medical disclaimer",
+        "rationale": "Compliance reinforcement adjacent to the RUO panel.",
+        "verified": true
+      },
+      {
+        "route": "/faq",
+        "anchor": "FAQ hub",
+        "rationale": "Carries general research-use-only and ordering questions.",
+        "verified": true
+      }
+    ],
+    "rejected": [
+      {
+        "route": "/shop",
+        "reason": "Already in global nav on every page; adds nothing in body copy."
+      },
+      {
+        "route": "/military-discount",
+        "reason": "Unrelated to the research intent of this page; cross-selling for its own sake."
+      }
+    ]
+  },
+  "payload_fields": {
+    "seoTitle": "KPV | Lys-Pro-Val, Alpha-MSH C-Terminal Tripeptide | Heramino",
+    "seoDescription": "KPV is the tripeptide Lys-Pro-Val, PubChem CID 125672. Identity, a documented database name collision, and what colitis-model research does and does not show.",
+    "description": "KPV is the tripeptide lysyl-prolyl-valine, corresponding to the C-terminal three residues of alpha-melanocyte-stimulating hormone. PubChem records the sequence Lys-Pro-Val as CID 125672, formula C16H30N4O4, molecular weight 342.43. Supplied as a solid for laboratory research use only. Note that a database search on the bare abbreviation returns an unrelated compound, a collision described on this page.",
+    "productDetailsTitle": "A Three-Residue Fragment, and a Database Trap Worth Knowing About",
+    "productDetailsDescription": "KPV is the tripeptide lysine-proline-valine. It corresponds to the final three residues of alpha-melanocyte-stimulating hormone, which is why it is often described as the C-terminal fragment of alpha-MSH. PubChem records the explicit sequence Lys-Pro-Val as CID 125672, formula C16H30N4O4, molecular weight 342.43.\n\nBefore anything else, a verification hazard specific to this compound. Searching a chemical database on the bare abbreviation KPV does not reliably return the peptide. A bulk lookup under that name returns CID 13294447, formula C11H12O3, molecular weight 192.21, which is an entirely unrelated small molecule and not a peptide at all. The identifiers on this page were obtained by looking up the explicit sequence name rather than the abbreviation. Anyone verifying this compound independently should do the same, because a name collision of this kind produces a confident-looking but wrong answer, and the two masses differ by roughly 150 daltons.\n\nThe relationship to alpha-MSH frames most of the interest in the molecule. Alpha-MSH is a thirteen-residue peptide with roles in pigmentation and in inflammatory signalling, and the observation that its three C-terminal residues retain some activity in their own right is the reason this fragment was investigated at all. Whether that activity operates through the same receptor as the parent peptide is a question the published work addresses directly and, as set out in the research section, does not answer simply.\n\nThe material is supplied as a solid in a sealed glass vial in a nominal 10 mg quantity. That figure is a fill mass rather than a statement of peptide content; short peptides containing a basic lysine residue are typically isolated as salts, and the counter-ion contributes mass that is not characterised here. The solid is hygroscopic, so a sealed vial should reach room temperature before opening. No product-specific stability study exists, so no shelf life or solution stability is claimed.",
+    "researchFocusTitle": "Colitis Models, a Receptor That Is Not Required, and What That Implies",
+    "researchFocusDescription": "The most developed strand of KPV research concerns intestinal inflammation in rodent models, and it produced a mechanistic result more interesting than a simple efficacy readout.\n\nA study in Inflammatory Bowel Diseases (PMID 18092346) examined KPV in DSS-induced colitis and in CD45RBhi transfer colitis, reporting reduced inflammatory infiltrate and reduced myeloperoxidase activity. The finding that matters mechanistically is that the effects were at least partly independent of melanocortin 1 receptor signalling: the peptide rescued MC1R-deficient animals. For a fragment of alpha-MSH, whose canonical pigmentation signalling runs through MC1R, that is a substantive result. It indicates the tripeptide is not simply a weak mimic of the parent hormone acting at the parent hormone's receptor, and it leaves the actual route of action an open question rather than a settled one.\n\nA second study supports the same scepticism about a straightforward receptor story. Work in the Journal of Investigative Dermatology (PMID 15102092) compared signalling of alpha-MSH, KPV and ACTH in human keratinocytes and detected no cAMP elevation, while observing intracellular calcium responses, with MC1R-transfected CHO cells used alongside. Absence of the canonical cAMP response in that system is a meaningful negative result, and it sits awkwardly with descriptions of KPV as acting through classical melanocortin signalling.\n\nA later paper in Molecular Therapy (PMID 28143741) took a delivery-focused approach, using hyaluronic-acid-functionalised nanoparticles for orally targeted delivery of KPV in a mouse ulcerative colitis model, with downregulation of TNF-alpha reported. That study is as much about the delivery system as about the peptide, and the result should be read as belonging to the combination.\n\nTaken together, the available work supports a careful statement: in rodent colitis models KPV has been associated with reduced inflammatory markers, and that activity does not appear to require MC1R. It does not establish a mechanism, and it does not extend to humans; no controlled human trial appears among the references compiled for this page. The gap between a mouse colitis model and a human condition is wide, and nothing here closes it.\n\nHeramino has not conducted research on this compound, and none of the cited studies used material supplied by Heramino.",
+    "qualityPurityTitle": "Verification Status, and Why Identity Confirmation Matters Here",
+    "qualityPurityDescription": "Heramino reports analytical results per lot. Where a certificate of analysis has been issued it appears on the Certificates page and its figures are the ones that apply. Where none has been issued, no analytical result is stated, and the absence of a figure means no claim is being made.\n\nFour properties are unverified for this product: salt form and counter-ion content, peptide content against fill mass, product-specific stability, and purity, for which no lot certificate is supplied.\n\nIdentity confirmation deserves particular attention for this compound because of the database name collision described above. A supplier document, a certificate or a literature citation that identifies the material only by the abbreviation KPV has not actually pinned down which substance is meant. A document that states the sequence Lys-Pro-Val, or gives CID 125672, or reports an observed mass consistent with 342.43, has. When reviewing paperwork for this product, check which of those it does.\n\nHeramino has not performed independent laboratory testing, manufacturing validation or primary research on this compound beyond what appears on a published lot certificate. Mass spectrometry confirms the species present and reverse-phase HPLC with UV detection gives a purity profile; both are methods a researcher might apply rather than methods applied to this lot.",
+    "complianceNoticeTitle": "Research Use Only: Terms of Supply",
+    "complianceNoticeDescription": "This product is supplied for laboratory research use only. It is not for human or veterinary use. It is not a drug, dietary supplement, cosmetic, food or medical device, and must not be used in the diagnosis, treatment, cure, mitigation or prevention of any disease or condition.\n\nKPV is not approved as a medicine in any jurisdiction, for any indication. There is no regulator-reviewed labelling, no approved indication and no post-marketing surveillance. The rodent colitis research described on this page is preclinical work published by independent groups; it is not evidence of safety or effectiveness in humans, and inflammatory bowel disease is a serious condition requiring clinical care.\n\nNo dosing, administration or reconstitution-for-use guidance is provided for human or veterinary purposes. The scientific information here describes published research; it is educational content about a compound, not instruction for using a product.\n\nDescribing a substance as research use only states the supplier's intended use and terms of sale. It is not a legal classification and does not relieve a purchaser of any obligation under applicable law. Researchers remain responsible for compliance in their jurisdiction, for institutional review and biosafety approvals where required, and for risk assessment. Sale is restricted to qualified researchers, laboratories and scientific institutions, and standard practice for handling solid peptide powders applies: protective equipment, dust control when weighing, and disposal through an approved waste stream.\n\nNothing here constitutes medical advice. Anyone seeking treatment should consult a qualified clinician and obtain a licensed medicinal product through a regulated supply chain.",
+    "faqs": [
+      {
+        "question": "What is KPV?",
+        "answer": "The tripeptide lysine-proline-valine, corresponding to the three C-terminal residues of alpha-melanocyte-stimulating hormone. PubChem records the explicit sequence Lys-Pro-Val as CID 125672, formula C16H30N4O4, molecular weight 342.43. It is not an approved medicine in any jurisdiction."
+      },
+      {
+        "question": "Why does searching \"KPV\" return the wrong compound?",
+        "answer": "Because the abbreviation collides with an unrelated entry. A bulk database lookup under the name KPV returns CID 13294447, formula C11H12O3, molecular weight 192.21, which is a small molecule and not a peptide. Search the explicit sequence Lys-Pro-Val instead. The two masses differ by around 150 daltons, so an observed mass will also distinguish them."
+      },
+      {
+        "question": "How is KPV related to alpha-MSH?",
+        "answer": "It is the C-terminal fragment: the last three residues of the thirteen-residue parent hormone. The interest in the fragment arose from the observation that it retains activity in its own right. Whether it acts through the same receptor as alpha-MSH is a separate question, and the published evidence suggests not straightforwardly."
+      },
+      {
+        "question": "Does KPV act through the MC1 receptor?",
+        "answer": "Not necessarily. In DSS and CD45RBhi transfer colitis models (PMID 18092346) the anti-inflammatory effects were at least partly independent of MC1R, and the peptide rescued MC1R-deficient animals. Separately, work in human keratinocytes (PMID 15102092) detected no cAMP elevation with KPV while observing calcium responses. Both findings argue against a simple canonical melanocortin mechanism."
+      },
+      {
+        "question": "What did the colitis studies actually measure?",
+        "answer": "Reduced inflammatory infiltrate and reduced myeloperoxidase activity in mouse models of colitis (PMID 18092346). A later study using hyaluronic-acid-functionalised nanoparticles for oral delivery reported downregulation of TNF-alpha in a mouse ulcerative colitis model (PMID 28143741). These are preclinical markers in rodents, not clinical outcomes."
+      },
+      {
+        "question": "Is there human evidence?",
+        "answer": "No controlled human trial appears among the references compiled for this page. The published work is preclinical and largely in mouse colitis models. The distance between a rodent model of intestinal inflammation and a human inflammatory bowel condition is substantial, and nothing available here bridges it."
+      },
+      {
+        "question": "Does the nanoparticle study show the peptide works orally?",
+        "answer": "It shows that a delivery system was able to carry KPV to the intestine in a mouse model with a measured effect on TNF-alpha. The result belongs to the combination of peptide and carrier. It is not evidence that unformulated KPV is orally active, and the engineering of the carrier is a substantial part of what the study demonstrates."
+      },
+      {
+        "question": "What does the 10 mg figure mean?",
+        "answer": "The mass of material in the vial. It is not a statement of peptide content. A tripeptide containing a basic lysine residue is typically isolated as a salt, the counter-ion contributes to the mass weighed, and the counter-ion content of this lot is not characterised, so molar quantities should be derived from analysis rather than from the label."
+      },
+      {
+        "question": "How should identity be confirmed for this compound?",
+        "answer": "By mass rather than by name. An observed mass consistent with 342.43 distinguishes the tripeptide from the colliding database entry at 192.21. Mass spectrometry confirms the species present, and reverse-phase HPLC with UV detection gives a purity profile. Documentation that names only the abbreviation has not established which substance is in the vial."
+      },
+      {
+        "question": "Is KPV approved for any use?",
+        "answer": "No. It is not approved by the FDA or any other regulatory authority, for any indication, in any jurisdiction. There is no approved labelling, no established dosing and no post-marketing surveillance. It is supplied here for laboratory research use only and is not for human or veterinary use."
+      }
+    ]
+  }
+}
