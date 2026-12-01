@@ -26,7 +26,15 @@ import {
 import { GA_CANONICAL_HOST } from "../analytics/sanitizeUrl";
 
 const ID = "dummyclarityid";
+
+// GA_CANONICAL_HOST is `string | null` — null means analytics is disabled for every host.
+// These tests exercise the configured-host path, so a value is required. Narrowing once here
+// keeps every use below typed as `string` instead of scattering non-null assertions, and
+// fails loudly with a clear reason if the host is ever unset.
 const HOST = GA_CANONICAL_HOST;
+if (!HOST) {
+  throw new Error("GA_CANONICAL_HOST is not configured; these tests require a canonical host.");
+}
 
 // ---------------------------------------------------------------------------
 // Hostname allowlist — shared with GA4, not duplicated

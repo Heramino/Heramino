@@ -233,11 +233,17 @@ export default function ProductClient({
       `For Laboratory Research Use Only (RUO). This product is not a drug, cosmetic, food, or medical device and has not been evaluated by the United States Food and Drug Administration (FDA). Sale is restricted strictly to qualified laboratories, researchers, and scientific institutions.`,
   };
 
+  // `mvConfig.variants` is a Record keyed by strength, not an array — it has no `.length`
+  // and no `.map`, and its values carry no `dosage` property. The old expression therefore
+  // never produced anything: `undefined > 0` is false, so this branch was dead and the
+  // product's own dosage options were always used. `dosageOptions` is the typed string[]
+  // built for exactly this, so it is used here and kept as a fallback rather than first,
+  // which preserves the behaviour the page has always had.
   const dosageChoices =
-    mvConfig && mvConfig.variants.length > 0
-      ? mvConfig.variants.map((v) => v.dosage)
-      : cardProduct.dosageOptions && cardProduct.dosageOptions.length > 0
+    cardProduct.dosageOptions && cardProduct.dosageOptions.length > 0
       ? cardProduct.dosageOptions
+      : mvConfig && mvConfig.dosageOptions.length > 0
+      ? mvConfig.dosageOptions
       : [selectedDosage];
 
   const combinedFaqs =
