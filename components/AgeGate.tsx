@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Lock } from "lucide-react";
+import { ArrowRight, Lock, ShieldCheck } from "lucide-react";
 
 export default function AgeGate() {
   const [hasHydrated, setHasHydrated] = useState(false);
@@ -60,118 +60,135 @@ export default function AgeGate() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.35 }}
-          className="fixed inset-0 z-[999999] flex items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-md overflow-y-auto"
+          className="heramino-shared-chrome fixed inset-0 z-[999999] flex items-center justify-center p-3 sm:p-6 bg-[#1C1410]/80 backdrop-blur-md overflow-y-auto"
         >
           <motion.div
-            initial={{ y: 24, opacity: 0, scale: 0.98 }}
+            initial={{ y: 20, opacity: 0, scale: 0.98 }}
             animate={{ y: 0, opacity: 1, scale: 1 }}
-            exit={{ y: 16, opacity: 0, scale: 0.98 }}
+            exit={{ y: 14, opacity: 0, scale: 0.98 }}
             transition={{ duration: 0.35, ease: "easeOut" }}
-            className="relative w-full max-w-[1024px] bg-[#FAF7F2] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.6)] border border-neutral-200/60 my-auto"
+            className="relative w-full max-w-[940px] bg-[#FAF7F2] rounded-xl sm:rounded-2xl overflow-hidden shadow-[0_28px_80px_rgba(20,14,10,0.55)] border border-[#1A1715]/15 my-auto"
           >
             <AnimatePresence mode="wait">
               {!isDenied ? (
-                <div className="grid grid-cols-1 md:grid-cols-[60.5%_39.5%] min-h-[460px] sm:min-h-[480px]">
-                  
-                  {/* Left Column: Verification Content */}
-                  <div className="p-6 sm:p-8 lg:p-10 xl:p-12 flex flex-col justify-between text-left">
-                    <div>
-                      {/* Eyebrow */}
-                      <p className="text-[11px] sm:text-xs font-bold tracking-[0.22em] uppercase text-[#0096c8] mb-3">
-                        Restricted Access
-                      </p>
+                <div className="grid grid-cols-1 md:grid-cols-[42%_58%] min-h-[470px]">
+                  {/* Left Column: Heramino Editorial Laboratory Visual */}
+                  <div className="relative min-h-[220px] md:min-h-[470px] bg-[#1C1410] overflow-hidden flex flex-col justify-between p-6 sm:p-8 text-[#FAF7F2]">
+                    <Image
+                      src="/assets/heramino-hero-vials-espresso.jpg"
+                      alt="Heramino laboratory-verified research peptides"
+                      fill
+                      priority
+                      sizes="(max-width: 768px) 100vw, 400px"
+                      className="object-cover object-center opacity-85"
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="absolute inset-0 bg-gradient-to-b from-[#1C1410]/70 via-[#1C1410]/20 to-[#1C1410]/85 pointer-events-none"
+                    />
 
-                      {/* Main Title: AGE VERIFICATION */}
-                      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-[#0A0A0A] leading-[0.95] mb-2.5 font-sans">
-                        Age<br />Verification
+                    {/* Top Brand Logo */}
+                    <div className="relative z-10">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src="/email/logo.png"
+                        alt="Heramino"
+                        className="h-9 w-auto object-contain"
+                      />
+                    </div>
+
+                    {/* Bottom Laboratory Standards Callout */}
+                    <div className="relative z-10 pt-8">
+                      <p className="text-[10px] uppercase tracking-[0.2em] text-[#C8A878] font-semibold mb-1.5">
+                        Laboratory Standards
+                      </p>
+                      <p className="font-editorial-serif text-2xl sm:text-[28px] font-normal leading-tight text-[#FAF7F2]">
+                        ≥99% HPLC
+                        <span className="block text-lg sm:text-xl text-[#E6DDD1]/90">
+                          Third-Party Verified
+                        </span>
+                      </p>
+                      <div className="mt-4 flex flex-wrap gap-2 text-[10px] uppercase tracking-[0.12em] text-[#E6DDD1]/85">
+                        <span className="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 backdrop-blur-xs">
+                          Lot COAs
+                        </span>
+                        <span className="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 backdrop-blur-xs">
+                          RUO Only
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Right Column: Verification Copy & Actions */}
+                  <div className="p-6 sm:p-9 lg:p-11 flex flex-col justify-between text-left bg-[#FAF7F2]">
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFE9DF] border border-[#9A7B56]/30 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#3E5850] mb-4">
+                        <ShieldCheck className="w-3.5 h-3.5 text-[#9A7B56]" />
+                        21+ Restricted Access
+                      </span>
+
+                      <h2 className="font-editorial-serif text-3xl sm:text-4xl lg:text-[40px] font-normal text-[#1A1715] leading-[1.08] tracking-tight">
+                        Age &amp; Research
+                        <span className="block italic">Verification</span>
                       </h2>
 
-                      {/* Teal Accent Underline */}
-                      <div className="w-9 h-[3px] bg-[#0096c8] mb-6 rounded-full" />
+                      <div className="w-12 h-px bg-[#9A7B56] my-5" />
 
-                      {/* Research Purposes Section */}
-                      <h3 className="text-xs sm:text-[13px] font-bold tracking-wider uppercase text-[#0A0A0A] mb-2.5">
-                        Research Purposes Only
-                      </h3>
-
-                      <p className="text-xs sm:text-[13px] text-[#4A4A4A] leading-relaxed mb-4">
-                        The products on this website are strictly for in-vitro laboratory research. They are not for human consumption, supplements, or drugs.
-                      </p>
-
-                      <p className="text-xs sm:text-[13px] font-bold text-[#0A0A0A] leading-relaxed mb-7 sm:mb-8">
-                        By clicking confirm, you confirm you are 21 or older and that you will use these products for laboratory research only.
-                      </p>
+                      <div className="rounded-lg bg-[#F3EEE6] border border-[#1A1715]/10 p-4 space-y-2.5 mb-7">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1A1715]">
+                          In-Vitro Research Use Only
+                        </p>
+                        <p className="text-xs sm:text-[13px] text-[#5C544D] leading-relaxed">
+                          All compounds supplied by Heramino are strictly for{" "}
+                          <em>in-vitro</em> laboratory research and analytical calibration. They are not for human consumption, clinical use, or dietary supplementation.
+                        </p>
+                        <p className="text-xs sm:text-[13px] font-semibold text-[#1A1715] leading-relaxed pt-1">
+                          Confirm you are 21 years or older and accessing this catalogue solely for qualified research.
+                        </p>
+                      </div>
 
                       {/* Buttons Row */}
-                      <div className="flex items-center gap-3.5">
-                        {/* Primary Confirm Button */}
+                      <div className="flex flex-wrap items-center gap-3">
                         <button
                           type="button"
                           onClick={handleConfirm}
-                          className="group inline-flex items-center justify-between gap-4 pl-5 sm:pl-6 pr-2 py-2 rounded-full bg-[#121214] hover:bg-black active:scale-[0.99] text-white text-xs sm:text-[13px] font-bold uppercase tracking-wider transition-all shadow-md cursor-pointer"
+                          className="group inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-[#3E5850] hover:bg-[#2F453E] active:scale-[0.99] text-[#FAF7F2] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.12em] transition-all shadow-sm cursor-pointer"
                         >
                           <span>I Am 21 or Older</span>
-                          <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/15 flex items-center justify-center group-hover:bg-white/25 group-hover:translate-x-0.5 transition-all">
-                            <ArrowRight className="w-3.5 h-3.5 text-white" />
+                          <span className="w-7 h-7 rounded-full bg-white/15 flex items-center justify-center group-hover:bg-white/25 group-hover:translate-x-0.5 transition-all">
+                            <ArrowRight className="w-3.5 h-3.5 text-[#FAF7F2]" />
                           </span>
                         </button>
 
-                        {/* Secondary Under 21 Button */}
                         <button
                           type="button"
                           onClick={handleDeny}
-                          className="px-4 sm:px-5 py-2.5 rounded-full border border-neutral-300 bg-white hover:bg-neutral-100 active:scale-98 text-[#0A0A0A] text-[10px] sm:text-[11px] font-bold uppercase tracking-wider transition-all leading-tight text-center cursor-pointer shadow-2xs"
+                          className="px-5 py-3 rounded-full border border-[#1A1715]/20 bg-white hover:bg-[#EFE9DF] active:scale-98 text-[#1A1715] text-xs font-semibold uppercase tracking-[0.12em] transition-all cursor-pointer"
                         >
-                          <div>Under</div>
-                          <div>21</div>
+                          Under 21
                         </button>
                       </div>
                     </div>
 
                     {/* Footer Legal Terms Link */}
-                    <p className="text-[9px] sm:text-[10px] uppercase tracking-wider text-neutral-400 mt-6 sm:mt-8 pt-4 border-t border-neutral-200/60">
+                    <p className="text-[10px] uppercase tracking-[0.1em] text-[#7B746C] mt-7 pt-4 border-t border-[#1A1715]/10">
                       By entering, you agree to our{" "}
                       <Link
                         href="/terms-and-conditions"
-                        className="text-neutral-600 hover:text-black underline underline-offset-2 transition-colors"
+                        className="text-[#1A1715] hover:text-[#3E5850] underline underline-offset-2 transition-colors"
                       >
                         Terms of Service
                       </Link>{" "}
                       and{" "}
                       <Link
                         href="/terms-and-conditions"
-                        className="text-neutral-600 hover:text-black underline underline-offset-2 transition-colors"
+                        className="text-[#1A1715] hover:text-[#3E5850] underline underline-offset-2 transition-colors"
                       >
                         Research Use Policy
                       </Link>
+                      .
                     </p>
                   </div>
-
-                  {/* Right Column: Visual Artwork (Full Size as in reference design) */}
-                  <div className="relative aspect-[405/480] md:aspect-auto min-h-[340px] sm:min-h-[400px] md:min-h-[480px] md:h-full bg-[#141C16] overflow-hidden flex flex-col justify-end">
-                    <Image
-                      src="/assets/agegate/agegate-master-4k.webp"
-                      alt="Heramino Precision Research Peptide — Purity Guaranteed"
-                      fill
-                      priority
-                      sizes="(max-width: 768px) 100vw, 420px"
-                      className="object-cover object-center"
-                    />
-
-                    {/* Exact Vector Typography matching reference — 100% 4K crisp, unclipped */}
-                    <div className="relative z-10 p-6 sm:p-8 lg:p-9 select-none pointer-events-none flex flex-col items-start">
-                      <p className="text-[11px] sm:text-xs font-bold tracking-[0.22em] uppercase text-white/95 drop-shadow-[0_2px_4px_rgba(0,0,0,0.85)]">
-                        PURITY GUARANTEED
-                      </p>
-                      <p className="text-2xl sm:text-3xl lg:text-[34px] font-normal tracking-tight text-white leading-none mt-2 sm:mt-2.5 drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)] font-sans">
-                        ≥ 99% HPLC
-                      </p>
-                      <p className="text-xl sm:text-2xl lg:text-[27px] font-normal tracking-tight text-white leading-tight mt-1 sm:mt-1.5 drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)] font-sans">
-                        Verified
-                      </p>
-                    </div>
-                  </div>
-
                 </div>
               ) : (
                 /* Denied State */
@@ -180,24 +197,24 @@ export default function AgeGate() {
                   initial={{ opacity: 0, scale: 0.98 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0 }}
-                  className="p-8 sm:p-14 text-center max-w-lg mx-auto"
+                  className="p-8 sm:p-14 text-center max-w-lg mx-auto bg-[#FAF7F2]"
                 >
-                  <div className="w-14 h-14 mx-auto mb-5 rounded-2xl bg-red-500/10 border border-red-500/30 flex items-center justify-center text-red-500">
-                    <Lock className="w-7 h-7" />
+                  <div className="w-14 h-14 mx-auto mb-5 rounded-full bg-[#EFE9DF] border border-[#9A7B56]/30 flex items-center justify-center text-[#9A7B56]">
+                    <Lock className="w-6 h-6" />
                   </div>
 
-                  <h3 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#0A0A0A] mb-3 font-sans">
-                    Access Denied
+                  <h3 className="font-editorial-serif text-2xl sm:text-3xl font-normal text-[#1A1715] mb-3">
+                    Access Restricted
                   </h3>
 
-                  <p className="text-sm text-neutral-600 leading-relaxed mb-6">
+                  <p className="text-xs sm:text-sm text-[#5C544D] leading-relaxed mb-7">
                     You must be at least 21 years of age to access this website and purchase laboratory research peptides.
                   </p>
 
                   <button
                     type="button"
                     onClick={handleGoBack}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-neutral-300 bg-white hover:bg-neutral-50 text-xs font-bold uppercase tracking-wider text-neutral-800 transition-all cursor-pointer shadow-xs"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-[#1A1715]/20 bg-white hover:bg-[#EFE9DF] text-xs font-semibold uppercase tracking-[0.12em] text-[#1A1715] transition-all cursor-pointer"
                   >
                     Go Back
                   </button>
