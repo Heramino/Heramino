@@ -220,7 +220,7 @@ export const Orders: CollectionConfig = {
         {
           name: 'orderNumber',
           type: 'text',
-          admin: { readOnly: true, description: 'Auto-generated order identifier (e.g., 7000).' },
+          admin: { readOnly: true, description: 'Auto-generated order identifier, counting up from 1001 (e.g., 1042).' },
         },
         {
           name: 'owner',
