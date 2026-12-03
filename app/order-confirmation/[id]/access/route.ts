@@ -7,6 +7,7 @@ import {
   orderAccessCookiePath,
   remainingLifetimeSeconds,
 } from "@/lib/orders/orderAccessCookie";
+import { SITE_URL } from "@/lib/siteUrl";
 
 export const dynamic = "force-dynamic";
 
@@ -44,9 +45,15 @@ export async function GET(
   // Every destination below is built from the route's own id and a fixed
   // prefix, never from anything the caller supplied, so this route cannot be
   // turned into an open redirect.
+  //
+  // The origin they're resolved against is SITE_URL, not request.nextUrl.origin:
+  // behind Railway's proxy the request can reach this handler with a Host header
+  // that names the proxy's own internal address rather than the public domain,
+  // which previously sent every redirect here to that internal address instead
+  // of back to the visitor's browser.
   const safePath = orderAccessCookiePath(id);
   if (safePath === null) {
-    return secured(NextResponse.redirect(new URL("/", request.nextUrl.origin), 303));
+    return secured(NextResponse.redirect(new URL("/", SITE_URL), 303));
   }
 
   /**
@@ -56,7 +63,7 @@ export async function GET(
    * visitor would, and the page's own checks then decide.
    */
   const clean = () =>
-    secured(NextResponse.redirect(new URL(safePath, request.nextUrl.origin), 303));
+    secured(NextResponse.redirect(new URL(safePath, SITE_URL), 303));
 
   if (!token) return clean();
 
@@ -94,7 +101,7 @@ export async function GET(
     : safePath;
 
   const response = secured(
-    NextResponse.redirect(new URL(destinationPath, request.nextUrl.origin), 303),
+    NextResponse.redirect(new URL(destinationPath, SITE_URL), 303),
   );
   response.cookies.set(cookieName, token, cookieOptions);
   return response;
