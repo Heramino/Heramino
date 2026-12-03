@@ -134,11 +134,10 @@ export default function Breadcrumbs({
   return (
     <nav
       aria-label="Breadcrumb"
-      style={{ fontFamily: "var(--font-opensans), system-ui, sans-serif" }}
-      className={`inline-flex items-center max-w-full rounded-xl px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] ${
+      className={`heramino-shared-chrome inline-flex items-center max-w-full rounded-xl px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] ${
         isDark
-          ? "bg-white/5 border border-white/10 shadow-[0_2px_12px_rgba(0,0,0,0.25)]"
-          : "bg-white border border-slate-200/80 shadow-[0_2px_10px_rgba(15,23,42,0.04)]"
+          ? "bg-[#1C1410]/80 border border-[#C8A878]/20 shadow-[0_2px_12px_rgba(0,0,0,0.25)]"
+          : "bg-white border border-[#1A1715]/10 shadow-[0_2px_10px_rgba(26,23,21,0.04)]"
       } ${className}`}
     >
       <ol className="flex flex-wrap items-center gap-1.5 sm:gap-2" role="list">
@@ -155,14 +154,14 @@ export default function Breadcrumbs({
                 (index === 1 ? (
                   <ChevronRight
                     className={`w-3.5 h-3.5 stroke-[1.75] select-none shrink-0 ${
-                      isDark ? "text-white/40" : "text-slate-400"
+                      isDark ? "text-[#E6DDD1]/45" : "text-[#9A7B56]"
                     }`}
                     aria-hidden="true"
                   />
                 ) : (
                   <span
                     className={`select-none shrink-0 font-light ${
-                      isDark ? "text-white/25" : "text-slate-300"
+                      isDark ? "text-[#E6DDD1]/30" : "text-[#1A1715]/25"
                     }`}
                     aria-hidden="true"
                   >
@@ -176,7 +175,7 @@ export default function Breadcrumbs({
                     aria-label={item.label}
                     aria-current="page"
                     className={`inline-flex items-center justify-center p-1 rounded-md ${
-                      isDark ? "text-white" : "text-[#1E293B]"
+                      isDark ? "text-[#FAF7F2]" : "text-[#1A1715]"
                     }`}
                   >
                     <Icon className="w-4 h-4 stroke-[1.75]" aria-hidden="true" />
@@ -187,8 +186,8 @@ export default function Breadcrumbs({
                     aria-label={item.label}
                     className={`inline-flex items-center justify-center p-1 rounded-md transition-colors ${
                       isDark
-                        ? "text-white/80 hover:text-white hover:bg-white/10"
-                        : "text-[#1E293B] hover:text-[#2563EB] hover:bg-slate-100"
+                        ? "text-[#E6DDD1]/85 hover:text-[#FAF7F2] hover:bg-white/10"
+                        : "text-[#1A1715] hover:text-[#3E5850] hover:bg-[#F3EEE6]"
                     }`}
                   >
                     <Icon className="w-4 h-4 stroke-[1.75]" aria-hidden="true" />
@@ -196,8 +195,8 @@ export default function Breadcrumbs({
                 )
               ) : isLast || !item.href ? (
                 <span
-                  className={`inline-flex items-center px-1 py-0.5 font-medium truncate max-w-[240px] sm:max-w-none ${
-                    isDark ? "text-[#D2B48C]" : "text-[#2563EB]"
+                  className={`inline-flex items-center px-1 py-0.5 font-semibold truncate max-w-[240px] sm:max-w-none ${
+                    isDark ? "text-[#C8A878]" : "text-[#3E5850]"
                   }`}
                   aria-current={isLast ? "page" : undefined}
                 >
@@ -208,8 +207,8 @@ export default function Breadcrumbs({
                   href={item.href}
                   className={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg font-medium transition-colors truncate max-w-[180px] sm:max-w-none ${
                     isDark
-                      ? "bg-white/10 hover:bg-white/15 text-white/85 hover:text-white"
-                      : "bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#334155] hover:text-[#0F172A]"
+                      ? "bg-white/10 hover:bg-white/15 text-[#E6DDD1] hover:text-[#FAF7F2]"
+                      : "bg-[#F3EEE6] hover:bg-[#E9E1D5] text-[#4A433D] hover:text-[#1A1715]"
                   }`}
                 >
                   <span className="truncate">{item.label}</span>

@@ -20,22 +20,20 @@ export function MobileNav({ userName }: MobileNavProps) {
       ?.label ?? "Portal";
 
   return (
-    <div className="lg:hidden sticky top-0 z-40 bg-[#141416]/95 backdrop-blur-md border-b border-white/10 text-white">
+    <div className="lg:hidden sticky top-0 z-40 bg-[#1C1410]/95 backdrop-blur-md border-b border-[#C8A878]/20 text-[#FAF7F2]">
       <div className="flex items-center justify-between px-5 py-3.5">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shrink-0 overflow-hidden p-1">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/icon.png"
-              alt="Heramino"
-              className="w-full h-full object-contain"
-            />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/email/logo.png"
+            alt="Heramino"
+            className="h-8 w-auto object-contain shrink-0"
+          />
           <div>
-            <p className="text-[10px] font-medium text-white/50 leading-tight">
+            <p className="text-[10px] font-medium text-[#E6DDD1]/60 leading-tight">
               {userName}
             </p>
-            <h2 className="text-sm font-semibold text-white tracking-tight">
+            <h2 className="text-sm font-semibold text-[#FAF7F2] tracking-tight">
               {current}
             </h2>
           </div>
@@ -44,7 +42,7 @@ export function MobileNav({ userName }: MobileNavProps) {
         <button
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle account menu"
-          className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors"
+          className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-[#FAF7F2] transition-colors"
         >
           {open ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
         </button>
@@ -62,8 +60,8 @@ export function MobileNav({ userName }: MobileNavProps) {
                 onClick={() => setOpen(false)}
                 className={`flex items-center gap-3 px-4 py-2.5 rounded-full text-xs font-medium transition-all ${
                   active
-                    ? "bg-white text-black font-semibold shadow-xs"
-                    : "text-white/70 hover:text-white hover:bg-white/10"
+                    ? "bg-[#3E5850] text-[#FAF7F2] font-semibold shadow-xs"
+                    : "text-[#E6DDD1]/75 hover:text-[#FAF7F2] hover:bg-white/10"
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" />

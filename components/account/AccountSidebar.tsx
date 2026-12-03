@@ -42,7 +42,7 @@ export function AccountSidebar({ userName, userEmail }: AccountSidebarProps) {
   const initial = (userName || "A").charAt(0).toUpperCase();
 
   return (
-    <aside className="hidden lg:flex flex-col w-64 shrink-0 h-[calc(100vh-2rem)] sticky top-4 bg-[#121214] text-white rounded-[28px] border border-white/10 p-5 m-4 shadow-xl justify-between">
+    <aside className="hidden lg:flex flex-col w-64 shrink-0 h-[calc(100vh-2rem)] sticky top-4 bg-[#1C1410] text-[#FAF7F2] rounded-[24px] border border-[#C8A878]/20 p-5 m-4 shadow-[0_20px_50px_rgba(26,23,21,0.22)] justify-between">
       <div>
         {/* Brand Header */}
         <Link
@@ -50,28 +50,23 @@ export function AccountSidebar({ userName, userEmail }: AccountSidebarProps) {
           className="flex items-center gap-2.5 group pt-1 pb-4"
           aria-label="Heramino — Home"
         >
-          <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm transition-transform group-hover:scale-105 overflow-hidden p-1.5">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/icon.png"
-              alt="Heramino"
-              className="w-full h-full object-contain"
-            />
-          </div>
-          <span className="text-base font-bold tracking-tight text-white font-sans">
-            Heramino
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/email/logo.png"
+            alt="Heramino"
+            className="h-9 w-auto object-contain transition-transform group-hover:scale-[1.03]"
+          />
         </Link>
 
         {/* User Card */}
-        <div className="bg-white/[0.05] border border-white/10 rounded-2xl p-3.5 my-4">
+        <div className="bg-white/[0.06] border border-[#C8A878]/15 rounded-2xl p-3.5 my-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-white text-black font-bold flex items-center justify-center text-sm shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#C8A878] text-[#1C1410] font-bold flex items-center justify-center text-sm shrink-0">
               {initial}
             </div>
             <div className="min-w-0 flex-1">
-              <p className="text-xs font-bold text-white truncate">{userName}</p>
-              <p className="text-[11px] text-white/50 truncate">{userEmail}</p>
+              <p className="text-xs font-bold text-[#FAF7F2] truncate">{userName}</p>
+              <p className="text-[11px] text-[#E6DDD1]/60 truncate">{userEmail}</p>
             </div>
           </div>
         </div>
@@ -87,8 +82,8 @@ export function AccountSidebar({ userName, userEmail }: AccountSidebarProps) {
                 href={item.href}
                 className={`flex items-center gap-3 px-4 py-3 rounded-full text-xs font-medium tracking-wide transition-all ${
                   active
-                    ? "bg-white text-black font-semibold shadow-sm"
-                    : "text-white/70 hover:text-white hover:bg-white/[0.08]"
+                    ? "bg-[#3E5850] text-[#FAF7F2] font-semibold shadow-sm"
+                    : "text-[#E6DDD1]/75 hover:text-[#FAF7F2] hover:bg-white/[0.08]"
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" />
@@ -103,14 +98,14 @@ export function AccountSidebar({ userName, userEmail }: AccountSidebarProps) {
       <div className="pt-4 border-t border-white/10 flex flex-col gap-1.5">
         <Link
           href="/shop"
-          className="flex items-center gap-2.5 px-4 py-2.5 rounded-full text-xs text-white/60 hover:text-white hover:bg-white/[0.08] transition-colors"
+          className="flex items-center gap-2.5 px-4 py-2.5 rounded-full text-xs text-[#E6DDD1]/70 hover:text-[#FAF7F2] hover:bg-white/[0.08] transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Store</span>
         </Link>
         <button
           onClick={() => signOut({ callbackUrl: "/" })}
-          className="flex items-center gap-2.5 px-4 py-2.5 rounded-full text-xs text-red-400 hover:text-red-300 hover:bg-red-500/10 transition-colors w-full text-left cursor-pointer"
+          className="flex items-center gap-2.5 px-4 py-2.5 rounded-full text-xs text-rose-300 hover:text-rose-200 hover:bg-rose-500/15 transition-colors w-full text-left cursor-pointer"
         >
           <LogOut className="w-3.5 h-3.5" />
           <span>Sign Out</span>
