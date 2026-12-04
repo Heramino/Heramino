@@ -29,7 +29,7 @@ export const MANUAL_PAYMENT_INFO: Record<
     qrPath: string;
   }
 > = {
-  zelle: { label: "Zelle", recipient: "", qrPath: "" },
+  zelle: { label: "Zelle", recipient: "", qrPath: "/payments/zelle-qr.jpg" },
   venmo: { label: "Venmo", recipient: "", qrPath: "" },
   cashapp: { label: "Cash App", recipient: "", qrPath: "" },
 };
