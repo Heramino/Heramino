@@ -222,7 +222,7 @@ export interface Order {
   isFinalized?: boolean | null;
   circoflowsTransactionId?: string | null;
   /**
-   * Auto-generated order identifier (e.g., 7000).
+   * Auto-generated order identifier, counting up from 1001 (e.g., 1042).
    */
   orderNumber?: string | null;
   /**
@@ -283,6 +283,27 @@ export interface Order {
    * Tick and save to email the tracking link to the customer (sent once).
    */
   sendTrackingEmail?: boolean | null;
+  /**
+   * System-managed. Set automatically when the order is pushed to ShipStation.
+   */
+  shipstationSyncStatus?: ('pending' | 'synced' | 'failed' | 'manual' | 'skipped' | 'cancelled') | null;
+  /**
+   * Set automatically from ShipStation once the order ships.
+   */
+  carrier?: string | null;
+  trackingNumber?: string | null;
+  shippedAt?: string | null;
+  /**
+   * This order's id in ShipStation.
+   */
+  shipstationOrderId?: string | null;
+  shipstationSyncedAt?: string | null;
+  shipstationSyncAttempts?: number | null;
+  shipstationSyncError?: string | null;
+  /**
+   * Tick and save to retry pushing this order to ShipStation.
+   */
+  shipstationRetry?: boolean | null;
   /**
    * Processing fees charged on this order (snapshot at checkout).
    */
@@ -1609,6 +1630,15 @@ export interface OrdersSelect<T extends boolean = true> {
   shippingMethod?: T;
   trackingLink?: T;
   sendTrackingEmail?: T;
+  shipstationSyncStatus?: T;
+  carrier?: T;
+  trackingNumber?: T;
+  shippedAt?: T;
+  shipstationOrderId?: T;
+  shipstationSyncedAt?: T;
+  shipstationSyncAttempts?: T;
+  shipstationSyncError?: T;
+  shipstationRetry?: T;
   appliedFees?:
     | T
     | {

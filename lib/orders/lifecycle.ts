@@ -3,6 +3,7 @@ import { sql } from "@payloadcms/db-postgres/drizzle";
 import { releaseStock, stockLinesFromOrder } from "./inventory";
 import { releaseCouponUsage } from "./coupons";
 import { trackAffiliateConversion } from "@/lib/affiliate/trackConversion";
+import { pushOrderToShipstation, cancelShipstationOrder } from "@/lib/shipstation/sync";
 
 const dbOf = (payload: Payload) => (payload.db as any).drizzle;
 
@@ -31,6 +32,12 @@ export async function finalizeOrder(payload: Payload, order: any): Promise<boole
     customerUserId: idOf(order.owner),
   }).catch((err) => console.error("Affiliate conversion tracking failed:", err));
 
+  // Only now is the order actually paid — this is the one correct trigger point for ShipStation,
+  // never order creation (orders are created unpaid) and never a mere status edit.
+  await pushOrderToShipstation(payload, order).catch((err) =>
+    console.error(`ShipStation push failed for order ${order.id}:`, err)
+  );
+
   return true;
 }
 
@@ -58,6 +65,10 @@ export async function reverseOrder(payload: Payload, order: any, reason: "order_
       overrideAccess: true,
     })
     .catch(() => null);
+
+  await cancelShipstationOrder(payload, order).catch((err) =>
+    console.error(`ShipStation cancel failed for order ${order.id}:`, err)
+  );
 
   for (const conv of conversions?.docs ?? []) {
     const amount = Number(conv.commissionAmount) || 0;
@@ -102,5 +113,19 @@ export async function handleOrderLifecycle(args: {
   const wasReversed = previousDoc.status === "cancelled" || previousDoc.status === "refunded";
   if (!wasReversed && (doc.status === "cancelled" || doc.status === "refunded")) {
     await reverseOrder(payload, doc, doc.status === "refunded" ? "order_refunded" : "order_cancelled");
+  }
+
+  // Admin checked "Send to ShipStation again" — retry regardless of current sync status, but
+  // only for an order that is actually paid and not cancelled/refunded.
+  if (
+    doc.shipstationRetry &&
+    !previousDoc.shipstationRetry &&
+    doc.paymentStatus === "captured" &&
+    doc.status !== "cancelled" &&
+    doc.status !== "refunded"
+  ) {
+    await pushOrderToShipstation(payload, doc).catch((err) =>
+      console.error(`ShipStation retry push failed for order ${doc.id}:`, err)
+    );
   }
 }

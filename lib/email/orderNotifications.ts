@@ -2,6 +2,7 @@ import type { Payload } from "payload";
 import { sendTrackedEmail } from "./sendTrackedEmail";
 import { generateOrderEmail, type OrderEmailNotice } from "./templates/orderInvoice";
 import { ADMIN_EMAIL } from "./layout";
+import { buildTrackingUrl } from "@/lib/shipstation/trackingUrl";
 
 const MANUAL_PAYMENT_METHODS = new Set(["zelle", "venmo", "cashapp", "amex", "circoflows", "stripe_link"]);
 
@@ -68,6 +69,14 @@ export async function handleOrderChangeEmails(args: {
         overrideAccess: true,
       })
       .catch((err) => console.error("Failed to reset sendTrackingEmail flag:", err));
+  }
+
+  // ShipStation's webhook just saved tracking info for the first time — send the same "shipped"
+  // email automatically, same as the manual admin flow above, so a ShipStation-fulfilled order
+  // doesn't require the admin to also tick "Dispatched".
+  if (!previousDoc.trackingNumber && doc.trackingNumber) {
+    const trackingLink = buildTrackingUrl(doc.carrier, doc.trackingNumber);
+    await sendOrderNotice(doc, payload, { kind: "shipped", trackingLink });
   }
 
   // Any newly-added "message to customer" order note that hasn't been emailed yet.
