@@ -1,0 +1,32 @@
+name: Scheduled jobs
+
+# These two routes (app/api/cron/*) exist in the app but have nothing calling them on a schedule
+# otherwise — this project runs on Railway, not Vercel, so there is no platform-native Cron.
+# CRON_SECRET here is a GitHub Actions repo secret, never written into this file.
+on:
+  schedule:
+    # Every 30 minutes: retries failed/pending ShipStation pushes and reconciles any shipment the
+    # webhook missed.
+    - cron: "*/30 * * * *"
+    # Once daily at 09:00 UTC: approves affiliate commissions whose hold period has ended.
+    - cron: "0 9 * * *"
+  workflow_dispatch: {}
+
+jobs:
+  shipstation-sync:
+    if: github.event.schedule == '*/30 * * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call /api/cron/shipstation-sync
+        run: |
+          curl -sf -X GET "https://www.heraminolab.com/api/cron/shipstation-sync" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"
+
+  process-commissions:
+    if: github.event.schedule == '0 9 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call /api/cron/process-commissions
+        run: |
+          curl -sf -X GET "https://www.heraminolab.com/api/cron/process-commissions" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"
